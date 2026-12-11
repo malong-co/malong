@@ -9,7 +9,7 @@ const workFiles = import.meta.glob('/data/works/*.json', { eager: true, import: 
 const imgFiles = import.meta.glob('/src/assets/**/*.{jpg,jpeg,png,webp,avif,gif,JPG,JPEG,PNG,WEBP}', { import: 'default' });
 
 export const BASE = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '') + '/';
-export const SITE = (import.meta.env.SITE || 'https://jenuek.github.io').replace(/\/+$/, '');
+export const SITE = (import.meta.env.SITE || 'https://malong-co.github.io').replace(/\/+$/, '');
 export const ORIGIN = SITE + (BASE === '/' ? '' : BASE.replace(/\/+$/, ''));
 export const abs = (p) => ORIGIN + '/' + String(p || '').replace(/^\/+/, '');
 

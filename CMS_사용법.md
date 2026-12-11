@@ -1,6 +1,6 @@
 # 마롱컴퍼니 사이트 — CMS 사용법 (Astro 버전)
 
-편집 주소: https://app.pagescms.org → `jenuek/malong` 저장소 → `main`
+편집 주소: https://app.pagescms.org → `malong-co/malong` 저장소 → `main`
 저장(Commit)하면 GitHub 가 사이트를 자동으로 다시 만들어 올립니다. **보통 1~3분 뒤 반영**돼요.
 
 ## 왼쪽 메뉴
