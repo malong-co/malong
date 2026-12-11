@@ -79,7 +79,7 @@ export function normAbout(j, img) {
 }
 
 /* STANDS(아트 큐레이션 사이트) 기본 주소 — 바꿀 때는 이 값 하나만 고치거나, 관리 화면 '사업분야'의 STANDS 주소를 바꾸세요 */
-export var STANDS_DEFAULT = 'https://jenuek.github.io/stands-website/';
+export var STANDS_DEFAULT = 'https://stands.art/';
 
 /* 사업분야 · 전시 이력 */
 export function normBiz(j) {

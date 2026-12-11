@@ -37,7 +37,7 @@ jobs:
         run: npm run build
         env:
           # 도메인이 정해지면 저장소 Settings → Secrets and variables → Actions → Variables 에 SITE_URL, BASE_PATH 를 넣으세요.
-          # (예: SITE_URL=https://www.malong.co.kr , BASE_PATH=/ ) — 비워 두면 https://jenuek.github.io/malong 로 만들어요.
+          # (예: SITE_URL=https://www.malong.co.kr , BASE_PATH=/ ) — 비워 두면 https://malong-co.github.io/malong 로 만들어요.
           SITE_URL: ${{ vars.SITE_URL }}
           BASE_PATH: ${{ vars.BASE_PATH }}
       - uses: actions/upload-pages-artifact@v3

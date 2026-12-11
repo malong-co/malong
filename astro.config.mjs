@@ -5,7 +5,7 @@ import { existsSync } from 'fs';
 
 /* 주소 설정 — 나중에 도메인이 정해지면 GitHub 저장소의 Settings → Variables 에서
    SITE_URL (예: https://www.malong.co.kr), BASE_PATH (도메인 루트면 /) 만 바꾸면 됩니다. */
-const site = process.env.SITE_URL || 'https://jenuek.github.io';
+const site = process.env.SITE_URL || 'https://malong-co.github.io';
 const base = process.env.BASE_PATH || '/malong';
 const origin = site.replace(/\/+$/, '') + (base === '/' ? '' : base.replace(/\/+$/, ''));
 
