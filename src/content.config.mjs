@@ -1,7 +1,7 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
-/* 블로그 글: data/editorial/*.md  (Pages CMS 에서 작성. 폴더 이름은 처음 만들 때 그대로 두었습니다) */
+/* 블로그 글: data/editorial/*.md  (마롱허브에서 작성. 폴더 이름은 처음 만들 때 그대로 두었습니다) */
 const editorial = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './data/editorial' }),
   schema: z.object({
