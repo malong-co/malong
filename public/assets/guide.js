@@ -3,10 +3,10 @@
 
   /* =====================================================================
      설정
-     문구·점수·가견적 금액·사진은 data/guide.json 에 있고, Pages CMS 의 "견적 가이드" 에서 고칩니다.
+     문구·점수·가견적 금액·사진은 data/guide.json 에 있고, 마롱허브의 "견적 가이드" 에서 고칩니다.
      KAKAO_URL     : 카카오톡 채널 채팅 주소 (예: https://pf.kakao.com/_abcDEF/chat).
                      비워 두면 '카카오톡 문의하기' 버튼 대신 '내용 복사하기' 버튼이 보입니다.
-                     (CMS 의 ct_kakao 칸에 넣어도 됩니다. CMS 값이 우선합니다.)
+                     (마롱허브 설정의 ct_kakao 칸에 넣어도 됩니다. 허브 값이 우선합니다.)
      SITE_URL      : 사이트 메인(Home/Work/About) 파일 이름. 메뉴와 '작품 보기' 링크가 이 파일로 연결됩니다.
      PORTFOLIO_URL : 소재 화면의 '작업 사례 더 보기' 버튼이 열 포트폴리오 주소.
      ===================================================================== */
@@ -975,7 +975,7 @@
   window.addEventListener('popstate', function (e) { var st = e.state && typeof e.state.step === 'number' ? e.state.step : 0; go(st, true); });
 
   /* ---------- 시작 ---------- */
-  /* data/lead-config.json: 사이트 설정(CMS)에서 정한 문의 접수 주소·카카오톡 주소 */
+  /* data/lead-config.json: 마롱허브 설정에서 정한 문의 접수 주소·카카오톡 주소 */
   function loadCfg(done) {
     var fin = false, to = setTimeout(function () { finish(null); }, 4000);
     function finish(j) {
@@ -1000,7 +1000,7 @@
   }
   loadGuide(ready2); loadCfg(ready2);
 
-  // 입력 칸(.pages.yml)을 만들 때 쓰는 기본값 목록 (화면에는 영향 없음)
+  // 입력 칸의 기본값 목록을 만들 때 쓰는 함수 (화면에는 영향 없음)
   function registerAll() {
     var save = JSON.stringify(S), was = started;
     MATS.forEach(function (m) { matBody(m); });
