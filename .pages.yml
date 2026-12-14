@@ -658,6 +658,14 @@ content:
     label: 문의 접수 주소 (Apps Script 웹앱)
     type: string
     description: 이메일 입력·견적 문의를 받는 주소(https://script.google.com/macros/s/…/exec). 비워 두면 이메일 입력 단계가 꺼지고 카카오톡/복사 문의로 동작합니다. 바꾼 뒤에는 저장만 하면 됩니다.
+  - name: hub_url
+    label: 마롱허브 주소 (견적 문의를 허브 접수함으로도 보냄)
+    type: string
+    description: 마롱허브(Supabase) 프로젝트 주소(https://….supabase.co). 위 구글 시트 주소와 함께 있으면 두 곳 모두로 받고, 시트 주소가 비어 있으면 허브로만 받습니다.
+  - name: hub_key
+    label: 마롱허브 공개 키 (sb_publishable_…)
+    type: string
+    description: 허브의 공개(publishable) 키만 넣으세요. service_role·secret 키와 DB 비밀번호는 이 저장소가 공개라서 절대 넣으면 안 됩니다.
 - name: editorial
   label: 블로그 (글)
   type: collection

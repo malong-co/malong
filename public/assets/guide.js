@@ -16,6 +16,8 @@
     PORTFOLIO_URL: '',
     SITE_URL: './',
     LEAD_URL: '',          // 이메일·문의를 받는 주소(Apps Script 웹앱). 사이트 설정(data/lead-config.json)에서 자동으로 채워집니다.
+    HUB_URL: '',           // 마롱허브(Supabase) 주소. 견적 문의를 허브 접수함으로도 보냅니다. 사이트 설정에서 자동으로 채워집니다.
+    HUB_KEY: '',           // 허브의 공개(publishable) 키. 공개해도 되는 값이며, 쓰기 전용 접수 함수만 열려 있습니다.
     PRIVACY_URL: BASE + 'privacy/'
   };
   /* 이 파일은 두 페이지가 함께 씁니다. find.html = 소재 찾기·가견적(1~3단계), quote.html = 견적 문의 */
@@ -586,7 +588,7 @@
       (ph0 ? ' placeholder="' + esc(ph0) + '"' : '') + (ac ? ' autocomplete="' + ac + '"' : '') + (type === 'email' ? ' inputmode="email"' : '') + (type === 'tel' ? ' inputmode="tel"' : '') + '></div>';
   }
   function page3() {
-    var on = leadOn();
+    var on = inqOn();
     var s = ph('q', 'Quote', '견적 문의하기', on ? '남겨 주신 내용을 확인한 뒤 담당자가 이메일로 연락드려요.' : '지금까지 고른 내용을 정리했어요. 카카오톡으로 문의하면서 그대로 붙여 넣어 주세요.');
     s += '<div id="q-pre"></div><div class="sum" id="sum"></div>';
     if (on) s += '<div id="q-wrap"><form id="qf" novalidate>' +
@@ -616,7 +618,7 @@
   }
   function refresh3() {
     var sm = $('#sum'); if (!sm) return;
-    var pk = picked(), on = leadOn();
+    var pk = picked(), on = inqOn();
     sm.hidden = !pk;
     sm.innerHTML = pk ? summaryItems().map(function (a) { return '<div class="sum-r' + (a[2] ? ' ' + a[2] : '') + '"><span>' + esc(a[0]) + '</span><b>' + esc(a[1]) + '</b></div>'; }).join('') : '';
     var pre = $('#q-pre');
@@ -667,7 +669,7 @@
     if (st === 2 && calcOn()) { var r = calc(eff()); sum = '<span>' + esc(T('dock.est', '가견적')) + '</span><b>' + esc(r ? range(r) : T('sm.consult', '상담 후 안내')) + '</b>'; }
     if (MODE === 'quote') {
       b += '<a class="btn gh" href="' + FIND_URL + (qs() ? qs() + '&s=3' : '?s=3') + '">' + esc(T('dock.tofind', '1분 가견적')) + '</a>';
-      if (leadOn()) b += '<button type="button" class="btn pri" data-act="submit"' + ($('#q-wrap') && $('#q-wrap').hidden ? ' hidden' : '') + '>' + esc(T('qf.go', '견적 문의 보내기')) + '</button>';
+      if (inqOn()) b += '<button type="button" class="btn pri" data-act="submit"' + ($('#q-wrap') && $('#q-wrap').hidden ? ' hidden' : '') + '>' + esc(T('qf.go', '견적 문의 보내기')) + '</button>';
       else b += k ? '<a class="btn pri" data-act="kakao" href="' + esc(k) + '" target="_blank" rel="noopener noreferrer">' + esc(T('s4.kakao', '카카오톡 문의하기')) + '</a>' : '<button type="button" class="btn pri" data-act="copy">' + esc(T('s4.copy', '내용 복사하기')) + '</button>';
     } else {
       if (st > 0) b += '<button type="button" class="btn gh" data-act="prev">' + esc(T('dock.prev', '이전')) + '</button>';
@@ -695,6 +697,8 @@
   var LKEY = 'malong-lead-v1', LEAD = null, gateNext = null, gateOpenAt = 0;
   var FIND_URL = BASE + 'find/', QUOTE_URL = BASE + 'quote/';
   function leadOn() { return /^https:\/\//i.test(String(CONFIG.LEAD_URL || '')); }
+  function hubOn() { return /^https:\/\//i.test(String(CONFIG.HUB_URL || '')) && !!CONFIG.HUB_KEY; }
+  function inqOn() { return leadOn() || hubOn(); }   // 견적 문의 폼을 열 수 있는가(구글 시트 또는 허브 중 하나만 켜져 있어도 됩니다)
   function locked() { return MODE === 'find' && leadOn() && !LEAD; }
   function okMail(s) { return /^[^\s@<>"']+@[^\s@<>"']+\.[^\s@<>"']{2,}$/.test(String(s || '').trim()); }
   function uid() {
@@ -715,7 +719,21 @@
     return { env: S.env, dur: S.dur, form: S.form, height: e.height, comp: e.comp, mat: e.mat, rec: rk.slice(0, 3).map(function (z) { return z.m.id; }), price: r ? range(r) : '' };
   }
   /* 응답을 확인하며 보냅니다. 응답을 못 읽는 환경이면 응답 없이 한 번 더 보내고(서버가 같은 id 는 한 번만 저장), 그래도 안 되면 실패 */
+  /* 마롱허브 접수함으로 보냅니다(견적 문의만). 허브는 같은 접수 번호(id)를 한 번만 저장합니다. */
+  function hubPost(p, cb) {
+    var done = false;
+    function fin(ok) { if (done) return; done = true; clearTimeout(to); if (cb) cb(ok); }
+    var to = setTimeout(function () { fin(false); }, 20000);
+    if (!window.fetch) { fin(false); return; }
+    fetch(String(CONFIG.HUB_URL).replace(/\/+$/, '') + '/rest/v1/rpc/submit_web_inquiry', { method: 'POST', headers: { 'Content-Type': 'application/json', 'apikey': CONFIG.HUB_KEY }, body: JSON.stringify({ p: p }), keepalive: true })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { fin(!!(j && j.ok)); })
+      .catch(function () { fin(false); });
+  }
   function post(p, cb) {
+    var viaHub = p.type === 'inquiry' && hubOn();
+    if (!leadOn()) { if (viaHub) hubPost(p, cb); else if (cb) cb(false); return; }   // 구글 시트 주소가 없으면 허브로만 받습니다
+    if (viaHub) hubPost(p);                                                         // 구글 시트로 받는 동안은 허브에도 한 부 더 보냅니다(허브가 실패해도 고객 화면은 그대로)
     var body = JSON.stringify(p), done = false, hdr = { 'Content-Type': 'text/plain;charset=utf-8' };
     function fin(ok) { if (done) return; done = true; clearTimeout(to); if (cb) cb(ok); }
     var to = setTimeout(function () { fin(false); }, 20000);
@@ -962,6 +980,7 @@
       if (fin) return; fin = true; clearTimeout(to);
       if (j && typeof j === 'object') {
         if (/^https:\/\//i.test(j.endpoint || '')) CONFIG.LEAD_URL = j.endpoint;
+        if (/^https:\/\//i.test(j.hub_url || '') && typeof j.hub_key === 'string' && j.hub_key) { CONFIG.HUB_URL = j.hub_url; CONFIG.HUB_KEY = j.hub_key; }
         if (/^https:\/\//i.test(j.kakao || '') && !CONFIG.KAKAO_URL) CONFIG.KAKAO_URL = j.kakao;
         if (typeof j.privacy === 'string' && j.privacy) CONFIG.PRIVACY_URL = j.privacy;
       }

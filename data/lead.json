@@ -1,3 +1,5 @@
 {
-  "endpoint": "https://script.google.com/macros/s/AKfycbxQYQHFB15osGXk0H_8sz8uzt9Q-sszMD0a3sz7PwZTUDreVjvE6O7YHh9565fkLnra/exec"
+  "endpoint": "https://script.google.com/macros/s/AKfycbxQYQHFB15osGXk0H_8sz8uzt9Q-sszMD0a3sz7PwZTUDreVjvE6O7YHh9565fkLnra/exec",
+  "hub_url": "https://gsxwywzdokmjvodyxdij.supabase.co",
+  "hub_key": "sb_publishable_fige2q5KTwJUXB43SZ5ebw_qmimvw4x"
 }
