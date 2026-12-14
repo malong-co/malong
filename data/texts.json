@@ -1,0 +1,96 @@
+{
+  "menu": {
+    "find": "1분 가견적",
+    "track": "프로젝트 진행 확인",
+    "track_short": "진행 확인",
+    "quote": "견적 문의",
+    "business": "사업분야",
+    "recruit": "채용",
+    "kakao": "카카오톡 문의",
+    "privacy": "개인정보처리방침",
+    "art_cap": "아트 큐레이션 · 건축미술 · 전시",
+    "more": "자세히 →",
+    "contact_heading": "문의",
+    "stands_btn": "아트 프로젝트 문의 ↗"
+  },
+  "org": {
+    "alt_name": "Malong Company",
+    "slogan": "원스톱 조형물 제작 전문 업체",
+    "keywords": "FRP 조형물, 금속 조형물, 스티로폼 조형물, 원스톱 조형물 제작, 조형물 제작 업체, 조형물 제작 전문, 공공미술, 건축미술, 포토존, 마롱컴퍼니",
+    "knows_about": [
+      "FRP 조형물",
+      "금속 조형물",
+      "스티로폼 조형물",
+      "공공미술",
+      "건축미술",
+      "포토존"
+    ],
+    "phone": "1644-4762",
+    "phone_tel": "16444762",
+    "phone_intl": "+82-1644-4762",
+    "email": "admin@malong.co.kr",
+    "street": "압구정로80길 14",
+    "locality": "강남구",
+    "region": "서울특별시",
+    "postal": "06015",
+    "address": "서울특별시 강남구 압구정로80길 14"
+  },
+  "pages": {
+    "default_title": "FRP · 금속 · 스티로폼 조형물 제작 전문 업체",
+    "find_title": "1분 가견적 · 조형물 소재 찾기",
+    "find_desc": "몇 가지만 고르면 나에게 맞는 조형물 소재를 알려드려요. 소재별 특성, 한눈에 비교, 가견적 범위까지 한 번에 확인하세요.",
+    "quote_title": "견적 문의",
+    "quote_desc": "조형물 제작·설치 견적을 문의하세요. 1분 가견적에서 고른 내용이 문의에 자동으로 담겨요.",
+    "track_title": "프로젝트 진행 확인",
+    "track_desc": "접수코드로 의뢰하신 프로젝트의 진행 단계, 3D 시안, 제작 과정 사진을 확인하세요.",
+    "confirm_title": "디자인 시안 확인",
+    "confirm_desc": "의뢰 고객님께 전달드린 디자인 시안과 3D 화면, 제안서를 확인하세요.",
+    "notfound_title": "페이지를 찾을 수 없어요",
+    "notfound_desc": "요청하신 페이지를 찾을 수 없습니다.",
+    "notfound_text": "찾으시는 페이지가 없거나 주소가 바뀌었어요.",
+    "notfound_work": "작품 보러 가기",
+    "notfound_home": "홈으로",
+    "about_title": "About · 회사 소개",
+    "blog_desc": "조형물과 공공미술, 건축미술, 전시 프로젝트의 제작 이야기와 소재 노트. 마롱컴퍼니 블로그.",
+    "noscript": "이 페이지는 자바스크립트가 필요해요. 문의는 1644-4762 또는 admin@malong.co.kr 로 주세요."
+  },
+  "home": {
+    "work_btn": "작품 보기 →",
+    "about_btn": "회사 소개",
+    "biz_more": "사업분야 보기 →",
+    "record_more": "연혁 · 인증 →",
+    "works_all": "전체 보기",
+    "cta_find": "1분 가견적 →",
+    "cta_quote": "견적 문의 →",
+    "cta_track": "진행 확인 →"
+  },
+  "business": {
+    "promise_heading": "건축미술팀의 약속",
+    "contents_heading": "공공미술 콘텐츠",
+    "review_heading": "심의",
+    "process_heading": "제작 프로세스",
+    "materials_heading": "소재별 작품",
+    "areas_heading": "전시기획",
+    "history_heading": "전시 이력",
+    "gallery_heading": "갤러리"
+  },
+  "work": {
+    "label_type": "유형",
+    "label_purpose": "목적",
+    "label_region": "지역",
+    "label_keyword": "키워드",
+    "label_year": "연도",
+    "label_client": "발주",
+    "label_tags": "태그",
+    "empty_desc": "작품 설명이 들어가는 자리입니다. 프로젝트 배경과 제작 포인트를 두세 줄로 적어 주세요.",
+    "to_materials": "작품 모아보기",
+    "all_works": "전체 작품 보기",
+    "similar_quote": "비슷한 작품 견적 내보기"
+  },
+  "about": {
+    "certs_heading": "인증 현황"
+  },
+  "blog": {
+    "summary_heading": "핵심 요약"
+  }
+}
