@@ -699,7 +699,8 @@
   function leadOn() { return /^https:\/\//i.test(String(CONFIG.LEAD_URL || '')); }
   function hubOn() { return /^https:\/\//i.test(String(CONFIG.HUB_URL || '')) && !!CONFIG.HUB_KEY; }
   function inqOn() { return leadOn() || hubOn(); }   // 견적 문의 폼을 열 수 있는가(구글 시트 또는 허브 중 하나만 켜져 있어도 됩니다)
-  function locked() { return MODE === 'find' && leadOn() && !LEAD; }
+  function gateOn() { return leadOn() || hubOn(); }   // 이메일 입력 단계: 구글 시트 또는 허브 중 하나만 켜져 있어도 됩니다
+  function locked() { return MODE === 'find' && gateOn() && !LEAD; }
   function okMail(s) { return /^[^\s@<>"']+@[^\s@<>"']+\.[^\s@<>"']{2,}$/.test(String(s || '').trim()); }
   function uid() {
     try { var a = new Uint8Array(8); crypto.getRandomValues(a); return Array.prototype.map.call(a, function (b) { return ('0' + b.toString(16)).slice(-2); }).join(''); }
@@ -719,19 +720,19 @@
     return { env: S.env, dur: S.dur, form: S.form, height: e.height, comp: e.comp, mat: e.mat, rec: rk.slice(0, 3).map(function (z) { return z.m.id; }), price: r ? range(r) : '' };
   }
   /* 응답을 확인하며 보냅니다. 응답을 못 읽는 환경이면 응답 없이 한 번 더 보내고(서버가 같은 id 는 한 번만 저장), 그래도 안 되면 실패 */
-  /* 마롱허브 접수함으로 보냅니다(견적 문의만). 허브는 같은 접수 번호(id)를 한 번만 저장합니다. */
+  /* 마롱허브로 보냅니다(견적 문의 → 접수함, 이메일 입력·견적 이동 → 리드). 허브는 같은 접수 번호를 한 번만 저장합니다. */
   function hubPost(p, cb) {
     var done = false;
     function fin(ok) { if (done) return; done = true; clearTimeout(to); if (cb) cb(ok); }
     var to = setTimeout(function () { fin(false); }, 20000);
     if (!window.fetch) { fin(false); return; }
-    fetch(String(CONFIG.HUB_URL).replace(/\/+$/, '') + '/rest/v1/rpc/submit_web_inquiry', { method: 'POST', headers: { 'Content-Type': 'application/json', 'apikey': CONFIG.HUB_KEY }, body: JSON.stringify({ p: p }), keepalive: true })
+    fetch(String(CONFIG.HUB_URL).replace(/\/+$/, '') + '/rest/v1/rpc/' + (p.type === 'inquiry' ? 'submit_web_inquiry' : 'submit_web_lead'), { method: 'POST', headers: { 'Content-Type': 'application/json', 'apikey': CONFIG.HUB_KEY }, body: JSON.stringify({ p: p }), keepalive: true })
       .then(function (r) { return r.json(); })
       .then(function (j) { fin(!!(j && j.ok)); })
       .catch(function () { fin(false); });
   }
   function post(p, cb) {
-    var viaHub = p.type === 'inquiry' && hubOn();
+    var viaHub = (p.type === 'inquiry' || p.type === 'lead') && hubOn();
     if (!leadOn()) { if (viaHub) hubPost(p, cb); else if (cb) cb(false); return; }   // 구글 시트 주소가 없으면 허브로만 받습니다
     if (viaHub) hubPost(p);                                                         // 구글 시트로 받는 동안은 허브에도 한 부 더 보냅니다(허브가 실패해도 고객 화면은 그대로)
     var body = JSON.stringify(p), done = false, hdr = { 'Content-Type': 'text/plain;charset=utf-8' };
@@ -746,12 +747,13 @@
       });
   }
   function ping(p) {
+    if (hubOn() && p.type === 'select') hubPost(p);   // 허브에도 알립니다(응답은 기다리지 않습니다)
     if (!leadOn() || !window.fetch) return;
     try { fetch(CONFIG.LEAD_URL, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(p) }).catch(function () {}); } catch (e) {}
   }
   function toQuote() {
     saveState();
-    if (leadOn() && LEAD) ping(ext(base('select'), { snapshot: snap() }));
+    if (gateOn() && LEAD) ping(ext(base('select'), { snapshot: snap() }));
     location.href = QUOTE_URL + qs();
   }
 
