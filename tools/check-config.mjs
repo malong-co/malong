@@ -1,25 +1,23 @@
-// 빌드 전 설정 점검 — 코드(src/lib/normalize.js)의 분류 목록과 관리 화면(.pages.yml)의 선택 항목이 같은지,
-// 그리고 모든 작품(data/works/*.json)이 허용된 값만 쓰는지 확인합니다. 어긋나면 빌드를 멈추고 이유를 알려 줍니다.
-// (어긋난 값은 사이트에서 조용히 사라지기 때문에, 미리 잡아 두려는 장치입니다)
+// 빌드 전 설정 점검 — 분류 목록(data/taxonomy.json)이 올바른지, 그리고 모든 작품(data/works/*.json)이 그 목록 안의 값만 쓰는지 확인합니다.
+// 어긋나면 빌드를 멈추고 이유를 알려 줍니다. (어긋난 값은 사이트에서 조용히 사라지기 때문에, 미리 잡아 두려는 장치입니다)
 import { readFileSync, readdirSync } from 'fs';
-import { parse } from 'yaml';
-import { TYPES, PURPOSES, REGIONS, KEYWORDS } from '../src/lib/normalize.js';
 
-const LISTS = { types: TYPES, purposes: PURPOSES, regions: REGIONS, keywords: KEYWORDS };
 const errors = [];
+const NAMES = { types: '유형', regions: '지역', purposes: '목적', keywords: '키워드' };
 
-/* 1) .pages.yml 의 작품 선택 항목 = 코드 목록 */
-const cfg = parse(readFileSync('.pages.yml', 'utf8'));
-const works = (cfg.content || []).find((c) => c.name === 'works');
-if (!works) errors.push('.pages.yml 에서 works 항목을 찾지 못했습니다.');
-else {
-  for (const [name, list] of Object.entries(LISTS)) {
-    const f = (works.fields || []).find((x) => x.name === name);
-    const vals = f && f.options && f.options.values;
-    if (!vals) { errors.push(`.pages.yml 의 works.${name} 선택 항목을 찾지 못했습니다.`); continue; }
-    if (JSON.stringify(vals) !== JSON.stringify(list))
-      errors.push(`'${name}' 목록이 다릅니다.\n   코드(src/lib/normalize.js): ${list.join(' | ')}\n   관리 화면(.pages.yml)   : ${vals.join(' | ')}\n   → 두 곳을 같은 순서·글자로 맞춰 주세요.`);
-  }
+/* 1) 분류 목록 파일 */
+let tax = {};
+try { tax = JSON.parse(readFileSync('data/taxonomy.json', 'utf8')); }
+catch (e) { errors.push('data/taxonomy.json 을 읽지 못했습니다: ' + e.message); }
+const LISTS = {};
+for (const name of Object.keys(NAMES)) {
+  const list = tax[name];
+  if (!Array.isArray(list) || !list.length) { errors.push(`taxonomy.json 의 ${name}(${NAMES[name]}) 가 비어 있거나 목록이 아닙니다.`); continue; }
+  const bad = list.filter((v) => typeof v !== 'string' || !v.trim() || v !== v.trim() || v.length > 30);
+  if (bad.length) errors.push(`taxonomy.json 의 ${name}(${NAMES[name]}): 비어 있거나 앞뒤 공백이 있거나 30자를 넘는 값이 있습니다. ${JSON.stringify(bad)}`);
+  const dup = list.filter((v, i) => list.indexOf(v) !== i);
+  if (dup.length) errors.push(`taxonomy.json 의 ${name}(${NAMES[name]}): 같은 값이 두 번 있습니다. ${JSON.stringify(dup)}`);
+  LISTS[name] = list;
 }
 
 /* 2) 작품 데이터가 허용된 값만 쓰는지 */

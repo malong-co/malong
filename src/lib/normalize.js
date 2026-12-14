@@ -1,5 +1,6 @@
 /* data/*.json → 화면 그리기 엔진이 쓰는 모양으로 바꿉니다. (브라우저·Node 어디서나 같은 결과)
    이전 사이트(index.html)의 apply* 함수를 옮겨 온 것입니다. */
+import taxonomy from '../../data/taxonomy.json';
 
 export function S(v) { return v == null ? '' : String(v).replace(/\r/g, '').trim(); }
 export function L(v) { return Array.isArray(v) ? v : []; }
@@ -112,11 +113,13 @@ export function normSettings(j) {
 }
 
 /* ---- 작품 분류 항목 (마케팅 아카이빙 템플릿 기준) ----
-   관리 화면(.pages.yml)의 체크 항목과 글자가 똑같아야 합니다. 바꿀 때는 두 곳을 함께 고치세요. */
-export var TYPES = ['금속', 'FRP', '스티로폼', 'EPS 우레아', '3D프린팅', '포토존', '에어', '그림', '벽화', '미디어아트', '기타'];
-export var REGIONS = ['서울', '경기, 인천', '부산', '강원', '경상, 대구', '전라, 광주', '충청, 대전, 세종', '제주'];
-export var PURPOSES = ['주거단지', '공공 시설물', '기업·브랜드홍보', '호텔·레저·업무시설', '행사·전시·이벤트'];
-export var KEYWORDS = ['건축미술', '포토존', '캐릭터', '글자'];
+   목록은 data/taxonomy.json 한 곳에 있습니다. 마롱허브에서 고치고, 빌드 전 점검(tools/check-config.mjs)이 모든 작품이 이 목록 안의 값만 쓰는지 확인합니다.
+   목록의 순서가 사이트의 필터 표시 순서입니다. */
+function names(v) { return L(v).map(S).filter(function (x, i, a) { return x && a.indexOf(x) === i; }); }
+export var TYPES = names(taxonomy.types);
+export var REGIONS = names(taxonomy.regions);
+export var PURPOSES = names(taxonomy.purposes);
+export var KEYWORDS = names(taxonomy.keywords);
 /* 유형 → 사이트의 6가지 소재(소재 페이지·소재 찾기) 연결. 연결이 없는 유형은 소재 페이지에 나오지 않습니다. */
 var TYPE_MAT = { 'FRP': 'frp', '금속': 'metal', '스티로폼': 'eps', 'EPS 우레아': 'eps', '3D프린팅': 'print' };
 
