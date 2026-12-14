@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
 import { getSite, coverOf, abs } from '../../lib/data.js';
 import { createEngine } from '../../lib/engine.js';
+import { T } from '../../lib/texts.js';
 
 const SIZE = 12;
 const fmt = (d) => d.toISOString().slice(0, 10).replace(/-/g, '.');
@@ -81,7 +82,7 @@ if (kind === 'post') {
   const path = (n) => (n <= 1 ? 'blog/' : 'blog/page/' + n + '/');
   meta = {
     title: 'Blog' + (page > 1 ? ` (${page}쪽)` : ''), path: path(page), noindex: false, type: 'website', image: '',
-    description: '조형물과 공공미술, 건축미술, 전시 프로젝트의 제작 이야기와 소재 노트. 마롱컴퍼니 블로그.',
+    description: T.pages.blog_desc,
     prevHref: page > 1 ? path(page - 1) : '', nextHref: page < pages ? path(page + 1) : '',
     jsonLd: [
       { '@context': 'https://schema.org', '@type': 'CollectionPage', name: '마롱컴퍼니 블로그', url: abs(path(page)), inLanguage: 'ko-KR' },
@@ -105,7 +106,7 @@ const pageHref = (n) => U(n <= 1 ? 'blog/' : 'blog/page/' + n + '/');
         {post.d.subtitle && <h2 class="sub">{post.d.subtitle}</h2>}
       </header>
       {cover && <figure class="ed-cover in"><img src={cover.src} srcset={cover.srcset} sizes="(min-width: 1200px) 1100px, 100vw" width={cover.w} height={cover.h} alt={post.d.cover_alt || post.d.title} fetchpriority="high" decoding="async">{post.d.cover_alt && <figcaption>{post.d.cover_alt}</figcaption>}</figure>}
-      <div class="prose in">{post.d.summary && <aside class="ed-sum" aria-label="핵심 요약"><b>핵심 요약</b><p>{post.d.summary}</p></aside>}<Content /></div>
+      <div class="prose in">{post.d.summary && <aside class="ed-sum" aria-label={T.blog.summary_heading}><b>{T.blog.summary_heading}</b><p>{post.d.summary}</p></aside>}<Content /></div>
       {post.d.tags.length > 0 && <div class="ed-tags in" aria-label="태그">{post.d.tags.map((t) => <a href={tagHref(t)} rel="tag">#{t}</a>)}</div>}
       {rel.length > 0 && <section class="rel in" aria-label="관련 작품"><div class="sub-h">Related works</div><div class="works" set:html={rel.map((w, i) => E.tileHTML(w, i)).join('')}></div></section>}
       <nav class="ed-pn in" aria-label="다른 글">

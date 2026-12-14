@@ -3,6 +3,7 @@
 import { getSite } from '../../lib/data.js';
 import { createEngine } from '../../lib/engine.js';
 import KakaoBtn from './KakaoBtn.astro';
+import { T } from '../../lib/texts.js';
 const E = createEngine((await getSite()).ctx);
 ---
-<div class="sub-h">문의</div><div class="abgo"><a href={E.U('find/')}>1분 가견적<span>→</span></a><a href={E.U('quote/')}>견적 문의<span>→</span></a></div><KakaoBtn />
+<div class="sub-h">{T.menu.contact_heading}</div><div class="abgo"><a href={E.U('find/')}>{T.menu.find}<span>→</span></a><a href={E.U('quote/')}>{T.menu.quote}<span>→</span></a></div><KakaoBtn />

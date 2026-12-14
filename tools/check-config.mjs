@@ -28,8 +28,29 @@ for (const file of readdirSync('data/works').filter((f) => f.endsWith('.json')))
   }
 }
 
+/* 3) 사이트 문구(data/texts.json)와 개인정보처리방침(data/privacy.json) */
+try {
+  const { TEXT_KEYS, LIST_KEYS } = await import('../src/lib/textKeys.mjs');
+  let texts = {};
+  try { texts = JSON.parse(readFileSync('data/texts.json', 'utf8')); } catch (e) { errors.push('data/texts.json 을 읽지 못했습니다: ' + e.message); }
+  for (const [g, keys] of Object.entries(TEXT_KEYS)) for (const k of keys) {
+    const v = (texts[g] || {})[k];
+    if (LIST_KEYS.includes(g + '.' + k)) { if (!Array.isArray(v) || !v.length || v.some((x) => typeof x !== 'string' || !x.trim())) errors.push(`texts.json 의 ${g}.${k}: 글자 목록이어야 하고 비어 있으면 안 됩니다.`); }
+    else if (typeof v !== 'string' || !v.trim()) errors.push(`texts.json 의 ${g}.${k}: 비어 있거나 빠져 있습니다. (사이트 문구 편집에서 채워 주세요)`);
+  }
+} catch (e) { errors.push('사이트 문구 점검 실패: ' + e.message); }
+try {
+  const pv = JSON.parse(readFileSync('data/privacy.json', 'utf8'));
+  for (const k of ['page_title', 'page_description', 'cap', 'lead', 'effective_date']) if (typeof pv[k] !== 'string' || !pv[k].trim()) errors.push(`privacy.json 의 ${k}: 비어 있거나 빠져 있습니다.`);
+  if (!Array.isArray(pv.sections) || !pv.sections.length) errors.push('privacy.json 의 sections: 항목이 하나 이상 있어야 합니다.');
+  else pv.sections.forEach((sec, i) => {
+    if (!sec || typeof sec.title !== 'string' || !sec.title.trim()) errors.push(`privacy.json ${i + 1}번째 항목: 제목이 없습니다.`);
+    for (const b of (sec && sec.blocks) || []) if (!['문단', '목록'].includes(b.kind) || typeof b.text !== 'string') errors.push(`privacy.json ${i + 1}번째 항목: 내용 모양이 올바르지 않습니다.`);
+  });
+} catch (e) { errors.push('data/privacy.json 을 읽지 못했습니다: ' + e.message); }
+
 if (errors.length) {
   console.error('\n[check-config] 설정 점검 실패 ' + errors.length + '건\n' + errors.map((e) => ' - ' + e).join('\n') + '\n');
   process.exit(1);
 }
-console.log('[check-config] 분류 목록 · 작품 데이터 점검 통과');
+console.log('[check-config] 분류 목록 · 작품 데이터 · 사이트 문구 · 개인정보처리방침 점검 통과');
