@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "995",
+  "name": "동작구청 금속 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2022,
+  "client": "동작구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/995-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/995-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/995-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/995-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/995-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

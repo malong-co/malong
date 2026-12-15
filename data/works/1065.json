@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "1065",
+  "name": "양평군청 양평도서관 랜드마크 금속 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "양평군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1065-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1065-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1065-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1065-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1065-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "양평군청 양평도서관 랜드마크 금속 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

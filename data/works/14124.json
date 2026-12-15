@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14124",
+  "name": "국립공주박물관 진묘수 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "국립공주박물관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14124-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14124-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14124-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14124-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14124-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "국립공주박물관 진묘수 캐릭터 FRP & 패브릭 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

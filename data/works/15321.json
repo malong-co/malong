@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "15321",
+  "name": "부경대학교 FRP 뿌공이 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2025,
+  "client": "부경대학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15321-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15321-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15321-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "부경대학교 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}
