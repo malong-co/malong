@@ -18,6 +18,7 @@
     LEAD_URL: '',          // 이메일·문의를 받는 주소(Apps Script 웹앱). 사이트 설정(data/lead-config.json)에서 자동으로 채워집니다.
     HUB_URL: '',           // 마롱허브(Supabase) 주소. 견적 문의를 허브 접수함으로도 보냅니다. 사이트 설정에서 자동으로 채워집니다.
     HUB_KEY: '',           // 허브의 공개(publishable) 키. 공개해도 되는 값이며, 쓰기 전용 접수 함수만 열려 있습니다.
+    TURNSTILE_KEY: '',     // 자동 입력 방지(Cloudflare Turnstile) 사이트 키(공개 값). 있으면 문의·이메일 입력이 캡차 확인을 거치는 허브 접수 함수(web-submit)로 갑니다. 사이트 설정에서 자동으로 채워집니다.
     PRIVACY_URL: BASE + 'privacy/'
   };
   /* 이 파일은 두 페이지가 함께 씁니다. find.html = 소재 찾기·가견적(1~3단계), quote.html = 견적 문의 */
@@ -606,6 +607,7 @@
       '<label class="chk"><input type="checkbox" id="q-c1"><span><b>' + esc(T('gate.req', '[필수]')) + '</b> ' + esc(T('qf.c1', '개인정보 수집·이용에 동의합니다.')) + '</span></label>' +
       '<p class="chk-note">' + escBr(T('qf.terms', '수집 항목: 이름, 이메일, 연락처, 회사명, 문의 내용 · 이용 목적: 견적 상담 및 회신 · 보유 기간: 수집일로부터 1년(동의 철회 시 지체 없이 파기) · 동의를 거부할 수 있으나, 거부하시면 문의 접수가 제한돼요.')) + ' <a href="' + esc(CONFIG.PRIVACY_URL) + '" target="_blank" rel="noopener">' + esc(T('gate.pp', '개인정보처리방침')) + '</a></p>' +
       '<label class="chk"><input type="checkbox" id="q-c2"><span>' + esc(T('gate.c2', '[선택] 마롱컴퍼니의 소식과 프로모션 이메일 수신에 동의합니다.')) + '</span></label>' +
+      '<div class="ts-box" id="q-ts"></div>' +
       '<div class="gate-err" id="q-err" role="alert"></div>' +
       '<button type="submit" class="btn pri blk" id="q-go">' + esc(T('qf.go', '견적 문의 보내기')) + '</button></form></div>' +
       '<div class="qdone" id="q-done" tabindex="-1" hidden><div class="done-k">' + esc(T('qf.done.k', '접수 완료')) + '</div><h2>' + esc(T('qf.done.h', '문의가 접수됐어요')) + '</h2>' +
@@ -617,6 +619,7 @@
     return s;
   }
   function refresh3() {
+    tsMount('q-ts');
     var sm = $('#sum'); if (!sm) return;
     var pk = picked(), on = inqOn();
     sm.hidden = !pk;
@@ -721,20 +724,79 @@
   }
   /* 응답을 확인하며 보냅니다. 응답을 못 읽는 환경이면 응답 없이 한 번 더 보내고(서버가 같은 id 는 한 번만 저장), 그래도 안 되면 실패 */
   /* 마롱허브로 보냅니다(견적 문의 → 접수함, 이메일 입력·견적 이동 → 리드). 허브는 같은 접수 번호를 한 번만 저장합니다. */
-  function hubPost(p, cb) {
+  function hubPost(p, cb, tok) {
     var done = false;
-    function fin(ok) { if (done) return; done = true; clearTimeout(to); if (cb) cb(ok); }
-    var to = setTimeout(function () { fin(false); }, 20000);
-    if (!window.fetch) { fin(false); return; }
-    fetch(String(CONFIG.HUB_URL).replace(/\/+$/, '') + '/rest/v1/rpc/' + (p.type === 'inquiry' ? 'submit_web_inquiry' : 'submit_web_lead'), { method: 'POST', headers: { 'Content-Type': 'application/json', 'apikey': CONFIG.HUB_KEY }, body: JSON.stringify({ p: p }), keepalive: true })
+    function fin(ok, why) { if (done) return; done = true; clearTimeout(to); if (cb) cb(ok, why); }
+    var to = setTimeout(function () { fin(false, 'timeout'); }, 20000);
+    if (!window.fetch) { fin(false, 'nofetch'); return; }
+    var root = String(CONFIG.HUB_URL).replace(/\/+$/, '');
+    var viaFn = tsOn();   // 캡차를 쓰는 동안은 허브 DB를 직접 부르지 않고 확인 함수(web-submit)로만 보냅니다
+    fetch(viaFn ? root + '/functions/v1/web-submit' : root + '/rest/v1/rpc/' + (p.type === 'inquiry' ? 'submit_web_inquiry' : 'submit_web_lead'),
+      { method: 'POST', headers: viaFn ? { 'Content-Type': 'application/json' } : { 'Content-Type': 'application/json', 'apikey': CONFIG.HUB_KEY }, body: JSON.stringify(viaFn ? { p: p, token: tok } : { p: p }), keepalive: true })
       .then(function (r) { return r.json(); })
-      .then(function (j) { fin(!!(j && j.ok)); })
-      .catch(function () { fin(false); });
+      .then(function (j) { fin(!!(j && j.ok), j && j.error); })
+      .catch(function () { fin(false, 'net'); });
   }
-  function post(p, cb) {
+  /* ---------- 자동 입력 방지(Cloudflare Turnstile) ----------
+     사이트 키가 설정돼 있을 때만 동작합니다. 평소에는 눈에 보이지 않고(의심스러울 때만 확인 칸이 나타남), 보내는 순간 확인 값을 함께 보냅니다. */
+  var TS = { api: 0, q: [], w: {}, tok: {}, err: {}, wait: {} };   // api: 0 아직 · 1 불러오는 중 · 2 준비됨 · -1 불러오지 못함
+  function tsOn() { return !!CONFIG.TURNSTILE_KEY && hubOn(); }
+  function tsLoad(cb) {
+    if (window.turnstile) { TS.api = 2; cb(true); return; }
+    if (TS.api === -1) { cb(false); return; }
+    TS.q.push(cb);
+    if (TS.api === 1) return;
+    TS.api = 1;
+    function flush(ok) { var q = TS.q; TS.q = []; q.forEach(function (f) { f(ok); }); }
+    var sc = document.createElement('script');
+    sc.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'; sc.async = true; sc.defer = true;
+    sc.onload = function () { TS.api = window.turnstile ? 2 : -1; flush(TS.api === 2); };
+    sc.onerror = function () { TS.api = -1; flush(false); };
+    document.head.appendChild(sc);
+  }
+  function tsWake(id) { var w = TS.wait[id]; if (!w) return; delete TS.wait[id]; clearTimeout(w.t); w.cb(TS.tok[id] || null); }
+  function tsMount(id) {
+    if (!tsOn()) return;
+    var el = document.getElementById(id); if (!el || el.getAttribute('data-ts')) return;
+    el.setAttribute('data-ts', '1'); TS.tok[id] = ''; TS.err[id] = false;
+    tsLoad(function (ok) {
+      if (!ok) { TS.err[id] = true; tsWake(id); return; }
+      if (!document.body.contains(el)) return;
+      try {
+        TS.w[id] = window.turnstile.render(el, {
+          sitekey: CONFIG.TURNSTILE_KEY, appearance: 'interaction-only', language: 'ko',
+          callback: function (t) { TS.tok[id] = t; TS.err[id] = false; tsWake(id); },
+          'expired-callback': function () { TS.tok[id] = ''; },
+          'timeout-callback': function () { TS.tok[id] = ''; },
+          'error-callback': function () { TS.tok[id] = ''; TS.err[id] = true; tsWake(id); }
+        });
+      } catch (e) { TS.err[id] = true; tsWake(id); }
+    });
+  }
+  /* 확인 값을 받아 cb(값)로 돌려줍니다. 못 받으면 cb(null). 캡차를 쓰지 않는 설정이면 바로 cb('') */
+  function tsToken(id, cb) {
+    if (!tsOn()) { cb(''); return; }
+    tsMount(id);
+    if (TS.tok[id]) { cb(TS.tok[id]); return; }
+    if (TS.err[id]) { cb(null); return; }
+    if (TS.wait[id]) { tsWake(id); }
+    TS.wait[id] = { cb: cb, t: setTimeout(function () { var w = TS.wait[id]; if (!w) return; delete TS.wait[id]; w.cb(null); }, 20000) };
+  }
+  /* 확인 값은 한 번만 쓸 수 있어서, 보낸 뒤에는 새로 받아 둡니다 */
+  function tsReset(id) { TS.tok[id] = ''; try { if (window.turnstile && TS.w[id] != null) window.turnstile.reset(TS.w[id]); } catch (e) {} }
+  function tsWhy(why, def) {
+    if (why === 'busy') return T('ts.busy', '짧은 시간에 너무 많이 보내셨어요. 잠시 뒤에 다시 시도해 주세요.');
+    if (why === 'captcha' || why === 'captcha_down') return T('ts.fail', '자동 입력 방지 확인을 통과하지 못했어요. 새로고침한 뒤 다시 시도해 주세요.');
+    return def;
+  }
+  function tsMiss() {
+    return TS.api === -1 ? T('ts.blocked', '자동 입력 방지 확인을 불러오지 못했어요. 광고 차단 기능을 잠시 끄고 새로고침하시거나, 아래 전화·이메일로 문의해 주세요.')
+      : T('ts.wait', '확인이 아직 끝나지 않았어요. 잠시 뒤에 다시 눌러 주세요.');
+  }
+  function post(p, cb, tok) {
     var viaHub = (p.type === 'inquiry' || p.type === 'lead') && hubOn();
-    if (!leadOn()) { if (viaHub) hubPost(p, cb); else if (cb) cb(false); return; }   // 구글 시트 주소가 없으면 허브로만 받습니다
-    if (viaHub) hubPost(p);                                                         // 구글 시트로 받는 동안은 허브에도 한 부 더 보냅니다(허브가 실패해도 고객 화면은 그대로)
+    if (!leadOn()) { if (viaHub) hubPost(p, cb, tok); else if (cb) cb(false); return; }   // 구글 시트 주소가 없으면 허브로만 받습니다
+    if (viaHub) hubPost(p, null, tok);                                                         // 구글 시트로 받는 동안은 허브에도 한 부 더 보냅니다(허브가 실패해도 고객 화면은 그대로)
     var body = JSON.stringify(p), done = false, hdr = { 'Content-Type': 'text/plain;charset=utf-8' };
     function fin(ok) { if (done) return; done = true; clearTimeout(to); if (cb) cb(ok); }
     var to = setTimeout(function () { fin(false); }, 20000);
@@ -767,6 +829,7 @@
       '<label class="chk"><input type="checkbox" id="g-c1"><span><b>' + esc(T('gate.req', '[필수]')) + '</b> ' + esc(T('gate.c1', '개인정보 수집·이용에 동의합니다.')) + '</span></label>' +
       '<p class="chk-note">' + escBr(T('gate.terms', '수집 항목: 이메일 · 이용 목적: 소재 추천 결과 제공, 견적 상담 안내 · 보유 기간: 수집일로부터 1년(동의 철회 시 지체 없이 파기) · 동의를 거부할 수 있으나, 거부하시면 결과 확인이 제한돼요.')) + ' <a href="' + esc(CONFIG.PRIVACY_URL) + '" target="_blank" rel="noopener">' + esc(T('gate.pp', '개인정보처리방침')) + '</a></p>' +
       '<label class="chk"><input type="checkbox" id="g-c2"><span>' + esc(T('gate.c2', '[선택] 마롱컴퍼니의 소식과 프로모션 이메일 수신에 동의합니다.')) + '</span></label>' +
+      '<div class="ts-box" id="g-ts"></div>' +
       '<div class="gate-err" id="g-err" role="alert"></div>' +
       '<button type="submit" class="btn pri blk" id="g-go">' + esc(T('gate.go', '결과 확인하기')) + '</button></form></div>';
   }
@@ -776,6 +839,7 @@
     if (!g) { g = document.createElement('div'); g.id = 'gate'; g.className = 'gate'; g.setAttribute('role', 'dialog'); g.setAttribute('aria-modal', 'true'); g.setAttribute('aria-labelledby', 'gate-h'); overlay().appendChild(g); }
     g.innerHTML = gateHTML(); g.hidden = false; document.documentElement.classList.add('gate-on');
     var em = $('#g-email'); if (em) setTimeout(function () { try { em.focus(); } catch (e) {} }, 60);
+    tsMount('g-ts');
   }
   function closeGate() { var g = $('#gate'); if (g) g.hidden = true; document.documentElement.classList.remove('gate-on'); gateNext = null; }
   function gateSubmit() {
@@ -789,11 +853,16 @@
     var prev = LEAD, lead = { id: uid(), email: mail, mk: !!c2.checked, at: Date.now() };
     LEAD = lead;
     var p = ext(base('lead'), { email: mail, consentPrivacy: true, consentMarketing: lead.mk, consentVer: 'v1', snapshot: snap(), hp: hp ? hp.value : '', dwell: Date.now() - gateOpenAt });
-    post(p, function (ok) {
-      if (!ok) { LEAD = prev; btn.disabled = false; btn.textContent = T('gate.go', '결과 확인하기'); bad(T('gate.e3', '전송이 안 됐어요. 잠시 후 다시 눌러 주세요.')); return; }
-      saveLead();
-      var nx = gateNext; closeGate();
-      if (nx != null) go(nx); else { refresh0(); dock(); }
+    function back(m) { LEAD = prev; btn.disabled = false; btn.textContent = T('gate.go', '결과 확인하기'); bad(m); }
+    tsToken('g-ts', function (tok) {
+      if (tok === null) { back(tsMiss()); return; }
+      post(p, function (ok, why) {
+        if (tok) tsReset('g-ts');
+        if (!ok) { back(tsWhy(why, T('gate.e3', '전송이 안 됐어요. 잠시 후 다시 눌러 주세요.'))); return; }
+        saveLead();
+        var nx = gateNext; closeGate();
+        if (nx != null) go(nx); else { refresh0(); dock(); }
+      }, tok);
     });
   }
 
@@ -815,13 +884,18 @@
       items: picked() ? summaryItems().map(function (a) { return [a[0], a[1]]; }) : [], text: summaryText(), picked: picked(),
       consentPrivacy: true, consentMarketing: !!$('#q-c2').checked, consentVer: 'v1', hp: ($('#q-hp') || {}).value || ''
     });
-    post(p, function (ok) {
-      if (!ok) { btn.disabled = false; btn.textContent = T('qf.go', '견적 문의 보내기'); bad(T('qf.e4', '전송이 안 됐어요. 잠시 후 다시 눌러 주시거나 아래 전화·이메일로 문의해 주세요.')); return; }
-      if (!LEAD) { LEAD = { id: uid(), email: S.c.email, mk: !!$('#q-c2').checked, at: Date.now() }; saveLead(); }
-      S.sid = ''; S.f = { qty: '', budget: '', date: '', ref: '' }; saveState();
-      var w = $('#q-wrap'), d = $('#q-done'); if (w) w.hidden = true; if (d) { d.hidden = false; try { d.focus(); } catch (e) {} }
-      var pre = $('#q-pre'); if (pre) pre.innerHTML = '';
-      dock(); window.scrollTo(0, 0);
+    function back(m) { btn.disabled = false; btn.textContent = T('qf.go', '견적 문의 보내기'); bad(m); }
+    tsToken('q-ts', function (tok) {
+      if (tok === null) { back(tsMiss()); return; }
+      post(p, function (ok, why) {
+        if (tok) tsReset('q-ts');
+        if (!ok) { back(tsWhy(why, T('qf.e4', '전송이 안 됐어요. 잠시 후 다시 눌러 주시거나 아래 전화·이메일로 문의해 주세요.'))); return; }
+        if (!LEAD) { LEAD = { id: uid(), email: S.c.email, mk: !!$('#q-c2').checked, at: Date.now() }; saveLead(); }
+        S.sid = ''; S.f = { qty: '', budget: '', date: '', ref: '' }; saveState();
+        var w = $('#q-wrap'), d = $('#q-done'); if (w) w.hidden = true; if (d) { d.hidden = false; try { d.focus(); } catch (e) {} }
+        var pre = $('#q-pre'); if (pre) pre.innerHTML = '';
+        dock(); window.scrollTo(0, 0);
+      }, tok);
     });
   }
 
@@ -983,6 +1057,7 @@
       if (j && typeof j === 'object') {
         if (/^https:\/\//i.test(j.endpoint || '')) CONFIG.LEAD_URL = j.endpoint;
         if (/^https:\/\//i.test(j.hub_url || '') && typeof j.hub_key === 'string' && j.hub_key) { CONFIG.HUB_URL = j.hub_url; CONFIG.HUB_KEY = j.hub_key; }
+        if (typeof j.ts_key === 'string' && /^[0-9]x[0-9A-Za-z_-]{10,}$/.test(j.ts_key)) CONFIG.TURNSTILE_KEY = j.ts_key;
         if (/^https:\/\//i.test(j.kakao || '') && !CONFIG.KAKAO_URL) CONFIG.KAKAO_URL = j.kakao;
         if (typeof j.privacy === 'string' && j.privacy) CONFIG.PRIVACY_URL = j.privacy;
       }
