@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "803",
+  "name": "DGB금융그룹 FRP 캐릭터 조형물, 벤치 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "DGB금융그룹",
+  "tags": [],
+  "image": "/src/assets/images/legacy/803-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/803-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "DGB금융그룹 FRP 캐릭터 조형물, 벤치 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "1052",
+  "name": "노원구청 노원구 빛 조각 페스티벌 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "노원구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1052-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1052-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1052-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "노원구청 노원구 빛 조각 페스티벌 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

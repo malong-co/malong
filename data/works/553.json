@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "553",
+  "name": "대구시청 FRP 대구사자 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "대구시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/553-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/553-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대구시청 FRP 대구사자 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

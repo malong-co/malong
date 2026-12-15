@@ -1,0 +1,32 @@
+{
+  "show": true,
+  "id": "688",
+  "name": "한국서부발전 포토존 조형물",
+  "types": [
+    "FRP",
+    "포토존"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2021,
+  "client": "한국서부발전",
+  "tags": [],
+  "image": "/src/assets/images/legacy/688-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/688-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국서부발전 포토존 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

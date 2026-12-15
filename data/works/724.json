@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "724",
+  "name": "홍천군청 FRP 홍천한우 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "홍천군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/724-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/724-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "홍천군청 FRP 홍천한우 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

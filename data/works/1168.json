@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "1168",
+  "name": "정읍시청 정읍사 백제가요 스토리월",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "정읍시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1168-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1168-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1168-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "정읍시청 정읍사 백제가요 스토리월",
+  "seo_title": "",
+  "seo_description": ""
+}

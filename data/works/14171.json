@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14171",
+  "name": "잠실한강공원 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "잠실한강공원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14171-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14171-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14171-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14171-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14171-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "잠실한강공원 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

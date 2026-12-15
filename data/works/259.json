@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "259",
+  "name": "KT 평창동계올림픽 호랑이,곰 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "KT",
+  "tags": [],
+  "image": "/src/assets/images/legacy/259-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/259-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/259-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/259-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/259-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "KT 평창동계올림픽 호랑이,곰 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

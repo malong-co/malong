@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "575",
+  "name": "세종특별자치시교육청 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "세종특별자치시교육청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/575-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/575-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/575-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "세종특별자치시교육청 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

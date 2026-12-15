@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14094",
+  "name": "아이티엠 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "아이티엠",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14094-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14094-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14094-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14094-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14094-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "항공사 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

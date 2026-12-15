@@ -1,0 +1,27 @@
+{
+  "show": true,
+  "id": "861",
+  "name": "부산관광공사 보트탄 부기 포토존",
+  "types": [
+    "FRP",
+    "포토존"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2022,
+  "client": "부산관광공사",
+  "tags": [],
+  "image": "/src/assets/images/legacy/861-1.webp",
+  "alt": "",
+  "gallery": [],
+  "desc": "부산관광공사 보트탄 부기 포토존",
+  "seo_title": "",
+  "seo_description": ""
+}

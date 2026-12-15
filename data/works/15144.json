@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "15144",
+  "name": "한미반도체 FRP 한돌이 캐릭터 조형물 보수",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "한미반도체",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15144-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15144-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15144-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15144-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한미반도체 FRP 한돌이 캐릭터 조형물 보수",
+  "seo_title": "",
+  "seo_description": ""
+}

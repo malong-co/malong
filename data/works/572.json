@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "572",
+  "name": "건일 금속 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2021,
+  "client": "건일",
+  "tags": [],
+  "image": "/src/assets/images/legacy/572-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/572-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "건일 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

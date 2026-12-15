@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "726",
+  "name": "수학사랑 놀래올래 조형물",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "제주"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "수학사랑",
+  "tags": [],
+  "image": "/src/assets/images/legacy/726-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/726-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/726-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "수학사랑 놀래올래 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "127",
+  "name": "씨에이치이엔티 인물 브론즈 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "씨에이치이엔티",
+  "tags": [],
+  "image": "/src/assets/images/legacy/127-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/127-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/127-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/127-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/127-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "씨에이치이엔티 인물 브론즈 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

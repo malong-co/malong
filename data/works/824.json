@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "824",
+  "name": "인천교육청학생안전체험관 캐릭터, 에스컬레이터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "인천교육청학생안전체험관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/824-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/824-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "인천교육청학생안전체험관 캐릭터, 에스컬레이터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "502",
+  "name": "엘리시안 강촌 리조트 휴가 스티로폼 글자조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "엘리시안 강촌 리조트",
+  "tags": [],
+  "image": "/src/assets/images/legacy/502-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/502-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

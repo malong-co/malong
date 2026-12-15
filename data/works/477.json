@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "477",
+  "name": "한국도로공사 상징 글자 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "한국도로공사",
+  "tags": [],
+  "image": "/src/assets/images/legacy/477-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/477-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국도로공사 상징 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

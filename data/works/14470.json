@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "14470",
+  "name": "경희대학교 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "경희대학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14470-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14470-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14470-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14470-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경희대학교 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

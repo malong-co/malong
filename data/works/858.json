@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "858",
+  "name": "은평구청 스티로폼 글자 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2022,
+  "client": "은평구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/858-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/858-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/858-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "은평구청 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

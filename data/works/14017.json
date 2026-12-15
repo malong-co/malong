@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "14017",
+  "name": "연천임진강생물권보전지역 FRP 두루미 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "연천임진강생물권보전지역",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14017-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14017-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14017-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14017-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "연천 임진강 생물권보전지역 FRP 두루미 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

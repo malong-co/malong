@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "2498",
+  "name": "개인 3D프린팅 석고상 모형 제작",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2024,
+  "client": "개인",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2498-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2498-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2498-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "개인 3D프린팅 석고상 모형 제작",
+  "seo_title": "",
+  "seo_description": ""
+}

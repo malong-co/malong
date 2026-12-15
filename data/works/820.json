@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "820",
+  "name": "세가퍼블리싱코리아 FRP 수퍼소닉 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "세가퍼블리싱코리아",
+  "tags": [],
+  "image": "/src/assets/images/legacy/820-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/820-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/820-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "세가퍼블리싱코리아 FRP 수퍼소닉 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

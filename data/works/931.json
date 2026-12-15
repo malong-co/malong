@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "931",
+  "name": "코탁스 FRP 토끼 곰돌이 벤치 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "코탁스",
+  "tags": [],
+  "image": "/src/assets/images/legacy/931-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/931-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/931-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "코탁스 FRP 토끼 곰돌이 벤치 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "558",
+  "name": "한국과학기술정보연구원 FRP 캐릭터 조형물 3종",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "한국과학기술정보연구원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/558-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/558-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국과학기술정보연구원 FRP 캐릭터 조형물 3종",
+  "seo_title": "",
+  "seo_description": ""
+}

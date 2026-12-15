@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14190",
+  "name": "행필모 EPS 우레아 캐릭터 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "행필모",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14190-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14190-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14190-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14190-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14190-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "행필모 EPS 단이, 정이 우레아 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

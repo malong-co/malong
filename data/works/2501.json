@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "2501",
+  "name": "하나커머즈 로지텍 마우스 모형",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "하나커머즈",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2501-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2501-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2501-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2501-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2501-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "하나커머즈 로지텍 마우스 모형",
+  "seo_title": "",
+  "seo_description": ""
+}

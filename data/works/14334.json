@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "14334",
+  "name": "조말론 패브릭 비치볼 조형물",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "조말론",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14334-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14334-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14334-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14334-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14334-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "조말론 패브릭 비치볼 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

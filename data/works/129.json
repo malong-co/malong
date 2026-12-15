@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "129",
+  "name": "호텔라온 호텔 내부 아트웍",
+  "types": [
+    "그림"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "호텔라온",
+  "tags": [],
+  "image": "/src/assets/images/legacy/129-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/129-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/129-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/129-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/129-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "호텔라온 호텔 내부 아트웍",
+  "seo_title": "",
+  "seo_description": ""
+}

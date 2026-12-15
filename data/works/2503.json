@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "2503",
+  "name": "교촌FNB 3D프라이드 차량 모형",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2024,
+  "client": "교촌FNB",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2503-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2503-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2503-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "교촌FNB 3D프라이드 차량 모형",
+  "seo_title": "",
+  "seo_description": ""
+}

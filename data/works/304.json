@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "304",
+  "name": "제주꿈바당도서관 책모양벤치 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "제주"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "제주꿈바당도서관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/304-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/304-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "제주꿈바당도서관 책모양벤치 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

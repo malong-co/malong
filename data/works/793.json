@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "793",
+  "name": "부산사하구청 FRP 백곰 캐릭터",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "부산사하구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/793-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/793-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "부산사하구청 FRP 백곰 캐릭터",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "2473",
+  "name": "대한축구협회 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "대한축구협회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2473-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2473-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2473-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2473-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2473-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대한축구협회 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

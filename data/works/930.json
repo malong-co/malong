@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "930",
+  "name": "온양4동행정복지센터 파타일 벽화",
+  "types": [
+    "벽화"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "온양4동행정복지센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/930-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/930-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "온양4동행정복지센터 파타일 벽화",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "15146",
+  "name": "김제교육지원청 금구초병설유치원 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "김제교육지원청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15146-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15146-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15146-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15146-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15146-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "김제교육지원청 금구초병설유치원 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

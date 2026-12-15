@@ -1,0 +1,44 @@
+{
+  "show": true,
+  "id": "13893",
+  "name": "국립해양과학관 외부벽화 및 FRP포토존",
+  "types": [
+    "기타",
+    "포토존"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2024,
+  "client": "국립해양과학관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13893-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13893-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13893-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13893-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13893-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "국립해양과학관 FRP 포토존 및 벽화",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "15147",
+  "name": "케이지할리스에프앤비 할리베어 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "케이지할리스에프앤비",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15147-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15147-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15147-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "케이지할리스에프앤비 할리베어 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

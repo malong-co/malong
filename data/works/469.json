@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "469",
+  "name": "익산문화관광재단 금속 글자 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "익산문화관광재단",
+  "tags": [],
+  "image": "/src/assets/images/legacy/469-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/469-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "익산문화관광재단 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

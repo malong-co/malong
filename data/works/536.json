@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "536",
+  "name": "강일병원 벤치형 금속 글자 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "강일병원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/536-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/536-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "강일병원 벤치형 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

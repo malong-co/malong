@@ -1,0 +1,44 @@
+{
+  "show": true,
+  "id": "4827",
+  "name": "고창도서관 세꿈 도서관 금속 포토존 벤치",
+  "types": [
+    "금속",
+    "포토존"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2023,
+  "client": "고창도서관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/4827-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/4827-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4827-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4827-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4827-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "세꿈 도서관 금속 포토존 벤치",
+  "seo_title": "",
+  "seo_description": ""
+}

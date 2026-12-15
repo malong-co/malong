@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "121",
+  "name": "세종문화회관 티켓 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "세종문화회관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/121-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/121-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/121-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/121-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/121-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "세종문화회관 티켓 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

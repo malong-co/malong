@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "356",
+  "name": "코레일 부산언니 캐릭터 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "코레일",
+  "tags": [],
+  "image": "/src/assets/images/legacy/356-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/356-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "코레일 부산언니 캐릭터 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

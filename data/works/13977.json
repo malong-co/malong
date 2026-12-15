@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "13977",
+  "name": "연세대학교 스티로폼 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "연세대학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13977-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13977-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13977-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13977-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "연세대학교 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

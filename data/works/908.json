@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "908",
+  "name": "가이아글로벌 임진각평화누리 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "가이아글로벌",
+  "tags": [],
+  "image": "/src/assets/images/legacy/908-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/908-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/908-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "가이아글로벌 임진각평화누리 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

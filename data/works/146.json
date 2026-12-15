@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "146",
+  "name": "조박집 아이스크림 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "조박집",
+  "tags": [],
+  "image": "/src/assets/images/legacy/146-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/146-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/146-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/146-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/146-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "조박집 아이스크림 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

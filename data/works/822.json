@@ -1,0 +1,36 @@
+{
+  "show": true,
+  "id": "822",
+  "name": "한국관광공사 FRP, EPS 부기 캐릭터 조형물",
+  "types": [
+    "FRP",
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "한국관광공사",
+  "tags": [],
+  "image": "/src/assets/images/legacy/822-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/822-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/822-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국관광공사 FRP, EPS 부기 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

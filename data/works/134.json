@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "134",
+  "name": "제천동명초등학교 이순신 장군상 인물 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "제천동명초등학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/134-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/134-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/134-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/134-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/134-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "제천동명초등학교 이순신 장군상 인물 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

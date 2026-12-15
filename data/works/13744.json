@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13744",
+  "name": "산청군청 FRP 글자형 벤치 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "산청군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13744-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13744-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13744-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13744-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13744-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "산천군청 글자형 벤치 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

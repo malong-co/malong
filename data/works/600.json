@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "600",
+  "name": "종로구청 금속아이들 캐릭터 조형물 6종",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "종로구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/600-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/600-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/600-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "종로구청 금속아이들 캐릭터 조형물 6종",
+  "seo_title": "",
+  "seo_description": ""
+}

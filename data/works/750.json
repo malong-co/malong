@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "750",
+  "name": "독일빵집 FRP 벤치형 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "독일빵집",
+  "tags": [],
+  "image": "/src/assets/images/legacy/750-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/750-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "독일빵집 FRP 벤치형 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

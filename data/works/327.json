@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "327",
+  "name": "논산소방서 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "논산소방서",
+  "tags": [],
+  "image": "/src/assets/images/legacy/327-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/327-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/327-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/327-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/327-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "논산소방서 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

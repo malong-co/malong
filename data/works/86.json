@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "86",
+  "name": "유림E&C 유림 노르웨이 아침 오피스텔 건축물 미술작품",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "주거단지"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2020,
+  "client": "유림E&C",
+  "tags": [],
+  "image": "/src/assets/images/legacy/86-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/86-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/86-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/86-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/86-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "유림E&C 유림 노르웨이 아침 오피스텔 건축물 미술작품",
+  "seo_title": "",
+  "seo_description": ""
+}

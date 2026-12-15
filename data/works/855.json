@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "855",
+  "name": "코오롱스포츠 패브릭 오스키&제니 캐릭터 조형물",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "코오롱스포츠",
+  "tags": [],
+  "image": "/src/assets/images/legacy/855-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/855-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/855-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "코오롱스포츠 패브릭 오스키&제니 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

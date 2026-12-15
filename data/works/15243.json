@@ -1,0 +1,26 @@
+{
+  "show": true,
+  "id": "15243",
+  "name": "서울역사박물관 FRP 호돌이 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "서울역사박물관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15243-1.webp",
+  "alt": "",
+  "gallery": [],
+  "desc": "서울역사박물관 FRP 호돌이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

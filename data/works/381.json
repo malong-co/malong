@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "381",
+  "name": "인제군청 빙어축제 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "인제군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/381-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/381-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "인제군청 빙어축제 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

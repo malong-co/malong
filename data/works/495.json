@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "495",
+  "name": "광양시청 스티로폼 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "광양시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/495-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/495-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "광양시청 스티로폼 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

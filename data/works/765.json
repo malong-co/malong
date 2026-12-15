@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "765",
+  "name": "여의도성모병원 FRP 마리아 상기단",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "여의도성모병원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/765-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/765-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "여의도성모병원 FRP 마리아 상기단",
+  "seo_title": "",
+  "seo_description": ""
+}

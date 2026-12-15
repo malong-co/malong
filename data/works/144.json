@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "144",
+  "name": "개인 동물 고릴라 대형 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "개인",
+  "tags": [],
+  "image": "/src/assets/images/legacy/144-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/144-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/144-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/144-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/144-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "개인 동물 고릴라 대형 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

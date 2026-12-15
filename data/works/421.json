@@ -1,30 +1,31 @@
 {
   "show": true,
   "id": "421",
-  "name": "로비 상징 조형",
+  "name": "신한은행 캐릭터 조형물",
   "types": [
-    "금속"
+    "FRP"
   ],
-  "purposes": [],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
   "regions": [
     "경기, 인천"
   ],
   "keywords": [
-    "건축미술"
+    "캐릭터"
   ],
-  "year": 2021,
-  "client": "",
-  "tags": [
-    "사인",
-    "로비"
-  ],
-  "image": "",
+  "year": 2020,
+  "client": "신한은행",
+  "tags": [],
+  "image": "/src/assets/images/legacy/421-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/421-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "신한은행 캐릭터 조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "metal"
-  ]
+  "seo_description": ""
 }

@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "778",
+  "name": "의령군화정면사무소 금속글자,하트벤치",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2022,
+  "client": "의령군화정면사무소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/778-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/778-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/778-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "의령군화정면사무소 금속글자,하트벤치",
+  "seo_title": "",
+  "seo_description": ""
+}

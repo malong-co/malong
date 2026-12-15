@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "879",
+  "name": "부산북구청 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "부산북구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/879-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/879-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "부산북구청 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

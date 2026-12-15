@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "344",
+  "name": "대전교육정보원 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "대전교육정보원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/344-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/344-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/344-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/344-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/344-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대전교육정보원 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

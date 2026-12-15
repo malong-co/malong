@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "878",
+  "name": "밀양시시설관리공단 FRP 우주인 모형",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "밀양시시설관리공단",
+  "tags": [],
+  "image": "/src/assets/images/legacy/878-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/878-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "밀양시시설관리공단 FRP 우주인 모형",
+  "seo_title": "",
+  "seo_description": ""
+}

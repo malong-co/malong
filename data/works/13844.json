@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13844",
+  "name": "청주국제공항 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "청주국제공항",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13844-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13844-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13844-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13844-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13844-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대전 마스코트 꿈돌이 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "661",
+  "name": "사단법인대전마을기업연합회 FRP 솔잎인물 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "사단법인대전마을기업연합회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/661-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/661-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "사단법인대전마을기업연합회 FRP 솔잎인물 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

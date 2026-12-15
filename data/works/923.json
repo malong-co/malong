@@ -1,0 +1,36 @@
+{
+  "show": true,
+  "id": "923",
+  "name": "오터스 FRP 포토존 조형물",
+  "types": [
+    "FRP",
+    "포토존"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2023,
+  "client": "오터스",
+  "tags": [],
+  "image": "/src/assets/images/legacy/923-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/923-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/923-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "오터스 FRP 포토존 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

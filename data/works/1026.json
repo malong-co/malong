@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "1026",
+  "name": "안중시장상인회 FRP 소 캐릭터 벤치 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "안중시장상인회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1026-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1026-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1026-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1026-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "안중시장상인회 FRP 소 캐릭터 벤치 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

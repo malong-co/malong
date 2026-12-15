@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "14016",
+  "name": "스토리위즈 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "스토리위즈",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14016-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14016-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14016-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14016-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "스토리위즈 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

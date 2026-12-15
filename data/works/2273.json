@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "2273",
+  "name": "괌정부관광청 괌관광청 DOOH 아나모픽 광고 미디어아트 영상",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2023,
+  "client": "괌정부관광청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2273-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2273-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2273-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2273-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2273-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "2314",
+  "name": "괌정부관광청 팝업스토어 '컬러오브괌(COLOR OF GUAM)' 미디어아트 영상",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2023,
+  "client": "괌정부관광청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2314-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2314-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2314-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2314-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2314-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "508",
+  "name": "초이락컨텐츠 FRP 에반,보스,히어로 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "초이락컨텐츠",
+  "tags": [],
+  "image": "/src/assets/images/legacy/508-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/508-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "초이락컨텐츠 FRP 에반,보스,히어로 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

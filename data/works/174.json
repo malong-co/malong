@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "174",
+  "name": "홍농우체국 우체통 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "홍농우체국",
+  "tags": [],
+  "image": "/src/assets/images/legacy/174-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/174-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/174-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/174-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/174-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "홍농우체국 우체통 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

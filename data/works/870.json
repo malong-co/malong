@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "870",
+  "name": "광주선명학교 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "광주선명학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/870-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/870-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "광주선명학교 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "400",
+  "name": "제천시청 의림지 FRP 캐릭터 2종",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "제천시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/400-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/400-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "제천시청 의림지 FRP 캐릭터 2종",
+  "seo_title": "",
+  "seo_description": ""
+}

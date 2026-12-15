@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "14401",
+  "name": "대전광역시 서구문화원 아트홀 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "대전광역시 서구문화원 아트홀",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14401-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14401-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14401-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14401-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대전광역시 서구문화원 아트홀 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

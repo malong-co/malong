@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "291",
+  "name": "제천청년몰 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "제천청년몰",
+  "tags": [],
+  "image": "/src/assets/images/legacy/291-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/291-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/291-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/291-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/291-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "제천청년몰 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

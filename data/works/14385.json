@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14385",
+  "name": "동해문화관광재단 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "동해문화관광재단",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14385-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14385-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14385-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14385-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14385-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "동해문화관광재단 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

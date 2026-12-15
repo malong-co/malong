@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "297",
+  "name": "청강문화산업대학교 금속 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "청강문화산업대학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/297-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/297-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/297-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/297-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/297-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "청강문화산업대학교 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

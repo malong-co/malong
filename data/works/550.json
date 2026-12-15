@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "550",
+  "name": "순천시청 EPS 책 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "순천시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/550-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/550-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "순천시청 EPS 책 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

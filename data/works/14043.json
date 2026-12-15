@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "14043",
+  "name": "서울특별시교육청 FRP 책 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "서울특별시교육청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14043-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14043-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14043-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14043-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14043-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "서울특별시교육청 FRP 책 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "138",
+  "name": "금천구청 벽화 프로젝트",
+  "types": [
+    "벽화"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "금천구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/138-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/138-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/138-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/138-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/138-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "금천구청 벽화 프로젝트",
+  "seo_title": "",
+  "seo_description": ""
+}

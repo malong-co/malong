@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "137",
+  "name": "가이스트코리아 FRP 음식 옥수수 캐릭터 벤치형 지역 홍보 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "가이스트코리아",
+  "tags": [],
+  "image": "/src/assets/images/legacy/137-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/137-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/137-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/137-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/137-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "가이스트코리아 FRP 음식 옥수수 캐릭터 벤치형 지역 홍보 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

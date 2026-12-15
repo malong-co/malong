@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13994",
+  "name": "에덴꿈의동산 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "에덴꿈의동산",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13994-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13994-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13994-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13994-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13994-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "가평 에덴꿈의동산 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

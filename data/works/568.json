@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "568",
+  "name": "초월조경 FRP 토마& 토토 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "주거단지"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "초월조경",
+  "tags": [],
+  "image": "/src/assets/images/legacy/568-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/568-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "초월조경 FRP 토마& 토토 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

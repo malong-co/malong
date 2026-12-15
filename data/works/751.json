@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "751",
+  "name": "남양주시청 미디어아트 금속 조형물 하우징 제작",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "남양주시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/751-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/751-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "남양주시청 미디어아트 금속 조형물 하우징 제작",
+  "seo_title": "",
+  "seo_description": ""
+}

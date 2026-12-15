@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "1044",
+  "name": "경기남부경찰청 브론즈 흉상 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "경기남부경찰청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1044-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1044-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1044-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1044-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1044-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경기남부경찰청 브론즈 흉상 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

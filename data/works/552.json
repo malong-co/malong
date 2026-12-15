@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "552",
+  "name": "한라산식품 FRP 꿀벌 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "제주"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "한라산식품",
+  "tags": [],
+  "image": "/src/assets/images/legacy/552-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/552-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한라산식품 FRP 꿀벌 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

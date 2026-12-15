@@ -1,0 +1,44 @@
+{
+  "show": true,
+  "id": "14071",
+  "name": "성환고등학교 FRP 캐릭터 및 글자 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "글자",
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "성환고등학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14071-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14071-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14071-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14071-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14071-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "성환고등학교 FRP 글자 및 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

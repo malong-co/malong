@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "763",
+  "name": "경주국립공원사무소 FRP 낭이 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "경주국립공원사무소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/763-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/763-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "새모형 새 모형 새조형물 새 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

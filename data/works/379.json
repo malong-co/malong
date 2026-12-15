@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "379",
+  "name": "송탄보건소 치매안심마을 벽화시공",
+  "types": [
+    "벽화"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "송탄보건소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/379-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/379-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/379-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "송탄보건소 치매안심마을 벽화시공",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "150",
+  "name": "K쇼핑 KTH 원&럽 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "K쇼핑",
+  "tags": [],
+  "image": "/src/assets/images/legacy/150-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/150-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/150-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/150-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/150-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "K쇼핑 KTH 원&럽 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

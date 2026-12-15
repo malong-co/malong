@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "560",
+  "name": "오대산국립공원사무소 FRP 긴점박이 올빼미 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "오대산국립공원사무소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/560-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/560-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "오대산국립공원사무소 FRP 긴점박이 올빼미 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

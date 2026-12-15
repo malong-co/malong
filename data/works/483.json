@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "483",
+  "name": "동대문구청 제기동도원아트빌벽화사업",
+  "types": [
+    "벽화"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "동대문구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/483-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/483-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "동대문구청 제기동도원아트빌벽화사업",
+  "seo_title": "",
+  "seo_description": ""
+}

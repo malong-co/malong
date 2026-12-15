@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "2425",
+  "name": "제주아일랜드 FRP 대형 곰 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "제주"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "제주아일랜드",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2425-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2425-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2425-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2425-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2425-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "제주아일랜드 FRP 대형 곰 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

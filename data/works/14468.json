@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "14468",
+  "name": "경남삼동면사무소 FRP 프레임 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "경남삼동면사무소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14468-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14468-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14468-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14468-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경남삼동면사무소 FRP 프레임 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "883",
+  "name": "광주관광재단 EPS 우레아 오매나 캐릭터 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "광주관광재단",
+  "tags": [],
+  "image": "/src/assets/images/legacy/883-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/883-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/883-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/883-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "광주관광재단 EPS 우레아 오매나 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

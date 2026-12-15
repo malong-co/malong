@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "4780",
+  "name": "창선면행정복지센터 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "창선면행정복지센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/4780-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/4780-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4780-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "창선면행정복지센터 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "301",
+  "name": "수돗물시민네트워크 수도꼭지 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "수돗물시민네트워크",
+  "tags": [],
+  "image": "/src/assets/images/legacy/301-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/301-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/301-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/301-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/301-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "꼭지 모형 #수도꼭지",
+  "seo_title": "",
+  "seo_description": ""
+}

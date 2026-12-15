@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "1002",
+  "name": "동화광고 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "동화광고",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1002-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1002-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1002-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1002-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1002-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

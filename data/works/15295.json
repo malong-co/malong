@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "15295",
+  "name": "에이블디자인엔터테인먼트 3D프린팅 제품 모형",
+  "types": [
+    "3D프린팅"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2025,
+  "client": "에이블디자인엔터테인먼트",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15295-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15295-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15295-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "에이블디자인엔터테인먼트 3D프린팅 제품 모형",
+  "seo_title": "",
+  "seo_description": ""
+}

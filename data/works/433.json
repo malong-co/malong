@@ -1,35 +1,31 @@
 {
   "show": true,
   "id": "433",
-  "name": "야간 경관 조형",
+  "name": "수영구청 FRP 캐릭터 조형물",
   "types": [
-    "기타",
-    "금속"
+    "FRP"
   ],
   "purposes": [
     "공공 시설물"
   ],
   "regions": [
-    "제주"
+    "부산"
   ],
   "keywords": [
-    "포토존"
+    "캐릭터"
   ],
-  "year": 2022,
-  "client": "",
-  "tags": [
-    "LED",
-    "사인",
-    "로비"
-  ],
-  "image": "",
+  "year": 2020,
+  "client": "수영구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/433-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/433-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "수영구청 FRP 캐릭터 조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "acrylic",
-    "metal"
-  ]
+  "seo_description": ""
 }

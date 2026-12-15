@@ -1,0 +1,44 @@
+{
+  "show": true,
+  "id": "334",
+  "name": "학곡리마을사업 금속 글자 조형물",
+  "types": [
+    "FRP",
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "학곡리마을사업",
+  "tags": [],
+  "image": "/src/assets/images/legacy/334-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/334-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/334-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/334-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/334-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "학곡리마을사업 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

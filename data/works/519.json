@@ -1,0 +1,32 @@
+{
+  "show": true,
+  "id": "519",
+  "name": "시흥시능곡동행정복지센터 능곡 선사유적공원 포토존 조형물",
+  "types": [
+    "기타",
+    "포토존"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2020,
+  "client": "시흥시능곡동행정복지센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/519-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/519-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "시흥시능곡동행정복지센터 능곡 선사유적공원 포토존 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

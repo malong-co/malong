@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "708",
+  "name": "경상북도정신건강복지센터 금속 하트 벤치",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "경상북도정신건강복지센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/708-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/708-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/708-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/708-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/708-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경상북도정신건강복지센터 금속 하트 벤치",
+  "seo_title": "",
+  "seo_description": ""
+}

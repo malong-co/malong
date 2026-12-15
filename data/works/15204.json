@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "15204",
+  "name": "경북대학교 호반우 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "경북대학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15204-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15204-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15204-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15204-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15204-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경북대학교 호반우 캐릭터 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

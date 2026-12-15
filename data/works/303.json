@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "303",
+  "name": "엔제리너스 커피컵 제품 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "엔제리너스",
+  "tags": [],
+  "image": "/src/assets/images/legacy/303-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/303-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/303-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/303-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/303-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "엔제리너스 커피컵 제품 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

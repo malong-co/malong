@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "866",
+  "name": "롯데월드부산 EPS 우레아 케이크 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "롯데월드부산",
+  "tags": [],
+  "image": "/src/assets/images/legacy/866-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/866-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "롯데월드부산 EPS 우레아 케이크 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "14143",
+  "name": "CJ제일제당 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "CJ제일제당",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14143-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14143-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14143-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14143-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "CJ제일제당 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

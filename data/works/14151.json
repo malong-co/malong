@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "14151",
+  "name": "디오임플란트 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "디오임플란트",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14151-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14151-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14151-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14151-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14151-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "디오임플란트 FRP 임플란트 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

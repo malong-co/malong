@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "151",
+  "name": "중소기업연수원 FRP 동물 토끼 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "중소기업연수원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/151-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/151-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/151-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/151-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/151-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "중소기업연수원 FRP 동물 토끼 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "13739",
+  "name": "SOAP2 FRP 벤치 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "SOAP2",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13739-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13739-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13739-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13739-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13739-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "SOAP2 백호돌이 벤치 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

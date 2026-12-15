@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "922",
+  "name": "차타임 FRP 버블티 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "차타임",
+  "tags": [],
+  "image": "/src/assets/images/legacy/922-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/922-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "차타임 FRP 버블티 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

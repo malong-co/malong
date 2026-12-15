@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "13737",
+  "name": "감동공간연구소 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "감동공간연구소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13737-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13737-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13737-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13737-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13737-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "감동공간연구소 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

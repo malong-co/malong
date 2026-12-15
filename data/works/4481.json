@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "4481",
+  "name": "비엠스마일 위글위글 캐릭터 조형물",
+  "types": [
+    "3D프린팅"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2025,
+  "client": "비엠스마일",
+  "tags": [],
+  "image": "/src/assets/images/legacy/4481-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/4481-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4481-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4481-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4481-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "위글위글 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

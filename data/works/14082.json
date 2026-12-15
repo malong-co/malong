@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14082",
+  "name": "갤럭시 S24 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "갤럭시 S24",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14082-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14082-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14082-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14082-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14082-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "갤럭시 S24 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

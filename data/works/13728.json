@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "13728",
+  "name": "비비씨컴퍼니 FRP 하트 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "비비씨컴퍼니",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13728-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13728-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13728-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13728-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "FRP 폴리곤 하트 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

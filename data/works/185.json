@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "185",
+  "name": "성동구청 서울숲청년소셜벤처기업 EXPO 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "성동구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/185-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/185-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/185-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/185-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/185-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "성동구청 서울숲청년소셜벤처기업 EXPO 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

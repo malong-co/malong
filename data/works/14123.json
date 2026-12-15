@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14123",
+  "name": "LEXCO 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "LEXCO",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14123-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14123-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14123-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14123-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14123-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "LEXCO 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

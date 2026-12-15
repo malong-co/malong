@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14031",
+  "name": "상상마당부산인터파크 EPS 우레아 캐릭터 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "상상마당부산인터파크",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14031-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14031-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14031-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14031-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14031-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "상상마당부산인터파크 EPS 우레아 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

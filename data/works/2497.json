@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "2497",
+  "name": "부산유아교육진흥원 FRP 캐릭터,의자 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "부산유아교육진흥원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2497-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2497-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2497-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2497-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2497-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "부산유아교육진흥원 FRP 캐릭터,의자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

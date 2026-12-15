@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "14235",
+  "name": "이래서 밤새먹소 안산시청점 EPS 황소 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "이래서 밤새먹소 안산시청점",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14235-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14235-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14235-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14235-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14235-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "이래서 밤새먹소 안산시청점 EPS 황소 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

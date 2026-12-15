@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "544",
+  "name": "태평양해양과학기지 스티로폼 글자 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "태평양해양과학기지",
+  "tags": [],
+  "image": "/src/assets/images/legacy/544-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/544-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "태평양해양과학기지 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,31 +1,27 @@
 {
   "show": true,
   "id": "402",
-  "name": "캐릭터 마스코트",
+  "name": "DMEC DMEC 신사옥 건축물 미술작품",
   "types": [
-    "FRP"
+    "기타"
   ],
   "purposes": [
-    "기업·브랜드홍보"
+    "호텔·레저·업무시설"
   ],
-  "regions": [
-    "경기, 인천"
-  ],
-  "keywords": [
-    "캐릭터"
-  ],
-  "year": 2023,
-  "client": "",
-  "tags": [
-    "곡면"
-  ],
-  "image": "",
+  "regions": [],
+  "keywords": [],
+  "year": 2020,
+  "client": "DMEC",
+  "tags": [],
+  "image": "/src/assets/images/legacy/402-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/402-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "DMEC DMEC 신사옥 건축물 미술작품",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "frp"
-  ]
+  "seo_description": ""
 }

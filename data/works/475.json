@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "475",
+  "name": "영주시청 FRP 힐리 캐릭터 입식형,벤치형 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "영주시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/475-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/475-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "영주시청 FRP 힐리 캐릭터 입식형,벤치형 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

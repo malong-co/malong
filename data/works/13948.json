@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13948",
+  "name": "진주제일병원 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "진주제일병원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13948-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13948-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13948-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13948-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13948-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "진주제일병원 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

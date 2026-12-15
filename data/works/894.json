@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "894",
+  "name": "라코스테 EPS 우레아 악어 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "라코스테",
+  "tags": [],
+  "image": "/src/assets/images/legacy/894-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/894-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/894-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "라코스테 EPS 우레아 악어 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

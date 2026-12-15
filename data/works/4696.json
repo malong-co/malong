@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "4696",
+  "name": "경상남도청 스티로폼 EPS 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "경상남도청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/4696-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/4696-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4696-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4696-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4696-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "공기관 스티로폼 EPS 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

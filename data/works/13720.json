@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13720",
+  "name": "한국국제협력단 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "한국국제협력단",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13720-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13720-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13720-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13720-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13720-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "FRP 코이카 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

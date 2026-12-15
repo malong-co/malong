@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "2464",
+  "name": "인천대학교 UNIZONE 금속 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "인천대학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2464-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2464-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "인천대학교 UNIZONE 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

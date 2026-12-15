@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "396",
+  "name": "다도해해상국립공원 FRP 상괭이 캐릭터",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "다도해해상국립공원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/396-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/396-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "다도해해상국립공원 FRP 상괭이 캐릭터",
+  "seo_title": "",
+  "seo_description": ""
+}

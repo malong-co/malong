@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "847",
+  "name": "안양만안치매안심센터 FRP 단비 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "안양만안치매안심센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/847-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/847-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "안양만안치매안심센터 FRP 단비 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

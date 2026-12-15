@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "2467",
+  "name": "하남시청 미사문화거리 상징 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "하남시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2467-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2467-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2467-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2467-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2467-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "하남시청 미사문화거리 상징 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

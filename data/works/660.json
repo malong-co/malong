@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "660",
+  "name": "송파어린이문화회관 솔이 송이 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "송파어린이문화회관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/660-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/660-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/660-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "송파어린이문화회관 솔이 송이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

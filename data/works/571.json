@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "571",
+  "name": "시흥시 마스코트 FRP 해로&토로 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "시흥시",
+  "tags": [],
+  "image": "/src/assets/images/legacy/571-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/571-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "시흥시 마스코트 FRP 해로&토로 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

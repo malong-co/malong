@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "77",
+  "name": "국민연금 FRP 캐릭터 브랜드 홍보 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "국민연금",
+  "tags": [],
+  "image": "/src/assets/images/legacy/77-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/77-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/77-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/77-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/77-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "- 프로젝트 넘버: 1507_12",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "13867",
+  "name": "청주 월용리 청주 월용리 상징 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "청주 월용리",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13867-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13867-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13867-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13867-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "청주 월용리 알루미늄 상징조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

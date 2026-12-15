@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "933",
+  "name": "파주시청 FRP 문준경 전도사 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "파주시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/933-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/933-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/933-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "파주시청 FRP 문준경 전도사 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

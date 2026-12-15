@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "490",
+  "name": "월악산국립공원 FRP 깃대종 산양 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "월악산국립공원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/490-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/490-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

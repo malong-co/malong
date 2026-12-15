@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "2319",
+  "name": "다섯번째계절 제주 복합문화공간 다섯번째계절 미디어아트 영상",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "제주"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "다섯번째계절",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2319-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2319-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2319-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2319-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2319-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

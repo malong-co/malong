@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "1075",
+  "name": "디저트플래넷 EPS 우레아 캐릭터 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "디저트플래넷",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1075-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1075-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1075-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1075-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

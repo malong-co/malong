@@ -1,31 +1,29 @@
 {
   "show": true,
   "id": "405",
-  "name": "공공 아트 오브제",
+  "name": "충남다사랑학교 스테인리스 상징조형물",
   "types": [
-    "FRP"
+    "금속"
   ],
   "purposes": [
     "공공 시설물"
   ],
   "regions": [
-    "서울"
+    "충청, 대전, 세종"
   ],
-  "keywords": [
-    "캐릭터"
-  ],
-  "year": 2022,
-  "client": "",
-  "tags": [
-    "곡면"
-  ],
-  "image": "",
+  "keywords": [],
+  "year": 2020,
+  "client": "충남다사랑학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/405-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/405-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "충남다사랑학교 스테인리스 상징조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "frp"
-  ]
+  "seo_description": ""
 }

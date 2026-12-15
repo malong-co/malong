@@ -1,35 +1,32 @@
 {
   "show": true,
   "id": "424",
-  "name": "기업 로고 조형",
+  "name": "벡스코 포토존 조형물",
   "types": [
     "금속",
-    "기타"
+    "포토존"
   ],
   "purposes": [
     "기업·브랜드홍보"
   ],
   "regions": [
-    "경기, 인천"
+    "부산"
   ],
   "keywords": [
     "포토존"
   ],
-  "year": 2023,
-  "client": "",
-  "tags": [
-    "사인",
-    "로비",
-    "LED"
-  ],
-  "image": "",
+  "year": 2020,
+  "client": "벡스코",
+  "tags": [],
+  "image": "/src/assets/images/legacy/424-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/424-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "벡스코 포토존 조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "metal",
-    "acrylic"
-  ]
+  "seo_description": ""
 }

@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "292",
+  "name": "제이디개발 양양서프리조트 건축물 미술작품",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "제이디개발",
+  "tags": [],
+  "image": "/src/assets/images/legacy/292-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/292-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/292-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/292-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/292-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "제이디개발 양양서프리조트 건축물 미술작품",
+  "seo_title": "",
+  "seo_description": ""
+}

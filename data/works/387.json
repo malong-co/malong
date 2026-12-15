@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "387",
+  "name": "보령시청 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "보령시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/387-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/387-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/387-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

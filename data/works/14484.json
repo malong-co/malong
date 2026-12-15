@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "14484",
+  "name": "한국생산성본부 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "한국생산성본부",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14484-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14484-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14484-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14484-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국생산성본부 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

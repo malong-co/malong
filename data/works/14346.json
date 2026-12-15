@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14346",
+  "name": "서울에너지공사 FRP 큐브 글자 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "서울에너지공사",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14346-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14346-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14346-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14346-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14346-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "서울에너지공사 FRP 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

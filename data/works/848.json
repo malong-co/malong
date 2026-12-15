@@ -1,0 +1,32 @@
+{
+  "show": true,
+  "id": "848",
+  "name": "흥천면사무소 갑돌이 갑순이 캐릭터 조형물",
+  "types": [
+    "FRP",
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "흥천면사무소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/848-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/848-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "흥천면사무소 갑돌이 갑순이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

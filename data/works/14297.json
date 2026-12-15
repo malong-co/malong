@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "14297",
+  "name": "GFORE FRP 트로피 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "GFORE",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14297-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14297-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14297-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14297-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14297-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "GFORE FRP 트로피 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

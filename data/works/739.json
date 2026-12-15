@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "739",
+  "name": "영등포구청 영등포 안양천 FRP 프레임 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "영등포구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/739-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/739-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "영등포구청 영등포 안양천 FRP 프레임 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

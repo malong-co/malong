@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "744",
+  "name": "CJ ONE FRP 원스타 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "CJ ONE",
+  "tags": [],
+  "image": "/src/assets/images/legacy/744-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/744-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "CJ ONE FRP 원스타 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

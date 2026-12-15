@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "815",
+  "name": "제천국제음악영화제 EPS조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "제천국제음악영화제",
+  "tags": [],
+  "image": "/src/assets/images/legacy/815-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/815-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "제천국제음악영화제 EPS조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,45 @@
+{
+  "show": true,
+  "id": "260",
+  "name": "용산전쟁기념관 FRP 동물 캐릭터 포토존 조형물",
+  "types": [
+    "FRP",
+    "포토존"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터",
+    "포토존"
+  ],
+  "year": 2020,
+  "client": "용산전쟁기념관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/260-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/260-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/260-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/260-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/260-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "물 모형",
+  "seo_title": "",
+  "seo_description": ""
+}

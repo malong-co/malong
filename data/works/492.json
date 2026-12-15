@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "492",
+  "name": "SK텔레콤 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "SK텔레콤",
+  "tags": [],
+  "image": "/src/assets/images/legacy/492-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/492-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "SK텔레콤 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "998",
+  "name": "에스아이디 브론즈 이중섭 황소 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "에스아이디",
+  "tags": [],
+  "image": "/src/assets/images/legacy/998-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/998-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/998-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/998-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/998-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "에스아이디 브론즈 황소 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "506",
+  "name": "순창발효테마파크 발효소스토굴 GRC 인공바위",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "순창발효테마파크",
+  "tags": [],
+  "image": "/src/assets/images/legacy/506-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/506-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "순창발효테마파크 발효소스토굴 GRC 인공바위",
+  "seo_title": "",
+  "seo_description": ""
+}

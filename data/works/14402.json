@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14402",
+  "name": "설악산국립공원 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "설악산국립공원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14402-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14402-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14402-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14402-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14402-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "설악산국립공원 FRP 깃대종 산양 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

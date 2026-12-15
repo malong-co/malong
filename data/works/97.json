@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "97",
+  "name": "서울우유 서울우유조형물",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "서울우유",
+  "tags": [],
+  "image": "/src/assets/images/legacy/97-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/97-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/97-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/97-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/97-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "서울우유 서울우유조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

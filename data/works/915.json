@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "915",
+  "name": "펀플랜 FRP 빵빵이 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "펀플랜",
+  "tags": [],
+  "image": "/src/assets/images/legacy/915-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/915-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "펀플랜 FRP 빵빵이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

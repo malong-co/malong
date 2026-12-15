@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "15251",
+  "name": "사상구육아종합지원센터 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "사상구육아종합지원센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15251-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15251-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15251-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "사상구육아종합지원센터 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

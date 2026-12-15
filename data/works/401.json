@@ -1,32 +1,29 @@
 {
   "show": true,
   "id": "401",
-  "name": "곡면 포토존",
+  "name": "부산시청 FRP 여우 조형물",
   "types": [
-    "FRP",
-    "포토존"
+    "FRP"
   ],
   "purposes": [
-    "기업·브랜드홍보"
+    "공공 시설물"
   ],
   "regions": [
-    "서울"
+    "부산"
   ],
-  "keywords": [
-    "캐릭터"
-  ],
-  "year": 2024,
-  "client": "",
-  "tags": [
-    "곡면"
-  ],
-  "image": "",
+  "keywords": [],
+  "year": 2020,
+  "client": "부산시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/401-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/401-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "부산시청 FRP 여우 조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "frp"
-  ]
+  "seo_description": ""
 }

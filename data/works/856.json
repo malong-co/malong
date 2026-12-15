@@ -1,0 +1,26 @@
+{
+  "show": true,
+  "id": "856",
+  "name": "서울서진학교 서니지니 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "서울서진학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/856-1.webp",
+  "alt": "",
+  "gallery": [],
+  "desc": "서울서진학교 서니지니 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

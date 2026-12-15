@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "305",
+  "name": "꿈틀로스퀘어 금속 상징 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2020,
+  "client": "꿈틀로스퀘어",
+  "tags": [],
+  "image": "/src/assets/images/legacy/305-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/305-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/305-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/305-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/305-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "꿈틀로스퀘어 금속 상징 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13736",
+  "name": "한국마사회 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "제주"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "한국마사회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13736-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13736-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13736-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13736-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13736-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국마사회 말마 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

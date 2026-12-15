@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "15087",
+  "name": "아르고스 조르단 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "아르고스",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15087-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15087-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15087-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15087-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15087-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "아르고스 조르단 캐릭터 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

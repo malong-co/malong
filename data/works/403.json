@@ -1,7 +1,7 @@
 {
   "show": true,
   "id": "403",
-  "name": "벤치형 조형물",
+  "name": "광양희망도서관 곰 캐릭터 조형물",
   "types": [
     "FRP"
   ],
@@ -9,23 +9,23 @@
     "공공 시설물"
   ],
   "regions": [
-    "제주"
+    "전라, 광주"
   ],
   "keywords": [
     "캐릭터"
   ],
-  "year": 2024,
-  "client": "",
-  "tags": [
-    "곡면"
-  ],
-  "image": "",
+  "year": 2020,
+  "client": "광양희망도서관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/403-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/403-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "광양희망도서관 곰 캐릭터 조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "frp"
-  ]
+  "seo_description": ""
 }

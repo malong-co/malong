@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "13842",
+  "name": "안성시환경교육센터 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "안성시환경교육센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13842-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13842-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13842-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13842-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "안성시환경교육센터 FRP 몽이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

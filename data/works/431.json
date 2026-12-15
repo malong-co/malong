@@ -1,31 +1,31 @@
 {
   "show": true,
   "id": "431",
-  "name": "LED 포토존",
+  "name": "고려대학교의료원 FRP 호의랑 캐릭터 조형물",
   "types": [
-    "포토존"
+    "FRP"
   ],
   "purposes": [
-    "기업·브랜드홍보"
+    "공공 시설물"
   ],
   "regions": [
-    "충청, 대전, 세종"
+    "서울"
   ],
   "keywords": [
-    "포토존"
+    "캐릭터"
   ],
   "year": 2020,
-  "client": "",
-  "tags": [
-    "LED"
-  ],
-  "image": "",
+  "client": "고려대학교의료원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/431-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/431-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "고려대학교의료원 FRP 호의랑 캐릭터 조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "acrylic"
-  ]
+  "seo_description": ""
 }

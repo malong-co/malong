@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "147",
+  "name": "청산종합건설 FRP 동물 돌고래 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "청산종합건설",
+  "tags": [],
+  "image": "/src/assets/images/legacy/147-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/147-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/147-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/147-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/147-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "청산종합건설 FRP 동물 돌고래 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

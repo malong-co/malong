@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "810",
+  "name": "포스코 FRP 포석호 캐릭터 3종",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "포스코",
+  "tags": [],
+  "image": "/src/assets/images/legacy/810-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/810-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/810-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "포스코 FRP 포석호 캐릭터 3종",
+  "seo_title": "",
+  "seo_description": ""
+}

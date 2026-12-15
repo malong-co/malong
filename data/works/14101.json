@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14101",
+  "name": "부산동성고등학교 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "부산동성고등학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14101-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14101-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14101-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14101-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14101-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "부산동성고등학교 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

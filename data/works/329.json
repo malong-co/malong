@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "329",
+  "name": "쿠우쿠우 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "쿠우쿠우",
+  "tags": [],
+  "image": "/src/assets/images/legacy/329-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/329-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/329-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/329-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/329-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "쿠우쿠우 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "71",
+  "name": "대상문화재단 황동 브론즈 흉상 동상 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "대상문화재단",
+  "tags": [],
+  "image": "/src/assets/images/legacy/71-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/71-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/71-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대상문화재단 황동 브론즈 흉상 동상 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

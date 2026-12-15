@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "752",
+  "name": "롯데지알에스 FRP 랑콩뜨레 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "롯데지알에스",
+  "tags": [],
+  "image": "/src/assets/images/legacy/752-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/752-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "롯데지알에스 FRP 랑콩뜨레 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

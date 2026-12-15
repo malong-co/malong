@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "428",
+  "name": "평택보건소 치매안심센터 벽화시공",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "평택보건소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/428-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/428-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "평택보건소 치매안심센터 벽화시공",
+  "seo_title": "",
+  "seo_description": ""
+}

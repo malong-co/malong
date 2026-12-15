@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13822",
+  "name": "진안군청 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "진안군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13822-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13822-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13822-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13822-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13822-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "진안군청 FRP 빠망이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

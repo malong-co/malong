@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "2320",
+  "name": "국립세계문자박물관 국립세계문자박물관 개관식 미디어파사드 영상",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "국립세계문자박물관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2320-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2320-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2320-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2320-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2320-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "950",
+  "name": "롯데칠성 EPS 조형물 4종 제작",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "롯데칠성",
+  "tags": [],
+  "image": "/src/assets/images/legacy/950-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/950-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/950-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/950-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

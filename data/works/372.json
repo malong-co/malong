@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "372",
+  "name": "만월호텔 GRC 인공분수",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "만월호텔",
+  "tags": [],
+  "image": "/src/assets/images/legacy/372-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/372-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "만월호텔 GRC 인공분수",
+  "seo_title": "",
+  "seo_description": ""
+}

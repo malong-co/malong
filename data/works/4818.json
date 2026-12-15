@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "4818",
+  "name": "강원 동계청소년올림픽대회 FRP 뭉초 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "강원 동계청소년올림픽대회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/4818-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/4818-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4818-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4818-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4818-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "FRP 뭉초 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "322",
+  "name": "이차돌 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "이차돌",
+  "tags": [],
+  "image": "/src/assets/images/legacy/322-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/322-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/322-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/322-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/322-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "이차돌 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13939",
+  "name": "통영시 해양보호구역 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "통영시 해양보호구역",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13939-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13939-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13939-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13939-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13939-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "통영시 선촌마을 해양보호구역 액자형 포토존 FRP 해마 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

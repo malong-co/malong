@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "2300",
+  "name": "식생활교육국민네트워크 2024 식생활교육 박람회 '쌀이의 모험' 미디어아트 팝업 전시",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2023,
+  "client": "식생활교육국민네트워크",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2300-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2300-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2300-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2300-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2300-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

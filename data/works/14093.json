@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14093",
+  "name": "한국경영자총협회 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "한국경영자총협회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14093-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14093-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14093-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14093-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14093-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국경영자총협회 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

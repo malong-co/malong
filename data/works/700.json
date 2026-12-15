@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "700",
+  "name": "킹덤프렌즈 FRP 킹덤 프랜즈 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "킹덤프렌즈",
+  "tags": [],
+  "image": "/src/assets/images/legacy/700-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/700-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "킹덤프렌즈 FRP 킹덤 프랜즈 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

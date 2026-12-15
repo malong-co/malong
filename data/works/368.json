@@ -1,0 +1,32 @@
+{
+  "show": true,
+  "id": "368",
+  "name": "보령우유 FRP 우유 캐릭터 및 로고조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "글자",
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "보령우유",
+  "tags": [],
+  "image": "/src/assets/images/legacy/368-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/368-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "보령우유 FRP 우유 캐릭터 및 로고조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

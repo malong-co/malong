@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14141",
+  "name": "스튜디오341 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "스튜디오341",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14141-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14141-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14141-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14141-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14141-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "스튜디오341 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

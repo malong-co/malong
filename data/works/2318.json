@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "2318",
+  "name": "아토팜 동물친구들과 함께하는 숲 속 여행' 미디어아트 영상",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2023,
+  "client": "아토팜",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2318-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2318-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2318-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2318-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2318-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

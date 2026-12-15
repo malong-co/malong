@@ -1,0 +1,27 @@
+{
+  "show": true,
+  "id": "393",
+  "name": "말표산업 FRP 동물 말 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2020,
+  "client": "말표산업",
+  "tags": [],
+  "image": "/src/assets/images/legacy/393-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/393-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "말표산업 FRP 동물 말 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

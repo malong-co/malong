@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "89",
+  "name": "앰배서더호텔그룹 노보텔앰배서더레지던스 건축물 미술작품",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2020,
+  "client": "앰배서더호텔그룹",
+  "tags": [],
+  "image": "/src/assets/images/legacy/89-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/89-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/89-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/89-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/89-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "앰배서더호텔그룹 노보텔앰배서더레지던스 건축물 미술작품",
+  "seo_title": "",
+  "seo_description": ""
+}

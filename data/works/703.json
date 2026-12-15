@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "703",
+  "name": "김포시청 금속 글자 벤치 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2021,
+  "client": "김포시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/703-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/703-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "김포시청 금속 글자 벤치 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "920",
+  "name": "청송건설 금속 사과 조형물 제작",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "청송건설",
+  "tags": [],
+  "image": "/src/assets/images/legacy/920-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/920-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "청송건설 금속 사과 조형물 제작",
+  "seo_title": "",
+  "seo_description": ""
+}

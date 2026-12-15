@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "525",
+  "name": "서울시청 용답동 청년주택 건축물 미술작품",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "서울시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/525-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/525-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/525-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "서울시청 용답동 청년주택 건축물 미술작품",
+  "seo_title": "",
+  "seo_description": ""
+}

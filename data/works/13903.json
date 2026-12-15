@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "13903",
+  "name": "불갑산도립공원 금속 가공 랜드마크 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [],
+  "year": 2025,
+  "client": "불갑산도립공원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13903-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13903-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13903-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13903-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국도로공사 금속 상징 조형물 및 웰컴싸인",
+  "seo_title": "",
+  "seo_description": ""
+}

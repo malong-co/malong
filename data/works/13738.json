@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "13738",
+  "name": "646미터퍼세크 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "제주"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "646미터퍼세크",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13738-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13738-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13738-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13738-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "646미터퍼세크 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

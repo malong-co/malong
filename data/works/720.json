@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "720",
+  "name": "KWECO 스탠 금속 액자 프레임 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "KWECO",
+  "tags": [],
+  "image": "/src/assets/images/legacy/720-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/720-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "KWECO 스탠 금속 액자 프레임 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "124",
+  "name": "한진중공업 청동조형물",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "한진중공업",
+  "tags": [],
+  "image": "/src/assets/images/legacy/124-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/124-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/124-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/124-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/124-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한진중공업 청동조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

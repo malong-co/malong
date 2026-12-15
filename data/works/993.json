@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "993",
+  "name": "아르케랜드 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "아르케랜드",
+  "tags": [],
+  "image": "/src/assets/images/legacy/993-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/993-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/993-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/993-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/993-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

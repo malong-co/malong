@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "813",
+  "name": "성북구청 장곡 벽화 시공",
+  "types": [
+    "벽화"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "성북구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/813-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/813-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "성북구청 장곡 벽화 시공",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13754",
+  "name": "영등포구청 FRP 캐릭터 조형물 및 금속 캐릭터 벤치",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "영등포구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13754-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13754-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13754-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13754-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13754-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "영등포구청 FRP 캐릭터 조형물 및 금속 캐릭터 벤치",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "891",
+  "name": "인천국제공항 FRP 쿠키런 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "인천국제공항",
+  "tags": [],
+  "image": "/src/assets/images/legacy/891-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/891-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "인천국제공항 FRP 쿠키런 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

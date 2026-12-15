@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "491",
+  "name": "서울특별시교육청 포토존 조형물, 간판",
+  "types": [
+    "FRP",
+    "금속",
+    "포토존"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2020,
+  "client": "서울특별시교육청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/491-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/491-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "서울특별시교육청 포토존 조형물, 간판",
+  "seo_title": "",
+  "seo_description": ""
+}

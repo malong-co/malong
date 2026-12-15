@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "183",
+  "name": "이동막걸리 캐릭터 FRP 과일 복숭아 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "이동막걸리",
+  "tags": [],
+  "image": "/src/assets/images/legacy/183-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/183-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/183-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/183-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/183-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "이동막걸리 캐릭터 FRP 과일 복숭아 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

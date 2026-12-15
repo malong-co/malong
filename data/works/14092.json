@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "14092",
+  "name": "부산대 법학전문대학원 정의의여신상조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "부산대 법학전문대학원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14092-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14092-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14092-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14092-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14092-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "부산대 법전원 정의여신상 브론즈 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14469",
+  "name": "스타트업네이션코리아 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "스타트업네이션코리아",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14469-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14469-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14469-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14469-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14469-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "스타트업 네이션 코리아 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

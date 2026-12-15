@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "2312",
+  "name": "곡성군청 곡성 청년센터 '청춘을 여행하다' 미디어아트 영상",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "곡성군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2312-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2312-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2312-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2312-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2312-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

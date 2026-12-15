@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "139",
+  "name": "에버세이브 골프공 제품 모형 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "에버세이브",
+  "tags": [],
+  "image": "/src/assets/images/legacy/139-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/139-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/139-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/139-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/139-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "에버세이브 골프공 제품 모형 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

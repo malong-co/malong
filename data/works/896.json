@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "896",
+  "name": "치악산국립공원 FRP 물두꺼비 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "치악산국립공원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/896-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/896-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/896-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "치악산국립공원 FRP 물두꺼비 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "839",
+  "name": "동작구청 금속 간판 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "동작구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/839-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/839-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "동작구청 금속 간판 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

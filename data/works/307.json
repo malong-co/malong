@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "307",
+  "name": "니나니스캔디 롤리팝 대형 사탕 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "니나니스캔디",
+  "tags": [],
+  "image": "/src/assets/images/legacy/307-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/307-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/307-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/307-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/307-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "니나니스캔디 롤리팝 대형 사탕 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

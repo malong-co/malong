@@ -1,0 +1,32 @@
+{
+  "show": true,
+  "id": "497",
+  "name": "송파구청 FRP 캐릭터 조형물",
+  "types": [
+    "FRP",
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "송파구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/497-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/497-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "송파구청 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

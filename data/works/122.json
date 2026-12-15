@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "122",
+  "name": "그람디자인 아파트 조경 조형물",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "주거단지"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "그람디자인",
+  "tags": [],
+  "image": "/src/assets/images/legacy/122-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/122-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/122-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/122-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/122-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "그람디자인 아파트 조경 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

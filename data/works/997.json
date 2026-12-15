@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "997",
+  "name": "벡스코 금속 글자 포토존 조형물",
+  "types": [
+    "금속",
+    "포토존"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "글자",
+    "포토존"
+  ],
+  "year": 2022,
+  "client": "벡스코",
+  "tags": [],
+  "image": "/src/assets/images/legacy/997-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/997-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/997-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/997-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "벡스코 금속 글자 포토존 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

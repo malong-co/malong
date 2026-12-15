@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "540",
+  "name": "산정중학교 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "산정중학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/540-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/540-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "산정중학교 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

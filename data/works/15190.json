@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "15190",
+  "name": "대한성형외과학회 스티로폼 행사 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "대한성형외과학회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15190-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15190-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "다이렉트엔터테인먼트 스티로폼 행사 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

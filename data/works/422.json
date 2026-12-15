@@ -1,30 +1,43 @@
 {
   "show": true,
   "id": "422",
-  "name": "스테인리스 사인",
+  "name": "트니월드 FRP 캐릭터 3종 조형물",
   "types": [
-    "금속"
+    "FRP"
   ],
-  "purposes": [],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
   "regions": [
-    "경기, 인천"
+    "서울"
   ],
   "keywords": [
-    "건축미술"
+    "캐릭터"
   ],
   "year": 2020,
-  "client": "",
-  "tags": [
-    "사인",
-    "로비"
-  ],
-  "image": "",
+  "client": "트니월드",
+  "tags": [],
+  "image": "/src/assets/images/legacy/422-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/422-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/422-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/422-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/422-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "트니월드 FRP 캐릭터 3종 조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "metal"
-  ]
+  "seo_description": ""
 }

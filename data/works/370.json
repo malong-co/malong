@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "370",
+  "name": "춘천번개시장 FRP 닥종이 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "춘천번개시장",
+  "tags": [],
+  "image": "/src/assets/images/legacy/370-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/370-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/370-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "춘천번개시장 FRP 닥종이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

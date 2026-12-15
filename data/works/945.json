@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "945",
+  "name": "경희대학교 EPS 우레아 글자 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "경희대학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/945-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/945-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경희대학교 EPS 우레아 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

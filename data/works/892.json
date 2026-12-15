@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "892",
+  "name": "롯데월드 EPS 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "롯데월드",
+  "tags": [],
+  "image": "/src/assets/images/legacy/892-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/892-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "롯데월드 EPS 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

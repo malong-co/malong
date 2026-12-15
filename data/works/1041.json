@@ -1,0 +1,26 @@
+{
+  "show": true,
+  "id": "1041",
+  "name": "리스퀘어 고양이 캐릭터 벤치",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "리스퀘어",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1041-1.webp",
+  "alt": "",
+  "gallery": [],
+  "desc": "리스퀘어 고양이 캐릭터 벤치",
+  "seo_title": "",
+  "seo_description": ""
+}

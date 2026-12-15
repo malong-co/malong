@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "532",
+  "name": "롯데몰 FRP 김포롯데몰 캐릭터 벤치 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "롯데몰",
+  "tags": [],
+  "image": "/src/assets/images/legacy/532-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/532-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/532-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/532-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/532-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "롯데몰 FRP 김포롯데몰 캐릭터 벤치 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

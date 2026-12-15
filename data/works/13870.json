@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13870",
+  "name": "대전시청 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "대전시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13870-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13870-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13870-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13870-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13870-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대전시청 FRP 꿈돌이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

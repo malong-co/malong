@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "88",
+  "name": "보령머드체험관 FRP 행사 홍보 벤치형 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "보령머드체험관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/88-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/88-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/88-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/88-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/88-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "- 프로젝트 넘버: 1511_02",
+  "seo_title": "",
+  "seo_description": ""
+}

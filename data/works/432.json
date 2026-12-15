@@ -1,31 +1,29 @@
 {
   "show": true,
   "id": "432",
-  "name": "투광 네온 사인",
+  "name": "경주시청 브론즈 보부상&할머니 조형물",
   "types": [
-    "기타"
+    "금속"
   ],
   "purposes": [
-    "기업·브랜드홍보"
+    "공공 시설물"
   ],
   "regions": [
-    "제주"
+    "경상, 대구"
   ],
-  "keywords": [
-    "포토존"
-  ],
-  "year": 2023,
-  "client": "",
-  "tags": [
-    "LED"
-  ],
-  "image": "",
+  "keywords": [],
+  "year": 2020,
+  "client": "경주시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/432-1.webp",
   "alt": "",
-  "gallery": [],
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/432-2.webp",
+      "alt": ""
+    }
+  ],
   "desc": "",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "acrylic"
-  ]
+  "seo_description": ""
 }

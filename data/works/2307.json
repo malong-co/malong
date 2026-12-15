@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "2307",
+  "name": "부산광역시 ‘피란수도 부산 문화유산 야행’ 대형 미디어 파사드 영상",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "부산광역시",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2307-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2307-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2307-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2307-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2307-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

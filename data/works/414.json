@@ -1,35 +1,35 @@
 {
   "show": true,
   "id": "414",
-  "name": "전시 연출 오브제",
+  "name": "전주 어린이 박물관 FRP 캐릭터 조형물 4종",
   "types": [
-    "스티로폼",
     "FRP"
   ],
   "purposes": [
-    "행사·전시·이벤트"
+    "공공 시설물"
   ],
   "regions": [
-    "경기, 인천"
+    "전라, 광주"
   ],
   "keywords": [
     "캐릭터"
   ],
   "year": 2020,
-  "client": "",
-  "tags": [
-    "대형",
-    "단기",
-    "곡면"
-  ],
-  "image": "",
+  "client": "전주 어린이 박물관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/414-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/414-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/414-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "전주 어린이 박물관 FRP 캐릭터 조형물 4종",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "eps",
-    "frp"
-  ]
+  "seo_description": ""
 }

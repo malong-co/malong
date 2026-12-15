@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13856",
+  "name": "천안시 장애인 종합체육관 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "천안시 장애인 종합체육관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13856-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13856-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13856-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13856-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13856-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "천안시 장애인 종합체육관 FRP 반다비 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

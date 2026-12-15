@@ -1,0 +1,32 @@
+{
+  "show": true,
+  "id": "390",
+  "name": "가평군청 자라섬 프레임 포토존 조형물",
+  "types": [
+    "금속",
+    "포토존"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2020,
+  "client": "가평군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/390-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/390-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "가평군청 자라섬 프레임 포토존 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

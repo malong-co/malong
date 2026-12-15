@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "874",
+  "name": "봉포머구리집 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "봉포머구리집",
+  "tags": [],
+  "image": "/src/assets/images/legacy/874-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/874-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "봉포머구리집 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

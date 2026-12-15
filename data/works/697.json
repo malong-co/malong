@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "697",
+  "name": "한국폴리텍대학로봇캠퍼스 FRP 상징 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "한국폴리텍대학로봇캠퍼스",
+  "tags": [],
+  "image": "/src/assets/images/legacy/697-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/697-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국폴리텍대학로봇캠퍼스 FRP 상징 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

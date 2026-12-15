@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "555",
+  "name": "경상북도농업기술원 FRP 꿈농이 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "경상북도농업기술원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/555-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/555-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경상북도농업기술원 FRP 꿈농이 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "340",
+  "name": "해강건축 울산키즈오트파크 벽화",
+  "types": [
+    "벽화"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "해강건축",
+  "tags": [],
+  "image": "/src/assets/images/legacy/340-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/340-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/340-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/340-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/340-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "해강건축 울산키즈오트파크 벽화",
+  "seo_title": "",
+  "seo_description": ""
+}

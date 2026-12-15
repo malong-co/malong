@@ -1,0 +1,36 @@
+{
+  "show": true,
+  "id": "15231",
+  "name": "금호조경건설 세종시청 포토존 조형물",
+  "types": [
+    "기타",
+    "포토존"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2024,
+  "client": "금호조경건설",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15231-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15231-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15231-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "세종시청 포토존 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

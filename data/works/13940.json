@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13940",
+  "name": "PMG KOREA 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "PMG KOREA",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13940-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13940-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13940-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13940-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13940-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "항공사 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

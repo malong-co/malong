@@ -1,30 +1,31 @@
 {
   "show": true,
   "id": "412",
-  "name": "행사장 아치 게이트",
+  "name": "안양양지초등학교 FRP 캐릭터 조형물",
   "types": [
-    "스티로폼"
+    "FRP"
   ],
   "purposes": [
-    "행사·전시·이벤트"
+    "공공 시설물"
   ],
   "regions": [
     "경기, 인천"
   ],
-  "keywords": [],
-  "year": 2022,
-  "client": "",
-  "tags": [
-    "대형",
-    "단기"
+  "keywords": [
+    "캐릭터"
   ],
-  "image": "",
+  "year": 2020,
+  "client": "안양양지초등학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/412-1.webp",
   "alt": "",
-  "gallery": [],
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/412-2.webp",
+      "alt": ""
+    }
+  ],
   "desc": "",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "eps"
-  ]
+  "seo_description": ""
 }

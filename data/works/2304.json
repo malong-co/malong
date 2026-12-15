@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "2304",
+  "name": "한화 판버러 에어쇼 한화 부스 미디어아트",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2023,
+  "client": "한화",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2304-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2304-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2304-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2304-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2304-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

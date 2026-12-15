@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "130",
+  "name": "세원ICT 미술품 심의 동물 풍선 작품",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "세원ICT",
+  "tags": [],
+  "image": "/src/assets/images/legacy/130-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/130-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/130-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/130-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/130-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "세원ICT 미술품 심의 동물 풍선 작품",
+  "seo_title": "",
+  "seo_description": ""
+}

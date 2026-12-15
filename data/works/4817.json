@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "4817",
+  "name": "예성 FRP 캐릭터 조형물 4종",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "예성",
+  "tags": [],
+  "image": "/src/assets/images/legacy/4817-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/4817-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4817-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4817-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4817-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "95",
+  "name": "국립수산과학원 FRP 동물 돌고래 기관 홍보 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "국립수산과학원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/95-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/95-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/95-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/95-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/95-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "- 프로젝트 넘버: 1512_04",
+  "seo_title": "",
+  "seo_description": ""
+}

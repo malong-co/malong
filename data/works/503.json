@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "503",
+  "name": "대전시청 대청댐 스텐 글자조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "대전시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/503-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/503-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대전시청 대청댐 스텐 글자조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

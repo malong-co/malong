@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "133",
+  "name": "김제시청 음식 파프리카 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "김제시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/133-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/133-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/133-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/133-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/133-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "김제시청 음식 파프리카 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

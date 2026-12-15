@@ -1,0 +1,44 @@
+{
+  "show": true,
+  "id": "13781",
+  "name": "사하구청 FRP 포토존 조형물",
+  "types": [
+    "FRP",
+    "포토존"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2024,
+  "client": "사하구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13781-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13781-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13781-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13781-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13781-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "사하구청 어린왕자 포토존 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

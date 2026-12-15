@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "927",
+  "name": "연세대학교 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "연세대학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/927-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/927-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "연세대학교 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

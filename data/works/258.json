@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "258",
+  "name": "테디랜드 캐릭터 FRP 동물 곰 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "테디랜드",
+  "tags": [],
+  "image": "/src/assets/images/legacy/258-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/258-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "테디랜드 캐릭터 FRP 동물 곰 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

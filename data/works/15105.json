@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "15105",
+  "name": "삼영이엔지 기아타이거즈 조명형 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2024,
+  "client": "삼영이엔지",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15105-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15105-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15105-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15105-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15105-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "삼영이엔지 기아타이거즈 조명형 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

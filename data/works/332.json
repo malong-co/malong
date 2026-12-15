@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "332",
+  "name": "상상마당 홍대 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "상상마당 홍대",
+  "tags": [],
+  "image": "/src/assets/images/legacy/332-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/332-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/332-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/332-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/332-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "상상마당 홍대 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}
