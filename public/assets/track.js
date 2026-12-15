@@ -9,7 +9,12 @@
      ===================================================================== */
   var BASE = document.body.getAttribute('data-base') || '/';
   var TRACK = {
-    API: '',
+    /* 마롱허브(Supabase) 연결 — 허브에서 고객에게 공개한 프로젝트를 접수코드로 조회합니다.
+       HUB_API 는 허브 프로젝트 주소, HUB_KEY 는 공개용 키(원래 공개되는 값이라 여기 있어도 안전합니다. 비밀 키는 절대 넣지 마세요).
+       HUB_URL 은 허브 고객 화면 주소(작업 정의서·품질보증서 연결용). 비워 두면 샘플(DEMO) 코드만 열립니다. */
+    HUB_API: 'https://gsxwywzdokmjvodyxdij.supabase.co',
+    HUB_KEY: 'sb_publishable_fige2q5KTwJUXB43SZ5ebw_qmimvw4x',
+    HUB_URL: 'https://malong-hub.sys-malong.workers.dev',
     KAKAO: '',
     GUIDE: BASE + 'find/',
     INQUIRY: BASE + 'quote/',
@@ -105,7 +110,7 @@
   function showFind(msg) {
     document.title = '프로젝트 진행 확인 | 마롱컴퍼니';
     $('#app').innerHTML = '<section class="find"><p class="cap">Project Tracking</p><h1>프로젝트 진행을<br>한눈에 확인하세요</h1><p>의뢰하신 프로젝트의 진행 단계, 3D 시안, 제작 과정 사진을 이곳에서 볼 수 있어요. 접수 시 안내드린 접수코드를 입력해 주세요.</p>' +
-      '<form id="ff"><input id="fc" type="text" inputmode="latin" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="접수코드" aria-label="접수코드"><button class="btn" type="submit">확인하기</button></form>' +
+      '<form id="ff"><input id="fc" type="text" inputmode="latin" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="접수코드 12자리" aria-label="접수코드"><button class="btn" type="submit">확인하기</button></form>' +
       (msg ? '<div class="err" role="alert">' + esc(msg) + '</div>' : '') +
       '<p class="help">접수코드를 모르시거나 확인이 안 되면 담당자에게 문의해 주세요.<br>대표전화 ' + esc(TRACK.TEL) + '</p></section>';
     $('#ff').addEventListener('submit', function (e) { e.preventDefault(); var v = $('#fc').value.trim(); if (v) { if (getCode() === v) route(); else location.hash = '#' + encodeURIComponent(v); } });
@@ -154,12 +159,18 @@
     }).join('') : '<li class="empty-tl">아직 올라온 기록이 없어요. 진행 상황이 생기면 이곳에 차례로 쌓여요.</li>';
     var secLog = '<section class="tsec"><div class="tsec-h"><h2>진행 기록</h2><span class="cap">' + log.length + ' updates</span></div><ol class="tl">' + tl + '</ol></section>';
 
+    /* 작업 정의서 · 품질보증서: 허브가 공개한 것만. 허브 고객 화면으로 이어 줍니다. */
+    var docs = '';
+    if (d.hub && (d.hub.doc || d.hub.war)) {
+      var dn = [d.hub.doc ? '작업 정의서' : '', d.hub.war ? '제작 완료 및 품질보증서' : ''].filter(Boolean).join(' · ');
+      docs = '<section class="tsec"><div class="tsec-h"><h2>' + esc(dn) + '</h2><span class="cap">Documents</span></div><p>담당자가 공개한 문서를 확인하실 수 있어요.</p><p><a class="btn ln sm" href="' + esc(TRACK.HUB_URL.replace(/\/+$/, '') + '/track/' + d.hub.token) + '" target="_blank" rel="noopener noreferrer">문서 보기</a></p></section>';
+    }
     var demoBar = d.demo ? '<div class="demo"><span class="cap">Sample</span><span>샘플 단계 보기</span>' + DEMO_KEYS.map(function (k) { return '<button type="button" data-demo="' + k[0] + '"' + (k[0] === d.demoKey ? ' aria-pressed="true"' : '') + '>' + k[1] + '</button>'; }).join('') + '</div>' : '';
 
     $('#app').innerHTML = demoBar + '<div class="wrap"><section class="head"><div><p class="cap">Project · ' + (d.demo ? 'SAMPLE' : esc(p.code)) + '</p><h1>' + esc(p.name || '프로젝트') + '</h1><div class="meta">' + meta + '</div></div>' +
       '<div><p class="now' + (done ? ' done' : '') + '"><i></i>' + (done ? '완료' : '현재 단계 · ' + esc(STEPS[si][0])) + '</p></div>' +
       '<div><ol class="tsteps" aria-label="진행 단계">' + steps + '</ol><p class="steps-m">' + (si + 1) + ' / ' + STEPS.length + ' · ' + esc(STEPS[si][0]) + '</p><p class="stepdesc"><b>' + esc(STEPS[si][0]) + '</b> · ' + esc(STEPS[si][1]) + '</p>' + info + '</div></section>' +
-      (si >= 3 ? fin + lastPh + secLog + sec3d : sec3d + secLog) +
+      (si >= 3 ? fin + lastPh + secLog + sec3d : sec3d + secLog) + docs +
       '<footer class="tfoot"><span><b>궁금한 점이 있으세요?</b><br>담당자 또는 대표전화 ' + esc(TRACK.TEL) + '로 편하게 문의해 주세요.</span><a class="btn ln sm" href="' + esc(TRACK.KAKAO || TRACK.INQUIRY) + '"' + (TRACK.KAKAO ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + (TRACK.KAKAO ? '카카오톡으로 문의 ↗' : '문의하기 →') + '</a></footer></div>';
     if (model) loadViewer(model, p.name);
     $('#app').onclick = function (e) {
@@ -219,11 +230,47 @@
     d.addEventListener('click', close); document.addEventListener('keydown', key); document.body.appendChild(d);
   }
 
-  /* ---------- 가져오기 ---------- */
-  function fetchJSON(url) {
+  /* ---------- 가져오기 (마롱허브) ---------- */
+  function hubFetch(path, body) {
     return new Promise(function (ok, no) {
       var ac = window.AbortController ? new AbortController() : null, to = setTimeout(function () { if (ac) ac.abort(); no(new Error('timeout')); }, 15000);
-      fetch(url, ac ? { signal: ac.signal } : {}).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) { clearTimeout(to); ok(j); }, function (e) { clearTimeout(to); no(e); });
+      var o = { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: TRACK.HUB_KEY }, body: JSON.stringify(body) };
+      if (ac) o.signal = ac.signal;
+      fetch(TRACK.HUB_API + path, o).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) { clearTimeout(to); ok(j); }, function (e) { clearTimeout(to); no(e); });
+    });
+  }
+  /* 허브는 시안·제작·설치 사진을 비공개 저장소에 두고, 공개한 것만 1시간짜리 주소로 열어 줍니다. */
+  function hubSign(paths) {
+    if (!paths.length) return Promise.resolve({});
+    return hubFetch('/storage/v1/object/sign/project-files', { expiresIn: 3600, paths: paths }).then(function (rows) {
+      var m = {}; (rows || []).forEach(function (x) { if (x && x.path && x.signedURL && !x.error) m[x.path] = TRACK.HUB_API + '/storage/v1' + x.signedURL; });
+      return m;
+    }, function () { return {}; });
+  }
+  var HUB_STEPS = ['상담', '디자인', '3D 시안 확인', '제작', '설치', '완료'];   /* 허브 단계 0~5 → 이 화면의 단계 이름 */
+  function kstDate(iso) { var t = Date.parse(iso); if (isNaN(t)) return ''; return new Date(t + 9 * 3600 * 1000).toISOString().slice(0, 10); }
+  function isPhoto(f) { return f && (f.mime ? /^image\//i.test(f.mime) : /\.(jpe?g|png|webp|gif)$/i.test(f.name || '')); }
+  function hubAdapt(v, code, urls) {
+    var p = v.project || {}, st = Math.max(0, Math.min(HUB_STEPS.length - 1, parseInt(p.stage, 10) || 0));
+    var by = {}; (v.files || []).forEach(function (f) { if (isPhoto(f) && f.event_id && urls[f.path]) (by[f.event_id] = by[f.event_id] || []).push(urls[f.path]); });
+    var log = (v.events || []).map(function (e) { return { at: e.at, date: kstDate(e.at), title: e.title, memo: e.body || '', photos: by[e.id] || [] }; })
+      .sort(function (a, b) { return a.at < b.at ? 1 : a.at > b.at ? -1 : 0; });   /* 최신 기록이 위로 */
+    var next = p.status === 'hold' ? '지금은 일시 보류 중이에요. 담당자가 곧 안내드려요.' : p.status === 'cancel' ? '이 프로젝트는 취소됐어요. 궁금한 점은 담당자에게 문의해 주세요.' : '';
+    var tok = /^[0-9a-f]{40,128}$/i.test(v.token || '') ? v.token : '';
+    return {
+      ok: true,
+      project: { code: code.replace(/(.{4})(?=.)/g, '$1-'), name: p.name || '', client: p.client || '', stage: HUB_STEPS[st], eta: (st === 5 && p.delivery_date) || p.due_date || '', manager: p.pm || '', progress: '', next: next, model: p.model_url || '' },
+      log: log,
+      hub: tok ? { token: tok, doc: !!(v.doc && v.doc.published), war: !!(v.warranty && v.warranty.published) } : null
+    };
+  }
+  function hubLoad(code) {
+    var c = normCode(code);
+    if (c.length !== 12) return Promise.resolve({ ok: false, error: 'notfound' });
+    return hubFetch('/rest/v1/rpc/customer_view_by_code', { p_code: c }).then(function (v) {
+      if (!v || !v.project) return { ok: false, error: 'notfound' };
+      var paths = []; (v.files || []).forEach(function (f) { if (isPhoto(f) && f.path && paths.indexOf(f.path) < 0) paths.push(f.path); });
+      return hubSign(paths).then(function (urls) { return hubAdapt(v, c, urls); });
     });
   }
   var token = 0;
@@ -233,9 +280,9 @@
     showLoad();
     var job;
     var dk = DEMO_KEYS.filter(function (k) { return k[0] === normCode(code); })[0];
-    if (dk && (!TRACK.API || /^DEMO/.test(normCode(code)))) job = Promise.resolve(demoData(dk[0]));
-    else if (!TRACK.API) job = Promise.resolve({ ok: false, error: 'notfound' });
-    else job = fetchJSON(TRACK.API + (TRACK.API.indexOf('?') > -1 ? '&' : '?') + 'code=' + encodeURIComponent(code));
+    if (dk && (!TRACK.HUB_API || /^DEMO/.test(normCode(code)))) job = Promise.resolve(demoData(dk[0]));
+    else if (!TRACK.HUB_API) job = Promise.resolve({ ok: false, error: 'notfound' });
+    else job = hubLoad(code);
     job.then(function (d) {
       if (my !== token) return;
       if (d && d.ok && d.project) show(d);
