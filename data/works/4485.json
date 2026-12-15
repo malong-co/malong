@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "4485",
+  "name": "파라타항공 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2025,
+  "client": "파라타항공",
+  "tags": [],
+  "image": "/src/assets/images/legacy/4485-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/4485-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4485-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4485-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4485-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "항공사 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

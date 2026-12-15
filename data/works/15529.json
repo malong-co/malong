@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "15529",
+  "name": "서울북부보훈지청 경신고 6·25참전명비",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "서울북부보훈지청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15529-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15529-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15529-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경신고 6·25참전명비",
+  "seo_title": "",
+  "seo_description": ""
+}

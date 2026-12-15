@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "15167",
+  "name": "양평군청 금속글자 벤치 양춘이 FRP 캐릭터 조형물",
+  "types": [
+    "금속",
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자",
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "양평군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15167-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15167-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15167-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "양평군청 금속글자 벤치 양춘이 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}
