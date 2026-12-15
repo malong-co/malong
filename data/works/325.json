@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "325",
+  "name": "앰배서더호텔그룹 노보텔앰배서더레지던스 아트웍 설치",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2020,
+  "client": "앰배서더호텔그룹",
+  "tags": [],
+  "image": "/src/assets/images/legacy/325-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/325-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/325-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/325-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/325-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "앰배서더호텔그룹 노보텔앰배서더레지던스 아트웍 설치",
+  "seo_title": "",
+  "seo_description": ""
+}

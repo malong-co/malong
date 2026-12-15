@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "535",
+  "name": "사랑의교회 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "사랑의교회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/535-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/535-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "사랑의교회 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

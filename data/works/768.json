@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "768",
+  "name": "성동구청 모래시계 조형물",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "성동구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/768-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/768-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "성동구청 모래시계 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

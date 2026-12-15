@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "15139",
+  "name": "비웨이브 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "비웨이브",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15139-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15139-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15139-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "비웨이브 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

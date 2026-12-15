@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "13951",
+  "name": "주렁주렁스튜디오 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "제주"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "주렁주렁스튜디오",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13951-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13951-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13951-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13951-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "주렁주렁스튜디오 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

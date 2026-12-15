@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "481",
+  "name": "산림청 FRP캐릭터조형물3종",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "산림청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/481-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/481-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "산림청 FRP캐릭터조형물3종",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "141",
+  "name": "롯데자이언츠 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "주거단지"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "롯데자이언츠",
+  "tags": [],
+  "image": "/src/assets/images/legacy/141-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/141-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/141-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/141-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/141-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "롯데자이언츠 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

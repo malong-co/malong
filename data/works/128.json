@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "128",
+  "name": "송파구청 인물,책 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "송파구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/128-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/128-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/128-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/128-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/128-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "송파구청 인물,책 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

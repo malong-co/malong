@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "2499",
+  "name": "한국미쓰도요 길이 측정기 조형물",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "한국미쓰도요",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2499-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2499-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2499-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2499-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국미쓰도요 길이 측정기 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

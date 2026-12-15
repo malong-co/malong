@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "598",
+  "name": "서대문도서관 EPS 빅북 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "서대문도서관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/598-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/598-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/598-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/598-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/598-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "서대문도서관 EPS 빅북 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

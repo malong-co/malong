@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "14384",
+  "name": "개인 브론즈 흉상 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "개인",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14384-2.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14384-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14384-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14384-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "개인 브론즈 흉상 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

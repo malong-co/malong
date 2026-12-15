@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "769",
+  "name": "이호초등학교 철판금속 스카시",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "이호초등학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/769-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/769-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "이호초등학교 철판금속 스카시",
+  "seo_title": "",
+  "seo_description": ""
+}

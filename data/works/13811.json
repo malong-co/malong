@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "13811",
+  "name": "환동해산업연구원 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "환동해산업연구원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13811-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13811-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13811-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13811-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13811-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "환동해산업연구원 FRP 달조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

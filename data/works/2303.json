@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "2303",
+  "name": "무주군청 무주 반딧불축제 연계 미디어아트 영상 및 인터랙티브 콘텐츠",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "무주군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2303-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2303-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2303-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2303-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2303-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "493",
+  "name": "제주시청 FRP 반딧불이 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "제주"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "제주시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/493-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/493-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "제주시청 FRP 반딧불이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

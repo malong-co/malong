@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "796",
+  "name": "부산시청 좌식형 오니기리 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "부산시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/796-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/796-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "부산시청 좌식형 오니기리 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

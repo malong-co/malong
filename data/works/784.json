@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "784",
+  "name": "kotra 벤치형 금속 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2022,
+  "client": "kotra",
+  "tags": [],
+  "image": "/src/assets/images/legacy/784-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/784-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "kotra 벤치형 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

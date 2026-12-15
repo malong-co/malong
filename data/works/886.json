@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "886",
+  "name": "영월군청 EPS 우레아 단이정이 캐릭터",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "영월군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/886-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/886-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "영월군청 EPS 우레아 단이정이 캐릭터",
+  "seo_title": "",
+  "seo_description": ""
+}

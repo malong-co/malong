@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "3811",
+  "name": "광주광역시 북구청 뿌끄&부부 캐릭터 공기 조형물",
+  "types": [
+    "에어"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2025,
+  "client": "광주광역시 북구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/3811-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/3811-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "뿌끄&부부 캐릭터 공기 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

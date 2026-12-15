@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "152",
+  "name": "울산 중구청 학성르네상스공원 동물 말 브론즈 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "울산 중구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/152-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/152-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/152-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/152-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/152-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "울산 중구청 학성르네상스공원 동물 말 브론즈 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

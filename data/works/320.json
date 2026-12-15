@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "320",
+  "name": "경상북도농업기술원 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "경상북도농업기술원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/320-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/320-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/320-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/320-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/320-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경상북도농업기술원 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

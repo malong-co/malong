@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "263",
+  "name": "육군3사관학교 한반도 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "육군3사관학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/263-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/263-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/263-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/263-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/263-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "육군3사관학교 한반도 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

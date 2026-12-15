@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "375",
+  "name": "청주동물원 FRP 동물 토끼, 양 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "청주동물원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/375-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/375-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/375-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "청주동물원 FRP 동물 토끼, 양 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

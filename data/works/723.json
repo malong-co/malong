@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "723",
+  "name": "스튜디오도감 서울도시 건축비엔날레출품작",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "스튜디오도감",
+  "tags": [],
+  "image": "/src/assets/images/legacy/723-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/723-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "스튜디오도감 서울도시 건축비엔날레출품작",
+  "seo_title": "",
+  "seo_description": ""
+}

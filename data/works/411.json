@@ -1,30 +1,29 @@
 {
   "show": true,
   "id": "411",
-  "name": "대형 입체 글자",
+  "name": "영등포복집 FRP 복어 조형물",
   "types": [
-    "스티로폼"
+    "FRP"
   ],
   "purposes": [
-    "행사·전시·이벤트"
+    "기업·브랜드홍보"
   ],
   "regions": [
-    "부산"
+    "서울"
   ],
   "keywords": [],
-  "year": 2022,
-  "client": "",
-  "tags": [
-    "대형",
-    "단기"
-  ],
-  "image": "",
+  "year": 2020,
+  "client": "영등포복집",
+  "tags": [],
+  "image": "/src/assets/images/legacy/411-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/411-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "영등포복집 FRP 복어 조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "eps"
-  ]
+  "seo_description": ""
 }

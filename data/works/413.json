@@ -1,30 +1,31 @@
 {
   "show": true,
   "id": "413",
-  "name": "팝업 대형 소품",
+  "name": "홍천군청 FRP 범이곰이 캐릭터 조형물",
   "types": [
-    "스티로폼"
+    "FRP"
   ],
   "purposes": [
-    "기업·브랜드홍보"
+    "공공 시설물"
   ],
   "regions": [
-    "경기, 인천"
+    "강원"
   ],
-  "keywords": [],
-  "year": 2021,
-  "client": "",
-  "tags": [
-    "대형",
-    "단기"
+  "keywords": [
+    "캐릭터"
   ],
-  "image": "",
+  "year": 2020,
+  "client": "홍천군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/413-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/413-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "홍천군청 FRP 범이곰이 캐릭터 조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "eps"
-  ]
+  "seo_description": ""
 }

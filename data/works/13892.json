@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13892",
+  "name": "남서울경전철주식회사 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "남서울경전철주식회사",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13892-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13892-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13892-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13892-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13892-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "남서울경전철주식회사 FRP 신이 림이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

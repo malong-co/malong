@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "2316",
+  "name": "CJ대한통운 슈퍼 익사이팅, 슈퍼 레이스 미디어아트 기획전",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "CJ대한통운",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2316-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2316-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2316-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2316-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2316-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

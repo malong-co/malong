@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "309",
+  "name": "레인보우커뮤니케이션 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "레인보우커뮤니케이션",
+  "tags": [],
+  "image": "/src/assets/images/legacy/309-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/309-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/309-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/309-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/309-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "자 #글씨",
+  "seo_title": "",
+  "seo_description": ""
+}

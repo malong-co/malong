@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "684",
+  "name": "비에스건설산업 연인산도립공원 GRC",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "비에스건설산업",
+  "tags": [],
+  "image": "/src/assets/images/legacy/684-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/684-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "비에스건설산업 연인산도립공원 GRC",
+  "seo_title": "",
+  "seo_description": ""
+}

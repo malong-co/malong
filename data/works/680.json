@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "680",
+  "name": "성보조경 용인시농촌체험테마파크 코르텐강 말 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "주거단지"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "성보조경",
+  "tags": [],
+  "image": "/src/assets/images/legacy/680-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/680-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "성보조경 용인시농촌체험테마파크 코르텐강 말 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

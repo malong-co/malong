@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "286",
+  "name": "호박회관 FRP 음식 모형 단호박 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "호박회관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/286-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/286-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/286-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/286-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/286-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "호박회관 FRP 음식 모형 단호박 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

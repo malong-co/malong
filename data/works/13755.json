@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "13755",
+  "name": "코어솔루션 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "코어솔루션",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13755-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13755-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13755-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13755-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13755-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "FRP 돼지 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

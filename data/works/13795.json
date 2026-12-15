@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "13795",
+  "name": "휴네시온 FRP 캐릭터 포토존 조형물",
+  "types": [
+    "FRP",
+    "포토존"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터",
+    "포토존"
+  ],
+  "year": 2024,
+  "client": "휴네시온",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13795-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13795-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13795-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13795-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "휴네시온 캐릭터 포토존 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

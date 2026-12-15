@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "887",
+  "name": "이마트 FRP 단진 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "이마트",
+  "tags": [],
+  "image": "/src/assets/images/legacy/887-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/887-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "이마트 FRP 단진 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "170",
+  "name": "구글 구글 사무실 안드로이드 조명 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "구글",
+  "tags": [],
+  "image": "/src/assets/images/legacy/170-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/170-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/170-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/170-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/170-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "구글 구글 사무실 안드로이드 조명 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

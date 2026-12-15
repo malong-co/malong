@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "355",
+  "name": "롯데아울렛 FRP 시바견 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "롯데아울렛",
+  "tags": [],
+  "image": "/src/assets/images/legacy/355-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/355-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "롯데아울렛 FRP 시바견 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "15085",
+  "name": "합천군농업기술센터 FRP 프레임 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "합천군농업기술센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15085-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15085-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15085-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "합천군농업기술센터 FRP 프레임 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

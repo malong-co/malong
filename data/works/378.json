@@ -1,0 +1,32 @@
+{
+  "show": true,
+  "id": "378",
+  "name": "펩시 포토존 조형물",
+  "types": [
+    "기타",
+    "포토존"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2020,
+  "client": "펩시",
+  "tags": [],
+  "image": "/src/assets/images/legacy/378-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/378-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "펩시 포토존 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "15266",
+  "name": "희창물산 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2025,
+  "client": "희창물산",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15266-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15266-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15266-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "희창물산 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

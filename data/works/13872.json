@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13872",
+  "name": "동아방송예대 금속 글자 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "동아방송예대",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13872-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13872-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13872-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13872-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13872-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "동아방송예대 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

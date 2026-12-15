@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "613",
+  "name": "신용보증기금인재개발원 금속 글자 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "주거단지"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2021,
+  "client": "신용보증기금인재개발원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/613-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/613-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "신용보증기금인재개발원 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

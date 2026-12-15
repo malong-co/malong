@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14305",
+  "name": "혜윰공원 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "혜윰공원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14305-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14305-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14305-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14305-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14305-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "혜윰공원 반려견놀이터 FRP 강아지 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

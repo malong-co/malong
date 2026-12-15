@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "13734",
+  "name": "안산강서고등학교 FRP 글자 벤치 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "안산강서고등학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13734-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13734-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13734-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13734-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "안산강서고등학교 FRP 글자 벤치 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

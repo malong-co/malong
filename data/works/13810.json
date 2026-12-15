@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "13810",
+  "name": "도원아이열자비한의원 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "도원아이열자비한의원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13810-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13810-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13810-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13810-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "도원아이열자비한의원 FRP 곰 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

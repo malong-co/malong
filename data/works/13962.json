@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13962",
+  "name": "알퐁소 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "알퐁소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13962-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13962-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13962-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13962-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13962-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "알퐁소 FRP 토롱이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

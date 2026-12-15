@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "777",
+  "name": "ABL생명 FRP 배려 곰 캐릭터",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "ABL생명",
+  "tags": [],
+  "image": "/src/assets/images/legacy/777-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/777-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "ABL생명 FRP 배려 곰 캐릭터",
+  "seo_title": "",
+  "seo_description": ""
+}

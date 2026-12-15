@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14054",
+  "name": "OIC FRP 로고 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "OIC",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14054-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14054-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14054-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14054-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14054-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "OIC FRP 로고 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

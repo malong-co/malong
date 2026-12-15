@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "2313",
+  "name": "포스코이앤씨 복합문화공간 '더샵갤러리 2.0' 미디어아트",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "주거단지"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "포스코이앤씨",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2313-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2313-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2313-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2313-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2313-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

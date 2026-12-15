@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14289",
+  "name": "할리스커피 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "할리스커피",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14289-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14289-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14289-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14289-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14289-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "FRP조형물 FRP모형 대형조형물 대형모형 대형캐릭터조형물 캐릭터조형물 FRP캐릭터 FRP캐릭터조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "704",
+  "name": "핸드허그 FRP 쿼카 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "핸드허그",
+  "tags": [],
+  "image": "/src/assets/images/legacy/704-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/704-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/704-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "핸드허그 FRP 쿼카 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

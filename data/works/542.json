@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "542",
+  "name": "전주시청 FRP 전북 독수리 마스코트 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "전주시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/542-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/542-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "전주시청 FRP 전북 독수리 마스코트 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

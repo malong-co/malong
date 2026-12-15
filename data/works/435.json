@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "435",
+  "name": "제주한라대학교 FRP 말 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "제주"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "제주한라대학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/435-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/435-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "제주한라대학교 FRP 말 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

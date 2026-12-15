@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "14302",
+  "name": "나리몽 FRP 드라이기 모형",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "나리몽",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14302-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14302-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14302-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14302-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14302-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "나리몽 FRP 헤어드라이기 모형 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

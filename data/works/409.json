@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "409",
+  "name": "동양종합건설 정자동 더포레스트",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2020,
+  "client": "동양종합건설",
+  "tags": [],
+  "image": "/src/assets/images/legacy/409-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/409-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/409-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/409-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/409-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "동양종합건설 정자동 더포레스트",
+  "seo_title": "",
+  "seo_description": ""
+}

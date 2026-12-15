@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "14102",
+  "name": "산동주방 FRP 만두 의자 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "산동주방",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14102-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14102-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14102-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14102-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14102-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "인천차이나타운 산동주방 FRP 만두 의자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

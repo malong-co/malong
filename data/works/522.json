@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "522",
+  "name": "코리아아트컴퍼니 FRP 두꺼비집 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "코리아아트컴퍼니",
+  "tags": [],
+  "image": "/src/assets/images/legacy/522-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/522-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "코리아아트컴퍼니 FRP 두꺼비집 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

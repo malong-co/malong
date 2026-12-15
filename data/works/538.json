@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "538",
+  "name": "중랑구청 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "중랑구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/538-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/538-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "중랑구청 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

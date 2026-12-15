@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "531",
+  "name": "삼척시청 삼척민물고기 전시관 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "삼척시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/531-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/531-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

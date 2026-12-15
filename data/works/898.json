@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "898",
+  "name": "KT&G EPS 우레아 부기 캐릭터",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "KT&G",
+  "tags": [],
+  "image": "/src/assets/images/legacy/898-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/898-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "KT&G EPS 우레아 부기 캐릭터",
+  "seo_title": "",
+  "seo_description": ""
+}

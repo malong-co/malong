@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "117",
+  "name": "강진군청 FRP 강진된장마을 메주 캐릭터 브랜드 홍보 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "강진군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/117-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/117-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/117-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/117-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/117-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "- 프로젝트 넘버: 1605_40",
+  "seo_title": "",
+  "seo_description": ""
+}

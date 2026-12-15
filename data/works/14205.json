@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14205",
+  "name": "경기도미래과학교육원 금속 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "경기도미래과학교육원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14205-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14205-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14205-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14205-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14205-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경기도미래과학교육원 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

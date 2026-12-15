@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "1068",
+  "name": "의령군청 금속 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2022,
+  "client": "의령군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1068-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1068-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1068-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1068-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1068-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

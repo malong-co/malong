@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "15200",
+  "name": "기획과연출 Asia Model Awards 스티로폼 행사 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "기획과연출",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15200-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15200-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "기획과연출 스티로폼 행사 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,32 @@
+{
+  "show": true,
+  "id": "501",
+  "name": "통영한산면사무소 FRP 동백이 포토존 조형물",
+  "types": [
+    "FRP",
+    "포토존"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2020,
+  "client": "통영한산면사무소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/501-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/501-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "통영한산면사무소 FRP 동백이 포토존 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

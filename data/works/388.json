@@ -1,0 +1,32 @@
+{
+  "show": true,
+  "id": "388",
+  "name": "바다정원 FRP 포토존 조형 기둥",
+  "types": [
+    "FRP",
+    "포토존"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2020,
+  "client": "바다정원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/388-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/388-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "바다정원 FRP 포토존 조형 기둥",
+  "seo_title": "",
+  "seo_description": ""
+}

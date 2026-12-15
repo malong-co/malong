@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "14042",
+  "name": "평창 용평리조트 EPS 우레아 고글 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "평창 용평리조트",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14042-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14042-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14042-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14042-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14042-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "평창 용평리조트 EPS 우레아 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

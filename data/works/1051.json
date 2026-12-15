@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "1051",
+  "name": "부산시청 FRP 부기 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "부산시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1051-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1051-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1051-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "부산시청 FRP 부기 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

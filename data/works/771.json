@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "771",
+  "name": "보령대남초등학교 FRP 곰 캐릭터 조형물, 금속 글자 벤치",
+  "types": [
+    "FRP",
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "글자",
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "보령대남초등학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/771-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/771-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/771-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "보령대남초등학교 FRP 곰 캐릭터 조형물, 금속 글자 벤치",
+  "seo_title": "",
+  "seo_description": ""
+}

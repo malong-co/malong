@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "679",
+  "name": "모닥 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2021,
+  "client": "모닥",
+  "tags": [],
+  "image": "/src/assets/images/legacy/679-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/679-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "모닥 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

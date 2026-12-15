@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "120",
+  "name": "진아토목 금속 상징 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "진아토목",
+  "tags": [],
+  "image": "/src/assets/images/legacy/120-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/120-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/120-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/120-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/120-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "진아토목 금속 상징 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

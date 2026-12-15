@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13718",
+  "name": "경기게임마이스터고등학교 금속 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "경기게임마이스터고등학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13718-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13718-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13718-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13718-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13718-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경기게임마이스터고등학교 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

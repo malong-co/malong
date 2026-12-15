@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "472",
+  "name": "인천국제공항 스테인리스 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "인천국제공항",
+  "tags": [],
+  "image": "/src/assets/images/legacy/472-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/472-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "인천국제공항 스테인리스 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

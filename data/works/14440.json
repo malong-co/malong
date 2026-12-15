@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14440",
+  "name": "청년협동조합몽땅 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "청년협동조합몽땅",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14440-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14440-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14440-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14440-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14440-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "서울학 공동 학술대회 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

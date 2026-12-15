@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "345",
+  "name": "단양어상천면사무소 FRP 수박 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "단양어상천면사무소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/345-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/345-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/345-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/345-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/345-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "단양어상천면사무소 FRP 수박 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "478",
+  "name": "군포시청 군포초등학교 상징 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "군포시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/478-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/478-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "군포시청 군포초등학교 상징 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

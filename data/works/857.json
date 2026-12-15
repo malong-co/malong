@@ -1,0 +1,27 @@
+{
+  "show": true,
+  "id": "857",
+  "name": "무봉초등학교 타일 벽화 시공",
+  "types": [
+    "벽화"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2022,
+  "client": "무봉초등학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/857-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/857-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "무봉초등학교 타일 벽화 시공",
+  "seo_title": "",
+  "seo_description": ""
+}

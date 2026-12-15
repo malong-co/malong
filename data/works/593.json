@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "593",
+  "name": "동덕여자대학교 FRP 달차 &오름이 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "동덕여자대학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/593-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/593-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/593-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "동덕여자대학교 FRP 달차 &오름이 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

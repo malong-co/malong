@@ -1,0 +1,45 @@
+{
+  "show": true,
+  "id": "14116",
+  "name": "국립한국해양대학교 앵커스피릿 흉상, 미디어 조형물, FRP 캐릭터 조형물",
+  "types": [
+    "금속",
+    "미디어아트",
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "국립한국해양대학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14116-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14116-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14116-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14116-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14116-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경기광주시청 그리니 크리니 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

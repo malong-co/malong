@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "949",
+  "name": "대전청년내일센터 FRP 오늘이 내일이 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "대전청년내일센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/949-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/949-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대전청년내일센터 FRP 오늘이 내일이 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

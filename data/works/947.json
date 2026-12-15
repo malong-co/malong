@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "947",
+  "name": "충주호단양유람선 FRP 백호 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "충주호단양유람선",
+  "tags": [],
+  "image": "/src/assets/images/legacy/947-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/947-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/947-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/947-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/947-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "충주호단양유람선 FRP 백호 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

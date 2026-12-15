@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "15126",
+  "name": "열린기획 충청북도교육청 캐릭터 조형물 보수",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "열린기획",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15126-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15126-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15126-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15126-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "열린기획 충청북도교육청 캐릭터 조형물 보수",
+  "seo_title": "",
+  "seo_description": ""
+}

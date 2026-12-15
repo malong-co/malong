@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "289",
+  "name": "커피홀 커피잔 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "커피홀",
+  "tags": [],
+  "image": "/src/assets/images/legacy/289-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/289-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "커피홀 커피잔 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

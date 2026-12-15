@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "13853",
+  "name": "한국수자원공사 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "한국수자원공사",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13853-2.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13853-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13853-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13853-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국수자원공사 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

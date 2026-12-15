@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "115",
+  "name": "영성디자인 연예인 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "영성디자인",
+  "tags": [],
+  "image": "/src/assets/images/legacy/115-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/115-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/115-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/115-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/115-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "영성디자인 연예인 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "321",
+  "name": "낮은언덕스튜디오 캐릭터 버스 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "낮은언덕스튜디오",
+  "tags": [],
+  "image": "/src/assets/images/legacy/321-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/321-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/321-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/321-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/321-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "낮은언덕스튜디오 캐릭터 버스 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "2496",
+  "name": "관악구청 FRP 강감찬 조형물 제작",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "관악구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2496-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2496-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2496-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2496-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "관악구청 FRP 강감찬 조형물 제작",
+  "seo_title": "",
+  "seo_description": ""
+}

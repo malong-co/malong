@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "957",
+  "name": "한국등산트레킹지원센터 금속 상징 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "한국등산트레킹지원센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/957-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/957-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/957-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/957-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국등산트레킹지원센터 금속 상징 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

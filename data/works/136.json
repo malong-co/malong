@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "136",
+  "name": "일성종합건설 음식 모형 해삼 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "일성종합건설",
+  "tags": [],
+  "image": "/src/assets/images/legacy/136-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/136-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/136-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/136-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/136-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "일성종합건설 음식 모형 해삼 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "733",
+  "name": "거제해양관광개발공사 FRP 수군 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "거제해양관광개발공사",
+  "tags": [],
+  "image": "/src/assets/images/legacy/733-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/733-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "거제해양관광개발공사 FRP 수군 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

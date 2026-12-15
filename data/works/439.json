@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "439",
+  "name": "성주군청 FRP 브론즈 흉상 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "성주군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/439-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/439-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "성주군청 FRP 브론즈 흉상 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

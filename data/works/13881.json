@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13881",
+  "name": "오산시청 금속 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "오산시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13881-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13881-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13881-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13881-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13881-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "오산시청 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14154",
+  "name": "남한강휴게소 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "남한강휴게소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14154-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14154-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14154-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14154-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14154-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "남한강휴게소 FRP 양춘이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

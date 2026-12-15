@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "14153",
+  "name": "육군사관학교59기동기회 호랑이 임관 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "육군사관학교59기동기회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14153-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14153-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14153-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14153-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14153-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "육군사관학교 59기 동기회 임관 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

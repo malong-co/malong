@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "748",
+  "name": "양천구청 FRP 해우리 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "양천구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/748-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/748-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "양천구청 FRP 해우리 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

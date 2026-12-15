@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "157",
+  "name": "서초구청 나비 옹벽 부조물",
+  "types": [
+    "벽화"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "서초구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/157-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/157-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/157-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/157-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/157-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "서초구청 나비 옹벽 부조물",
+  "seo_title": "",
+  "seo_description": ""
+}

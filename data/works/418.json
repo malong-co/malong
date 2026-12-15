@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "418",
+  "name": "금천구청 FRP 빨간망토 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "금천구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/418-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/418-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "금천구청 FRP 빨간망토 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

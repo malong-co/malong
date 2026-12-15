@@ -1,0 +1,46 @@
+{
+  "show": true,
+  "id": "14483",
+  "name": "송정맛길 캐릭터 및 글자 조형물 포토존",
+  "types": [
+    "기타",
+    "포토존"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "글자",
+    "캐릭터",
+    "포토존"
+  ],
+  "year": 2024,
+  "client": "송정맛길",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14483-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14483-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14483-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14483-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14483-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "송정맛길 포토존",
+  "seo_title": "",
+  "seo_description": ""
+}

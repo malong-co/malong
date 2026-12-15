@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "780",
+  "name": "익산시청 FRP 익산시 마룡 캐릭터",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "익산시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/780-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/780-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "익산시청 FRP 익산시 마룡 캐릭터",
+  "seo_title": "",
+  "seo_description": ""
+}

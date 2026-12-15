@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "917",
+  "name": "롯데갤러리 FRP 무츠나베군 신발 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "롯데갤러리",
+  "tags": [],
+  "image": "/src/assets/images/legacy/917-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/917-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/917-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "롯데갤러리 FRP 무츠나베군 신발 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

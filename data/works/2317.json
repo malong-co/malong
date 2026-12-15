@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "2317",
+  "name": "경기평택항만공사 '2024 경기국제보트쇼' 경기평택항만공사 미디어아트 전시 부스",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "경기평택항만공사",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2317-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2317-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2317-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2317-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2317-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

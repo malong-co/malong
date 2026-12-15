@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "877",
+  "name": "천안백석대학교회 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "천안백석대학교회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/877-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/877-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "천안백석대학교회 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

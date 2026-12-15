@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "290",
+  "name": "강릉시청 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "강릉시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/290-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/290-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/290-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/290-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/290-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "모형",
+  "seo_title": "",
+  "seo_description": ""
+}

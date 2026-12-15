@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "333",
+  "name": "고려대학교의료원 스티로폼 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "고려대학교의료원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/333-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/333-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/333-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/333-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/333-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "고려대학교의료원 스티로폼 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

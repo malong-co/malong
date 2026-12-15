@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "833",
+  "name": "경기도융합과학교육원 FRP 누리호 우주선 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "경기도융합과학교육원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/833-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/833-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경기도융합과학교육원 FRP 누리호 우주선 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

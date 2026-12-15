@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "13743",
+  "name": "경기도청소년수련원 벤치형 캐릭터 포토존 조형물",
+  "types": [
+    "FRP",
+    "포토존"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터",
+    "포토존"
+  ],
+  "year": 2024,
+  "client": "경기도청소년수련원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13743-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13743-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13743-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13743-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경기도청소년수련원 봄 공이 포토존 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

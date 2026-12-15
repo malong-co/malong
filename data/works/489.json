@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "489",
+  "name": "울진군청 금속 상징 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "울진군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/489-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/489-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "울진군청 금속 상징 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

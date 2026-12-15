@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "2466",
+  "name": "텐케이 바오패밀리 in 광안리 판다조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "텐케이",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2466-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2466-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2466-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2466-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2466-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "텐케이 바오패밀리 in 광안리 판다조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

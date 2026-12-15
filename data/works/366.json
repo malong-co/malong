@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "366",
+  "name": "글래드호텔 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "제주"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "글래드호텔",
+  "tags": [],
+  "image": "/src/assets/images/legacy/366-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/366-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "글래드호텔 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

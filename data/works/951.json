@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "951",
+  "name": "피앤더블유에이티 EPS 우레아 캐릭터 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "피앤더블유에이티",
+  "tags": [],
+  "image": "/src/assets/images/legacy/951-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/951-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/951-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "피앤더블유에이티 EPS 우레아 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "899",
+  "name": "동화광고 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "동화광고",
+  "tags": [],
+  "image": "/src/assets/images/legacy/899-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/899-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "동화광고 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

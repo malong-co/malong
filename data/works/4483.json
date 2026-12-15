@@ -1,0 +1,42 @@
+{
+  "show": true,
+  "id": "4483",
+  "name": "수영구청 카카오프렌즈 광안리 포토존",
+  "types": [
+    "FRP",
+    "포토존"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2025,
+  "client": "수영구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/4483-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/4483-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4483-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4483-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4483-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "카카오프렌즈 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

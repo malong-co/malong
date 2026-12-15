@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14333",
+  "name": "청강문화산업대학교 스티로폼 글자 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "청강문화산업대학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14333-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14333-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14333-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14333-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14333-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "이천시청 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

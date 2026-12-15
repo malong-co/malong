@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "13964",
+  "name": "한강공원 여의롤장 FRP 상징 간판 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "한강공원 여의롤장",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13964-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13964-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13964-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13964-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13964-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "약자동행디자인개발 한강공원 여의롤장 FRP 상징 간판 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

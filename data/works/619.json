@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "619",
+  "name": "배리어프리영화위원회 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2021,
+  "client": "배리어프리영화위원회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/619-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/619-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "배리어프리영화위원회 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

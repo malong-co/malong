@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "15164",
+  "name": "충북도청 캐릭터 조형물 보수",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "충북도청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15164-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15164-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15164-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15164-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "충북도청 캐릭터 조형물 보수",
+  "seo_title": "",
+  "seo_description": ""
+}

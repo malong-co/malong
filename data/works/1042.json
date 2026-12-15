@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "1042",
+  "name": "미산우드 황소 브론즈 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "미산우드",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1042-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1042-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1042-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1042-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1042-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "미산우드 황소 브론즈 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

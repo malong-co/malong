@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14332",
+  "name": "빛누리아트홀 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "빛누리아트홀",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14332-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14332-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14332-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14332-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14332-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "수원시 빛누리아트홀 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

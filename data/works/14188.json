@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14188",
+  "name": "서울시서부공원여가센터 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "서울시서부공원여가센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14188-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14188-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14188-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14188-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14188-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "서울시서부공원여가센터 FRP 해치, 백호 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

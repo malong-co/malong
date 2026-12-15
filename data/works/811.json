@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "811",
+  "name": "아트랩 FRP 작가 작품재현",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "아트랩",
+  "tags": [],
+  "image": "/src/assets/images/legacy/811-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/811-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "아트랩 FRP 작가 작품재현",
+  "seo_title": "",
+  "seo_description": ""
+}

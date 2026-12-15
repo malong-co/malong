@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "543",
+  "name": "광주도시관리공사 FRP 광주시마스코트 그리니&크리니 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "광주도시관리공사",
+  "tags": [],
+  "image": "/src/assets/images/legacy/543-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/543-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "광주도시관리공사 FRP 광주시마스코트 그리니&크리니 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

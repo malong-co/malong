@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "1043",
+  "name": "다담디자인 FRP 황소 말 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2023,
+  "client": "다담디자인",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1043-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1043-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1043-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1043-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1043-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "다담디자인 FRP 황소 말 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

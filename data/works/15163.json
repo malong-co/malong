@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "15163",
+  "name": "다이렉트엔터테인먼트 스티로폼 행사 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "다이렉트엔터테인먼트",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15163-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15163-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15163-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "다이렉트엔터테인먼트 스티로폼 행사 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

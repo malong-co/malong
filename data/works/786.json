@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "786",
+  "name": "그램퍼스 FRP 노마 게임 캐릭터",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "그램퍼스",
+  "tags": [],
+  "image": "/src/assets/images/legacy/786-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/786-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "그램퍼스 FRP 노마 게임 캐릭터",
+  "seo_title": "",
+  "seo_description": ""
+}

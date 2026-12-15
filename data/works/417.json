@@ -1,29 +1,22 @@
 {
   "show": true,
   "id": "417",
-  "name": "EPS 우레아 대형 캐릭터",
+  "name": "일동미라주 일동미라주 엔시티 오피스텔 아트웍 설치",
   "types": [
-    "EPS 우레아"
+    "기타"
   ],
   "purposes": [
-    "기업·브랜드홍보"
+    "주거단지"
   ],
-  "regions": [
-    "부산"
-  ],
-  "keywords": [
-    "캐릭터"
-  ],
-  "year": 2021,
-  "client": "",
-  "tags": [
-    "대형",
-    "곡면"
-  ],
-  "image": "",
+  "regions": [],
+  "keywords": [],
+  "year": 2020,
+  "client": "일동미라주",
+  "tags": [],
+  "image": "/src/assets/images/legacy/417-1.webp",
   "alt": "",
   "gallery": [],
-  "desc": "",
+  "desc": "일동미라주 일동미라주 엔시티 오피스텔 아트웍 설치",
   "seo_title": "",
   "seo_description": ""
 }

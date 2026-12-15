@@ -1,0 +1,42 @@
+{
+  "show": true,
+  "id": "125",
+  "name": "강동구청 옹벽조형물",
+  "types": [
+    "기타",
+    "벽화"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "강동구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/125-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/125-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/125-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/125-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/125-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "강동구청 옹벽조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

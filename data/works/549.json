@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "549",
+  "name": "의왕시청 FRP 새알 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "의왕시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/549-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/549-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "의왕시청 FRP 새알 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

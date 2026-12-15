@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "953",
+  "name": "양평군청 EPS 우레아 캐릭터 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "양평군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/953-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/953-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "양평군청 EPS 우레아 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

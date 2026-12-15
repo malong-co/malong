@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "1060",
+  "name": "온맘다해 떼비 패브릭 캐릭터 조형물",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "온맘다해",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1060-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1060-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1060-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "온맘다해 떼비 패브릭 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

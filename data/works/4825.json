@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "4825",
+  "name": "펀잇컴퍼니 EPS 발 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "펀잇컴퍼니",
+  "tags": [],
+  "image": "/src/assets/images/legacy/4825-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/4825-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4825-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4825-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4825-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "팝업 스토어 발 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

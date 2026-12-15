@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "1073",
+  "name": "성남시의회 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "성남시의회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1073-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1073-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1073-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1073-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1073-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

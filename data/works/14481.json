@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "14481",
+  "name": "한국등산트레킹지원센터 금속 안내판",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "한국등산트레킹지원센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14481-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14481-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14481-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14481-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14481-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국등산트레킹지원센터 금속 안내판",
+  "seo_title": "",
+  "seo_description": ""
+}

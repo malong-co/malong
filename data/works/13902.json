@@ -1,0 +1,44 @@
+{
+  "show": true,
+  "id": "13902",
+  "name": "김포시청 계양천 벚꽃길 포토존 및 포토부스",
+  "types": [
+    "기타",
+    "포토존"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2025,
+  "client": "김포시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13902-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13902-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13902-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13902-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13902-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "계양천 벚꽃길 포토존 조형물 및 포토부스",
+  "seo_title": "",
+  "seo_description": ""
+}

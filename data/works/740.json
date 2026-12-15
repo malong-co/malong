@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "740",
+  "name": "KB국민은행 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2021,
+  "client": "KB국민은행",
+  "tags": [],
+  "image": "/src/assets/images/legacy/740-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/740-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/740-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "KB국민은행 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

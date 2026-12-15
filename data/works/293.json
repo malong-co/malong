@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "293",
+  "name": "문화예술놀다 스티로폼글자조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "문화예술놀다",
+  "tags": [],
+  "image": "/src/assets/images/legacy/293-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/293-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/293-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/293-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/293-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "문화예술놀다 스티로폼글자조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

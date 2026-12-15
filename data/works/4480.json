@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "4480",
+  "name": "신세계푸드 FRP 대형 노브랜드버거 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2025,
+  "client": "신세계푸드",
+  "tags": [],
+  "image": "/src/assets/images/legacy/4480-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/4480-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4480-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4480-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대형 노브랜드 버거 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13965",
+  "name": "강동구청 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "강동구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13965-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13965-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13965-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13965-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13965-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "강동구청 움스패밀리 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

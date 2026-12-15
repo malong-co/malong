@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "385",
+  "name": "서초구청 옹벽 부조물 보수",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "서초구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/385-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/385-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "서초구청 옹벽 부조물 보수",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "2470",
+  "name": "펭귄랜덤하우스코리아 FRP 펭귄 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "펭귄랜덤하우스코리아",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2470-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2470-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2470-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2470-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2470-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "펭귄랜덤하우스코리아 FRP 펭귄 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

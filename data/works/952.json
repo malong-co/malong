@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "952",
+  "name": "현대자동차 EPS 우레아 케이크 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "현대자동차",
+  "tags": [],
+  "image": "/src/assets/images/legacy/952-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/952-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "현대자동차 EPS 우레아 케이크 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

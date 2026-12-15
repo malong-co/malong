@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "865",
+  "name": "타임스퀘어 오징어게임 영희 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "타임스퀘어",
+  "tags": [],
+  "image": "/src/assets/images/legacy/865-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/865-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "타임스퀘어 오징어게임 영희 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "844",
+  "name": "국립해양과학관 FRP 코코씨,해릿조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "국립해양과학관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/844-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/844-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "국립해양과학관 FRP 코코씨,해릿조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

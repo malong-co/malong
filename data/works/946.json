@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "946",
+  "name": "서울도시농업박람회 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "서울도시농업박람회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/946-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/946-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "서울도시농업박람회 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

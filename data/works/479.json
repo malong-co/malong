@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "479",
+  "name": "비케이 센트럴스타빌딩 건축물 미술작품",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2020,
+  "client": "비케이",
+  "tags": [],
+  "image": "/src/assets/images/legacy/479-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/479-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/479-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "비케이 센트럴스타빌딩 건축물 미술작품",
+  "seo_title": "",
+  "seo_description": ""
+}

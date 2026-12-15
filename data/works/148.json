@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "148",
+  "name": "인제군청 마릴린먼로 인물 동상",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "인제군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/148-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/148-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/148-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/148-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/148-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "인제군청 마릴린먼로 인물 동상",
+  "seo_title": "",
+  "seo_description": ""
+}

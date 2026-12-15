@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "13725",
+  "name": "데상트코리아주식회사 FRP 트로피 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "데상트코리아주식회사",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13725-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13725-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13725-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13725-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13725-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "FRP 트로피 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

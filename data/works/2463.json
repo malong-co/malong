@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "2463",
+  "name": "영등포구청 선유로운 BI 상징 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "영등포구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2463-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2463-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2463-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2463-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "영등포구청 선유로운 BI 상징 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

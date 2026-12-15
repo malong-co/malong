@@ -1,35 +1,31 @@
 {
   "show": true,
   "id": "406",
-  "name": "키즈 놀이 조형",
+  "name": "실험실창업컨퍼런스 스티로폼 글자 조형물",
   "types": [
-    "FRP",
     "스티로폼"
   ],
   "purposes": [
-    "공공 시설물"
+    "기업·브랜드홍보"
   ],
   "regions": [
-    "충청, 대전, 세종"
+    "서울"
   ],
   "keywords": [
-    "캐릭터"
+    "글자"
   ],
-  "year": 2023,
-  "client": "",
-  "tags": [
-    "곡면",
-    "대형",
-    "단기"
-  ],
-  "image": "",
+  "year": 2020,
+  "client": "실험실창업컨퍼런스",
+  "tags": [],
+  "image": "/src/assets/images/legacy/406-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/406-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "실험실창업컨퍼런스 스티로폼 글자 조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "frp",
-    "eps"
-  ]
+  "seo_description": ""
 }

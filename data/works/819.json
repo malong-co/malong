@@ -1,0 +1,32 @@
+{
+  "show": true,
+  "id": "819",
+  "name": "다비드플래닝랩스 브레드 이발소 포토존 부스",
+  "types": [
+    "FRP",
+    "포토존"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "포토존"
+  ],
+  "year": 2022,
+  "client": "다비드플래닝랩스",
+  "tags": [],
+  "image": "/src/assets/images/legacy/819-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/819-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "다비드플래닝랩스 브레드 이발소 포토존 부스",
+  "seo_title": "",
+  "seo_description": ""
+}

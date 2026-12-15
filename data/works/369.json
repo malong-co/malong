@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "369",
+  "name": "국립낙동강생물자원과 FRP 캐릭터&금속 글자",
+  "types": [
+    "FRP",
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "글자",
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "국립낙동강생물자원과",
+  "tags": [],
+  "image": "/src/assets/images/legacy/369-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/369-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "국립낙동강생물자원과 FRP 캐릭터&금속 글자",
+  "seo_title": "",
+  "seo_description": ""
+}

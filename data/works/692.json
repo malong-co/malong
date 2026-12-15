@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "692",
+  "name": "양주시 양주 감동이캐릭터 & 금속 하트벤치 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "양주시",
+  "tags": [],
+  "image": "/src/assets/images/legacy/692-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/692-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "양주시 양주 감동이캐릭터 & 금속 하트벤치 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

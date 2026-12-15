@@ -1,31 +1,32 @@
 {
   "show": true,
   "id": "407",
-  "name": "캐릭터 시리즈",
+  "name": "상상마당 FRP 포토존 조형물",
   "types": [
-    "FRP"
+    "FRP",
+    "포토존"
   ],
   "purposes": [
     "기업·브랜드홍보"
   ],
   "regions": [
-    "제주"
+    "서울"
   ],
   "keywords": [
-    "캐릭터"
+    "포토존"
   ],
-  "year": 2021,
-  "client": "",
-  "tags": [
-    "곡면"
-  ],
-  "image": "",
+  "year": 2020,
+  "client": "상상마당",
+  "tags": [],
+  "image": "/src/assets/images/legacy/407-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/407-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "상상마당 FRP 포토존 조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "frp"
-  ]
+  "seo_description": ""
 }

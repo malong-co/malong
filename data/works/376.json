@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "376",
+  "name": "음성군청 FRP 도깨비 벤치조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "음성군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/376-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/376-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "음성군청 FRP 도깨비 벤치조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

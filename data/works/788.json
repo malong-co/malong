@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "788",
+  "name": "DGB금융그룹 FRP 대형 조형물 공간구성",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "DGB금융그룹",
+  "tags": [],
+  "image": "/src/assets/images/legacy/788-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/788-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "DGB금융그룹 FRP 대형 조형물 공간구성",
+  "seo_title": "",
+  "seo_description": ""
+}

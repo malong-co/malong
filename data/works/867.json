@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "867",
+  "name": "아침조경 파타일 시공",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "주거단지"
+  ],
+  "regions": [
+    "제주"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "아침조경",
+  "tags": [],
+  "image": "/src/assets/images/legacy/867-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/867-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "아침조경 파타일 시공",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "15252",
+  "name": "케이워터운영관리 방울이 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "케이워터운영관리",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15252-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15252-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15252-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "케이워터운영관리 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

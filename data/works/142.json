@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "142",
+  "name": "완도군청 제품 모형 나침반 조형물",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "완도군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/142-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/142-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/142-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/142-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/142-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "완도군청 제품 모형 나침반 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14125",
+  "name": "국립어린이청소년도서관 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "국립어린이청소년도서관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14125-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14125-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14125-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14125-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14125-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "국립어린이청소년도서관 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

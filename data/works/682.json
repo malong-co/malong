@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "682",
+  "name": "횡성군청 산림과 코르텐 조형벽",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "횡성군청 산림과",
+  "tags": [],
+  "image": "/src/assets/images/legacy/682-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/682-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "횡성군청 산림과 코르텐 조형벽",
+  "seo_title": "",
+  "seo_description": ""
+}

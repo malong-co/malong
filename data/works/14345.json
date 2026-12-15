@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14345",
+  "name": "할리스커피 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "할리스커피",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14345-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14345-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14345-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14345-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14345-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "할리스커피(인천공항T1) FRP 할리베어 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

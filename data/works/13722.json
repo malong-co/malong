@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "13722",
+  "name": "유성인터내셔널 FRP 회전목마 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "유성인터내셔널",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13722-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13722-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13722-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13722-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13722-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "회전목마 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

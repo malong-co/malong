@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "689",
+  "name": "감곡면행정복지센터 금속 대형 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2021,
+  "client": "감곡면행정복지센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/689-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/689-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/689-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "감곡면행정복지센터 금속 대형 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

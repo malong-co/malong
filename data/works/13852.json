@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13852",
+  "name": "경기광주시청 그리니 크리니 캐릭터 조형물",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "경기광주시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13852-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13852-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13852-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13852-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13852-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경기광주시청 그리니 크리니 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

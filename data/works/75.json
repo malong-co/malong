@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "75",
+  "name": "카이스트 벽화 조형물",
+  "types": [
+    "벽화"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "카이스트",
+  "tags": [],
+  "image": "/src/assets/images/legacy/75-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/75-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/75-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "카이스트 벽화 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

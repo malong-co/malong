@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "925",
+  "name": "오엠지컴퍼니 FRP 빌리 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "오엠지컴퍼니",
+  "tags": [],
+  "image": "/src/assets/images/legacy/925-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/925-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "오엠지컴퍼니 FRP 빌리 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

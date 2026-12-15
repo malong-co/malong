@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "929",
+  "name": "농심 FRP 라면 너구리 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "농심",
+  "tags": [],
+  "image": "/src/assets/images/legacy/929-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/929-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "농심 FRP 라면 너구리 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

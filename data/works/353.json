@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "353",
+  "name": "증평군별천지공원 FRP 캐릭터 17종 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "증평군별천지공원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/353-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/353-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/353-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/353-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "증평군별천지공원 FRP 캐릭터 17종 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

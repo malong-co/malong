@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "14019",
+  "name": "대구경북고용복지연구원 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "대구경북고용복지연구원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14019-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14019-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14019-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14019-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대구경북고용복지연구원 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

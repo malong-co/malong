@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "959",
+  "name": "제주항공 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "제주항공",
+  "tags": [],
+  "image": "/src/assets/images/legacy/959-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/959-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/959-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/959-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/959-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

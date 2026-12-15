@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "1059",
+  "name": "롯데컬처웍스 패브릭 캐릭터 조형물",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "롯데컬처웍스",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1059-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1059-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1059-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "롯데컬처웍스 패브릭 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

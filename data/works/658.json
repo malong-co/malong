@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "658",
+  "name": "디자인칼라 밀양 수산제 역사공원 홍보관 인공동굴",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "디자인칼라",
+  "tags": [],
+  "image": "/src/assets/images/legacy/658-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/658-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "디자인칼라 밀양 수산제 역사공원 홍보관 인공동굴",
+  "seo_title": "",
+  "seo_description": ""
+}

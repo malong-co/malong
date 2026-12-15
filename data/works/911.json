@@ -1,0 +1,26 @@
+{
+  "show": true,
+  "id": "911",
+  "name": "북한산국립공원도봉사무소 FRP 오딱이 캐릭터",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "북한산국립공원도봉사무소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/911-1.webp",
+  "alt": "",
+  "gallery": [],
+  "desc": "북한산국립공원도봉사무소 FRP 오딱이 캐릭터",
+  "seo_title": "",
+  "seo_description": ""
+}

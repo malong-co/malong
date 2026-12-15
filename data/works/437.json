@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "437",
+  "name": "하남시청 하남시 홍보 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2021,
+  "client": "하남시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/437-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/437-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "하남시청 하남시 홍보 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

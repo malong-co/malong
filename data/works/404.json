@@ -1,35 +1,29 @@
 {
   "show": true,
   "id": "404",
-  "name": "시리즈 볼라드",
+  "name": "소금산그랜드밸리 머그컵 조형물",
   "types": [
-    "FRP",
-    "금속"
+    "FRP"
   ],
   "purposes": [
-    "공공 시설물"
+    "호텔·레저·업무시설"
   ],
   "regions": [
-    "충청, 대전, 세종"
+    "강원"
   ],
-  "keywords": [
-    "캐릭터"
-  ],
-  "year": 2024,
-  "client": "",
-  "tags": [
-    "곡면",
-    "사인",
-    "로비"
-  ],
-  "image": "",
+  "keywords": [],
+  "year": 2020,
+  "client": "소금산그랜드밸리",
+  "tags": [],
+  "image": "/src/assets/images/legacy/404-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/404-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "소금산그랜드밸리 머그컵 조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "frp",
-    "metal"
-  ]
+  "seo_description": ""
 }

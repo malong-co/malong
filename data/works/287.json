@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "287",
+  "name": "국립영천호국원 호국의불꽃 상징 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "국립영천호국원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/287-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/287-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/287-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/287-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/287-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "국립영천호국원 호국의불꽃 상징 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "15089",
+  "name": "마인드디자인 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "마인드디자인",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15089-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15089-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15089-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15089-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15089-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "마인드디자인 서울 뷰티 트레블 위크 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

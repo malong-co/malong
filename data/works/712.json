@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "712",
+  "name": "의왕시내손2동주민센터 FRP 느티와까비 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "의왕시내손2동주민센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/712-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/712-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "의왕시내손2동주민센터 FRP 느티와까비 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,45 @@
+{
+  "show": true,
+  "id": "264",
+  "name": "김포문화재단 캐릭터 & 포토존 조형물",
+  "types": [
+    "기타",
+    "포토존"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터",
+    "포토존"
+  ],
+  "year": 2020,
+  "client": "김포문화재단",
+  "tags": [],
+  "image": "/src/assets/images/legacy/264-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/264-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/264-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/264-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/264-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "김포문화재단 캐릭터 & 포토존 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

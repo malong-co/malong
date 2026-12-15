@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "904",
+  "name": "부산은행 FRP 부산은행 캐릭터 포토존",
+  "types": [
+    "FRP",
+    "포토존"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터",
+    "포토존"
+  ],
+  "year": 2023,
+  "client": "부산은행",
+  "tags": [],
+  "image": "/src/assets/images/legacy/904-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/904-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "부산은행 FRP 부산은행 캐릭터 포토존",
+  "seo_title": "",
+  "seo_description": ""
+}

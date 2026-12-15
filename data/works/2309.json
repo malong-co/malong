@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "2309",
+  "name": "부산광역시 2024 부산 페스티벌 시월 미디어아트 하우스",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "부산광역시",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2309-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2309-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2309-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2309-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2309-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

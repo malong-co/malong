@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "143",
+  "name": "서울우유협동조합 젖소 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "서울우유협동조합",
+  "tags": [],
+  "image": "/src/assets/images/legacy/143-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/143-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/143-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/143-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/143-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "서울우유협동조합 젖소 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

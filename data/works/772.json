@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "772",
+  "name": "산청군청 새마을금고 태동지 벽화조성",
+  "types": [
+    "벽화"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "산청군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/772-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/772-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/772-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "산청군청 새마을금고 태동지 벽화조성",
+  "seo_title": "",
+  "seo_description": ""
+}

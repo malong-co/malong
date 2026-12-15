@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "2465",
+  "name": "수석조경 홍성군 남당항 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "주거단지"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "수석조경",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2465-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2465-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2465-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "수석조경 홍성군 남당항 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

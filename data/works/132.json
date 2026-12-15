@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "132",
+  "name": "엔즈커뮤니케이션즈 동물 펭귄 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "엔즈커뮤니케이션즈",
+  "tags": [],
+  "image": "/src/assets/images/legacy/132-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/132-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/132-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/132-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/132-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "엔즈커뮤니케이션즈 동물 펭귄 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

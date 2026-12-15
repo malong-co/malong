@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "319",
+  "name": "119부산안전체험관 소방관 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "119부산안전체험관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/319-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/319-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/319-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/319-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/319-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "터&화이어로보허큘리스조",
+  "seo_title": "",
+  "seo_description": ""
+}

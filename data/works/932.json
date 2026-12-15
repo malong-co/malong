@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "932",
+  "name": "본오초등학교 철판 금속 스카시",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "본오초등학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/932-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/932-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "본오초등학교 철판 금속 스카시",
+  "seo_title": "",
+  "seo_description": ""
+}

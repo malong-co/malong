@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "753",
+  "name": "충북교육청 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "충북교육청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/753-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/753-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "충북교육청 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "779",
+  "name": "밀양시시설관리공단 FRP 알파코니스 캐릭터",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "밀양시시설관리공단",
+  "tags": [],
+  "image": "/src/assets/images/legacy/779-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/779-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "밀양시시설관리공단 FRP 알파코니스 캐릭터",
+  "seo_title": "",
+  "seo_description": ""
+}

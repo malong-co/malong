@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "862",
+  "name": "농심 우레아 대형 농심 라면 모형",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "농심",
+  "tags": [],
+  "image": "/src/assets/images/legacy/862-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/862-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "농심 우레아 대형 농심 라면 모형",
+  "seo_title": "",
+  "seo_description": ""
+}

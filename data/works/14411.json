@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "14411",
+  "name": "감자아일랜드 EPS 우레아 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "감자아일랜드",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14411-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14411-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14411-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14411-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14411-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "감자아일랜드 EPS 우레아 감자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

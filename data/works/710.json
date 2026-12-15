@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "710",
+  "name": "국립충주기상과학관 FRP 기상이 캐릭터",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "국립충주기상과학관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/710-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/710-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "국립충주기상과학관 FRP 기상이 캐릭터",
+  "seo_title": "",
+  "seo_description": ""
+}

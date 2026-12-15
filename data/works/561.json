@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "561",
+  "name": "인천해사고등학교 FRP 캐릭터&금속 프레임 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "인천해사고등학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/561-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/561-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "인천해사고등학교 FRP 캐릭터&금속 프레임 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

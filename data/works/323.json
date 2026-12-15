@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "323",
+  "name": "관악구청문화체육과 FRP 캐릭터 벤치 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "관악구청문화체육과",
+  "tags": [],
+  "image": "/src/assets/images/legacy/323-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/323-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/323-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/323-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/323-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "관악구청문화체육과 FRP 캐릭터 벤치 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

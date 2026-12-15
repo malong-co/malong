@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "849",
+  "name": "광산구청 까비 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "광산구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/849-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/849-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "광산구청 까비 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

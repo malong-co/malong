@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "470",
+  "name": "인천시청 연평도 디오라마",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "인천시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/470-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/470-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "인천시청 연평도 디오라마",
+  "seo_title": "",
+  "seo_description": ""
+}

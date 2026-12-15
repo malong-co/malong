@@ -1,30 +1,43 @@
 {
   "show": true,
   "id": "423",
-  "name": "광장 아트 월",
+  "name": "청송군청 FRP 캐릭터 조형물",
   "types": [
-    "금속"
+    "FRP"
   ],
-  "purposes": [],
+  "purposes": [
+    "공공 시설물"
+  ],
   "regions": [
-    "경기, 인천"
+    "경상, 대구"
   ],
   "keywords": [
-    "건축미술"
+    "캐릭터"
   ],
-  "year": 2024,
-  "client": "",
-  "tags": [
-    "사인",
-    "로비"
-  ],
-  "image": "",
+  "year": 2020,
+  "client": "청송군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/423-1.webp",
   "alt": "",
-  "gallery": [],
-  "desc": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/423-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/423-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/423-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/423-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "청송군청 FRP 캐릭터 조형물",
   "seo_title": "",
-  "seo_description": "",
-  "materials": [
-    "metal"
-  ]
+  "seo_description": ""
 }

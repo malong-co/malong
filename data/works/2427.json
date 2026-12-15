@@ -1,0 +1,35 @@
+{
+  "show": true,
+  "id": "2427",
+  "name": "대학내일 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "대학내일",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2427-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2427-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2427-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대학내일 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

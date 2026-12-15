@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "15123",
+  "name": "발베니 EPS 50주년 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2024,
+  "client": "발베니",
+  "tags": [],
+  "image": "/src/assets/images/legacy/15123-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/15123-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15123-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15123-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/15123-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "세이원디자인 EPS 발베니 50주년 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

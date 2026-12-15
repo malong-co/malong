@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "328",
+  "name": "토마토CAP 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "토마토CAP",
+  "tags": [],
+  "image": "/src/assets/images/legacy/328-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/328-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/328-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/328-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/328-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "토마토CAP 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

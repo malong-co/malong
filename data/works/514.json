@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "514",
+  "name": "경상북도정신건강복지센터 금속 벤치 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "경상북도정신건강복지센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/514-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/514-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/514-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "경상북도정신건강복지센터 금속 벤치 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

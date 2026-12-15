@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "567",
+  "name": "SK브로드밴드 SK브로드밴드 캐릭터 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "SK브로드밴드",
+  "tags": [],
+  "image": "/src/assets/images/legacy/567-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/567-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "SK브로드밴드 SK브로드밴드 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

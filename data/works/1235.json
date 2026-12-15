@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "1235",
+  "name": "양평군청 양춘이 캐릭터 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "양평군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/1235-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/1235-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1235-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1235-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

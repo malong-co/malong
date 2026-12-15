@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "254",
+  "name": "성남시청 FRP 수호랑, 반다비 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "성남시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/254-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/254-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/254-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/254-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/254-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "형",
+  "seo_title": "",
+  "seo_description": ""
+}

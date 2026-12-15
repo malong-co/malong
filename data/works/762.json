@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "762",
+  "name": "용인문화재단 스티로폼 스카시",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "용인문화재단",
+  "tags": [],
+  "image": "/src/assets/images/legacy/762-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/762-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "용인문화재단 스티로폼 스카시",
+  "seo_title": "",
+  "seo_description": ""
+}

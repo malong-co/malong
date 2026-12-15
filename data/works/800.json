@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "800",
+  "name": "주식회사꾸까 대형 손 EPS 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "주식회사꾸까",
+  "tags": [],
+  "image": "/src/assets/images/legacy/800-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/800-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "주식회사꾸까 대형 손 EPS 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

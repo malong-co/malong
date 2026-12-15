@@ -1,0 +1,45 @@
+{
+  "show": true,
+  "id": "302",
+  "name": "대전효문화진흥원 포토존 FRP 동물 캐릭터 조형물",
+  "types": [
+    "FRP",
+    "포토존"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터",
+    "포토존"
+  ],
+  "year": 2020,
+  "client": "대전효문화진흥원",
+  "tags": [],
+  "image": "/src/assets/images/legacy/302-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/302-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/302-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/302-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/302-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대전효문화진흥원 포토존 FRP 동물 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

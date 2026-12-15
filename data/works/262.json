@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "262",
+  "name": "고흥분청문화박물관 캐릭터 동물 호랑이 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "전라, 광주"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "고흥분청문화박물관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/262-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/262-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/262-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/262-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/262-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "고흥분청문화박물관 캐릭터 동물 호랑이 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "905",
+  "name": "타임스퀘어 FRP 망붕이 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "타임스퀘어",
+  "tags": [],
+  "image": "/src/assets/images/legacy/905-2.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/905-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "타임스퀘어 FRP 망붕이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "529",
+  "name": "김천시청 민들레 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "김천시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/529-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/529-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "김천시청 민들레 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

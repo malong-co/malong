@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "2311",
+  "name": "식생활교육국민네트워크 2024 동물복지인증 가치소비 페스타 미디어아트",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2023,
+  "client": "식생활교육국민네트워크",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2311-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2311-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2311-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2311-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2311-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

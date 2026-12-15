@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "845",
+  "name": "글로벌교육컨텐츠주식회사 FRP 어린왕자 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "글로벌교육컨텐츠주식회사",
+  "tags": [],
+  "image": "/src/assets/images/legacy/845-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/845-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/845-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "글로벌교육컨텐츠주식회사 FRP 어린왕자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

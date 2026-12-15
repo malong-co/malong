@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14204",
+  "name": "양평군청 FRP 캐릭터, 금속 안내판 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "양평군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14204-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14204-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14204-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14204-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14204-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "양평군청 FRP 양춘이, 금속안내판 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

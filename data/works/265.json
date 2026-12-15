@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "265",
+  "name": "(주)바램 동물 강아지 시바견 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "(주)바램",
+  "tags": [],
+  "image": "/src/assets/images/legacy/265-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/265-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/265-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/265-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/265-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "(주)바램 동물 강아지 시바견 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

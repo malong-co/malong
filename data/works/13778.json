@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "13778",
+  "name": "한국도로공사 금속 상징 조형물 및 웰컴싸인",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "한국도로공사",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13778-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13778-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13778-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13778-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국도로공사 금속 상징 조형물 및 웰컴싸인",
+  "seo_title": "",
+  "seo_description": ""
+}

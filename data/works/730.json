@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "730",
+  "name": "성남시청 성남탄천 벽화계단",
+  "types": [
+    "벽화"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "성남시청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/730-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/730-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/730-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "성남시청 성남탄천 벽화계단",
+  "seo_title": "",
+  "seo_description": ""
+}

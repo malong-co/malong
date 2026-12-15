@@ -1,0 +1,27 @@
+{
+  "show": true,
+  "id": "518",
+  "name": "명임건축 트릭아트 벽화 시공",
+  "types": [
+    "벽화"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2020,
+  "client": "명임건축",
+  "tags": [],
+  "image": "/src/assets/images/legacy/518-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/518-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "명임건축 트릭아트 벽화 시공",
+  "seo_title": "",
+  "seo_description": ""
+}

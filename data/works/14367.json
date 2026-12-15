@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14367",
+  "name": "니니키즈 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2024,
+  "client": "니니키즈",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14367-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14367-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14367-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14367-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14367-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "니니키즈 FRP 꼬니 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

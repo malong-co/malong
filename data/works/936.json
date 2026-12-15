@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "936",
+  "name": "구로구치매안심센터 FRP 단비 벤치 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "구로구치매안심센터",
+  "tags": [],
+  "image": "/src/assets/images/legacy/936-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/936-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "구로구치매안심센터 FRP 단비 벤치 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "346",
+  "name": "증평군휴양공원사업소 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "증평군휴양공원사업소",
+  "tags": [],
+  "image": "/src/assets/images/legacy/346-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/346-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/346-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/346-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/346-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "증평군휴양공원사업소 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

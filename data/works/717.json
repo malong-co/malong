@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "717",
+  "name": "광주동구청 머굴마을 금속 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2021,
+  "client": "광주동구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/717-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/717-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "광주동구청 머굴마을 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "13950",
+  "name": "롯데 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "롯데",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13950-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13950-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13950-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13950-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "롯데 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

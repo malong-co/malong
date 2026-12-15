@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14312",
+  "name": "종로산업정보학교 금속글자, FRP 고래 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "종로산업정보학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14312-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14312-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14312-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14312-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14312-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "종로산업정보학교 FRP 고래 조형물, 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14069",
+  "name": "안중교회 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2024,
+  "client": "안중교회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14069-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14069-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14069-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14069-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14069-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "항공사 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

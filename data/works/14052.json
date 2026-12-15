@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14052",
+  "name": "울릉군청 금속 글자 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "울릉군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14052-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14052-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14052-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14052-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14052-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "울릉군청 금속 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

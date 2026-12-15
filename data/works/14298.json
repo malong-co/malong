@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "14298",
+  "name": "원주복합문화교육센터 그림책도서관 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "원주복합문화교육센터 그림책도서관",
+  "tags": [],
+  "image": "/src/assets/images/legacy/14298-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/14298-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14298-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14298-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/14298-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "원주복합문화교육센터 그림책도서관 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "316",
+  "name": "유니원커뮤니케이션즈 무대 조형물",
+  "types": [
+    "금속"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "제주"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "유니원커뮤니케이션즈",
+  "tags": [],
+  "image": "/src/assets/images/legacy/316-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/316-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/316-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/316-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/316-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "유니원커뮤니케이션즈 무대 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

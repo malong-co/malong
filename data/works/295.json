@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "295",
+  "name": "EBS 뿡뿡이, 뚜앙이 캐릭터조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "EBS",
+  "tags": [],
+  "image": "/src/assets/images/legacy/295-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/295-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/295-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/295-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/295-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "EBS 뿡뿡이, 뚜앙이 캐릭터조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

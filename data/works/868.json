@@ -1,0 +1,37 @@
+{
+  "show": true,
+  "id": "868",
+  "name": "더현대서울 FRP오둥이,치즈덕,김바덕,찌그렁오리",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "더현대서울",
+  "tags": [],
+  "image": "/src/assets/images/legacy/868-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/868-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/868-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/868-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "더현대서울 FRP오둥이,치즈덕,김바덕,찌그렁오리",
+  "seo_title": "",
+  "seo_description": ""
+}

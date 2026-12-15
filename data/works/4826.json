@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "4826",
+  "name": "한국마사회 FRP 말 캐릭터 프렌즈 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2023,
+  "client": "한국마사회",
+  "tags": [],
+  "image": "/src/assets/images/legacy/4826-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/4826-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4826-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4826-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4826-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "마사회 말프렌즈 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

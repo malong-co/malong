@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "517",
+  "name": "경동종합건설 동해시 어달항 벽화 시공",
+  "types": [
+    "벽화"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "경동종합건설",
+  "tags": [],
+  "image": "/src/assets/images/legacy/517-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/517-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/517-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

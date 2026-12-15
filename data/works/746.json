@@ -1,0 +1,39 @@
+{
+  "show": true,
+  "id": "746",
+  "name": "대전 동구청 FRP 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2022,
+  "client": "대전 동구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/746-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/746-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/746-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/746-4.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "대전 동구청 FRP 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

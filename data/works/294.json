@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "294",
+  "name": "옥천군청 생선국수 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "옥천군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/294-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/294-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/294-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/294-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/294-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "옥천군청 생선국수 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

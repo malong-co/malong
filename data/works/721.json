@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "721",
+  "name": "부산서구청 FRP 꽃마을 마스코트 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "부산"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "부산서구청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/721-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/721-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "부산서구청 FRP 꽃마을 마스코트 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "830",
+  "name": "세이원디자인 EPS 로켓 조형물",
+  "types": [
+    "EPS 우레아"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2022,
+  "client": "세이원디자인",
+  "tags": [],
+  "image": "/src/assets/images/legacy/830-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/830-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "세이원디자인 EPS 로켓 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

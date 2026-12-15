@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "360",
+  "name": "창업허브 스티로폼 글자 &FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "창업허브",
+  "tags": [],
+  "image": "/src/assets/images/legacy/360-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/360-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "창업허브 스티로폼 글자 &FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

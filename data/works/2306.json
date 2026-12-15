@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "2306",
+  "name": "대전도시공사 '대전 0시 축제' 대전도시공사 미디어아트 전시관 국가보훈부 편",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "충청, 대전, 세종"
+  ],
+  "keywords": [],
+  "year": 2023,
+  "client": "대전도시공사",
+  "tags": [],
+  "image": "/src/assets/images/legacy/2306-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/2306-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2306-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2306-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/2306-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

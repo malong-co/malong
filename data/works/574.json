@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "574",
+  "name": "백제문화고도재단 FRP 금동이 캐릭터 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "강원"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2021,
+  "client": "백제문화고도재단",
+  "tags": [],
+  "image": "/src/assets/images/legacy/574-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/574-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "백제문화고도재단 FRP 금동이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

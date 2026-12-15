@@ -31,9 +31,13 @@
     {
       "image": "/src/assets/images/legacy/1001-4.webp",
       "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/1001-5.webp",
+      "alt": ""
     }
   ],
-  "desc": "고양시청 스티로폼 글자 조형물",
+  "desc": "",
   "seo_title": "",
   "seo_description": ""
 }

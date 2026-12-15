@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "300",
+  "name": "신한은행 SOL캐릭터 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "캐릭터"
+  ],
+  "year": 2020,
+  "client": "신한은행",
+  "tags": [],
+  "image": "/src/assets/images/legacy/300-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/300-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/300-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/300-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/300-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "신한은행 SOL캐릭터 FRP 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "685",
+  "name": "글라모스튜디오 패브릭 조형물",
+  "types": [
+    "기타"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2021,
+  "client": "글라모스튜디오",
+  "tags": [],
+  "image": "/src/assets/images/legacy/685-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/685-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "글라모스튜디오 패브릭 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

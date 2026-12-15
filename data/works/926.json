@@ -1,0 +1,27 @@
+{
+  "show": true,
+  "id": "926",
+  "name": "공차 FRP 버블티 모형 우체통",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2023,
+  "client": "공차",
+  "tags": [],
+  "image": "/src/assets/images/legacy/926-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/926-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "공차 FRP 버블티 모형 우체통",
+  "seo_title": "",
+  "seo_description": ""
+}

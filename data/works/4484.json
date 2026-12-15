@@ -1,0 +1,41 @@
+{
+  "show": true,
+  "id": "4484",
+  "name": "양평군청 FRP 양춘이 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [],
+  "year": 2025,
+  "client": "양평군청",
+  "tags": [],
+  "image": "/src/assets/images/legacy/4484-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/4484-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4484-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4484-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/4484-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "양평군청 양춘이 캐릭터 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "74",
+  "name": "롯데호텔 객실 그림 전시",
+  "types": [
+    "그림"
+  ],
+  "purposes": [
+    "행사·전시·이벤트"
+  ],
+  "regions": [
+    "경상, 대구"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "롯데호텔",
+  "tags": [],
+  "image": "/src/assets/images/legacy/74-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/74-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/74-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "롯데호텔 객실 그림 전시",
+  "seo_title": "",
+  "seo_description": ""
+}

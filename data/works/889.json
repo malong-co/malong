@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "889",
+  "name": "한국과학영재학교 KSA 상징 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [],
+  "keywords": [],
+  "year": 2023,
+  "client": "한국과학영재학교",
+  "tags": [],
+  "image": "/src/assets/images/legacy/889-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/889-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/889-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "한국과학영재학교 KSA 상징 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

@@ -1,0 +1,29 @@
+{
+  "show": true,
+  "id": "351",
+  "name": "개인 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "기업·브랜드홍보"
+  ],
+  "regions": [],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "개인",
+  "tags": [],
+  "image": "/src/assets/images/legacy/351-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/351-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "개인 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}

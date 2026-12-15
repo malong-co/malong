@@ -1,0 +1,33 @@
+{
+  "show": true,
+  "id": "349",
+  "name": "팬더랜드코리아 FRP 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [],
+  "year": 2020,
+  "client": "팬더랜드코리아",
+  "tags": [],
+  "image": "/src/assets/images/legacy/349-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/349-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/349-3.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

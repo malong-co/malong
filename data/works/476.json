@@ -1,0 +1,31 @@
+{
+  "show": true,
+  "id": "476",
+  "name": "JTBC골프 스티로폼 글자 조형물",
+  "types": [
+    "FRP"
+  ],
+  "purposes": [
+    "호텔·레저·업무시설"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2020,
+  "client": "JTBC골프",
+  "tags": [],
+  "image": "/src/assets/images/legacy/476-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/476-2.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "",
+  "seo_title": "",
+  "seo_description": ""
+}

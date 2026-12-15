@@ -1,0 +1,43 @@
+{
+  "show": true,
+  "id": "13925",
+  "name": "인천공항시설관리 스티로폼 글자 조형물",
+  "types": [
+    "스티로폼"
+  ],
+  "purposes": [
+    "공공 시설물"
+  ],
+  "regions": [
+    "경기, 인천"
+  ],
+  "keywords": [
+    "글자"
+  ],
+  "year": 2023,
+  "client": "인천공항시설관리",
+  "tags": [],
+  "image": "/src/assets/images/legacy/13925-1.webp",
+  "alt": "",
+  "gallery": [
+    {
+      "image": "/src/assets/images/legacy/13925-2.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13925-3.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13925-4.webp",
+      "alt": ""
+    },
+    {
+      "image": "/src/assets/images/legacy/13925-5.webp",
+      "alt": ""
+    }
+  ],
+  "desc": "인천공항시설관리 스티로폼 글자 조형물",
+  "seo_title": "",
+  "seo_description": ""
+}
