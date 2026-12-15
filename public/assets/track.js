@@ -11,10 +11,9 @@
   var TRACK = {
     /* 마롱허브(Supabase) 연결 — 허브에서 고객에게 공개한 프로젝트를 접수코드로 조회합니다.
        HUB_API 는 허브 프로젝트 주소, HUB_KEY 는 공개용 키(원래 공개되는 값이라 여기 있어도 안전합니다. 비밀 키는 절대 넣지 마세요).
-       HUB_URL 은 허브 고객 화면 주소(작업 정의서·품질보증서 연결용). 비워 두면 샘플(DEMO) 코드만 열립니다. */
+       HUB_API 를 비워 두면 샘플(DEMO) 코드만 열립니다. */
     HUB_API: 'https://gsxwywzdokmjvodyxdij.supabase.co',
     HUB_KEY: 'sb_publishable_fige2q5KTwJUXB43SZ5ebw_qmimvw4x',
-    HUB_URL: 'https://malong-hub.sys-malong.workers.dev',
     KAKAO: '',
     GUIDE: BASE + 'find/',
     INQUIRY: BASE + 'quote/',
@@ -159,11 +158,13 @@
     }).join('') : '<li class="empty-tl">아직 올라온 기록이 없어요. 진행 상황이 생기면 이곳에 차례로 쌓여요.</li>';
     var secLog = '<section class="tsec"><div class="tsec-h"><h2>진행 기록</h2><span class="cap">' + log.length + ' updates</span></div><ol class="tl">' + tl + '</ol></section>';
 
-    /* 작업 정의서 · 품질보증서: 허브가 공개한 것만. 허브 고객 화면으로 이어 줍니다. */
-    var docs = '';
-    if (d.hub && (d.hub.doc || d.hub.war)) {
-      var dn = [d.hub.doc ? '작업 정의서' : '', d.hub.war ? '제작 완료 및 품질보증서' : ''].filter(Boolean).join(' · ');
-      docs = '<section class="tsec"><div class="tsec-h"><h2>' + esc(dn) + '</h2><span class="cap">Documents</span></div><p>담당자가 공개한 문서를 확인하실 수 있어요.</p><p><a class="btn ln sm" href="' + esc(TRACK.HUB_URL.replace(/\/+$/, '') + '/track/' + d.hub.token) + '" target="_blank" rel="noopener noreferrer">문서 보기</a></p></section>';
+    /* 작업 정의서 · 품질보증서: 담당자가 공개한 것만. "열람하기"를 누르면 오른쪽 서랍에서 열립니다. */
+    var docs = '', dx = d.docs;
+    if (dx && (dx.doc || dx.war)) {
+      var rows = [];
+      if (dx.doc) rows.push('<li><div><b>작업 정의서</b><small>제작 전에 사양과 참고 이미지를 확인하는 문서</small></div><button type="button" class="btn ln sm" data-doc="doc">열람하기</button></li>');
+      if (dx.war) rows.push('<li><div><b>제작 완료 및 품질보증서</b><small>납품 내용과 보증 기간을 확인하는 문서</small></div><button type="button" class="btn ln sm" data-doc="war">열람하기</button></li>');
+      docs = '<section class="tsec"><div class="tsec-h"><h2>문서</h2><span class="cap">Documents</span></div><ul class="tdocs">' + rows.join('') + '</ul></section>';
     }
     var demoBar = d.demo ? '<div class="demo"><span class="cap">Sample</span><span>샘플 단계 보기</span>' + DEMO_KEYS.map(function (k) { return '<button type="button" data-demo="' + k[0] + '"' + (k[0] === d.demoKey ? ' aria-pressed="true"' : '') + '>' + k[1] + '</button>'; }).join('') + '</div>' : '';
 
@@ -176,6 +177,7 @@
     $('#app').onclick = function (e) {
       var a = e.target.closest('[data-ask]'); if (a) { askTeam(a.getAttribute('data-ask'), p); return; }
       var dm = e.target.closest('[data-demo]'); if (dm) { location.hash = '#' + dm.getAttribute('data-demo'); window.scrollTo(0, 0); return; }
+      var dc = e.target.closest('[data-doc]'); if (dc && d.docs) { openDoc(dc.getAttribute('data-doc'), d.docs, dc); return; }
       var l = e.target.closest('[data-lb]'); if (l) { lightbox(l.getAttribute('data-lb')); }
     };
   }
@@ -222,6 +224,93 @@
     function after() { toast((TRACK.KAKAO ? '내용을 복사했어요. 열린 채팅창에 붙여 넣어 주세요.' : '내용을 복사했어요. 담당자에게 전달해 주세요.')); if (TRACK.KAKAO) window.open(TRACK.KAKAO, '_blank', 'noopener'); }
     try { navigator.clipboard.writeText(text).then(after, function () { toast('자동 복사가 안 됐어요. 담당자에게 직접 알려 주세요.'); }); } catch (e) { toast('자동 복사가 안 됐어요. 담당자에게 직접 알려 주세요.'); }
   }
+  /* ---------- 문서 서랍 (작업 정의서 · 품질보증서) ---------- */
+  var COMPANY = '(주)마롱컴퍼니';
+  var WARRANTY_TERMS = [
+    ['보증 범위', '제작 결함에 한정합니다. 예: 접착부 분리, 부착물 탈락, 도장 박리, 베이스 변형.'],
+    ['보증 제외', '사용자 과실이나 파손, 인도 후 운송 중 파손, 임의 개조, 천재지변, 권장 환경을 벗어난 사용.'],
+    ['A/S 절차', '고객센터 접수'],
+    ['납품 데이터 목록', '해당 없음']
+  ];
+  function dimText(o) { return [o.w, o.d, o.h].map(function (v) { return v == null ? '–' : v; }).join(' × '); }
+  function docHead(kind, sub, p, extra) {
+    return '<div class="dochd"><div class="l"><b>' + esc(kind) + '</b><span>' + esc(sub) + '</span></div><div class="r"><h4>' + esc(p.name || '') + '</h4>' +
+      '<div><span>프로젝트 번호</span><span>' + esc(p.no || '–') + '</span></div><div><span>클라이언트</span><span>' + esc(p.client || '–') + '</span></div>' +
+      '<div><span>담당 PM / 디자이너</span><span>' + esc(p.pm || '–') + ' / ' + esc(p.designer || '–') + '</span></div>' +
+      extra.map(function (x) { return '<div><span>' + esc(x[0]) + '</span><span>' + esc(x[1]) + '</span></div>'; }).join('') + '</div></div>';
+  }
+  function docSpec(doc) {
+    var type = [doc.work_type, doc.material].filter(Boolean).join(' / ');
+    return '<div><h5>Spec</h5><dl><dt>유형 / 소재</dt><dd>' + esc(type || '–') + '</dd><dt>분야</dt><dd>' + esc(doc.field || '–') + '</dd></dl></div>';
+  }
+  function dimTable(objs, withDetail) {
+    if (!objs || !objs.length) return '';
+    return '<div><h5>Dimension (mm)</h5><table><thead><tr><th>오브제</th><th>가로 × 세로 × 높이</th><th>수량</th></tr></thead><tbody>' + objs.map(function (o, i) {
+      return '<tr><td>' + esc(o.name || '오브제 ' + (i + 1)) + (withDetail && o.detail ? '<br><small>' + esc(o.detail) + '</small>' : '') + '</td><td class="n">' + esc(dimText(o)) + '</td><td class="n">' + esc(o.qty) + '</td></tr>';
+    }).join('') + '</tbody></table></div>';
+  }
+  function workDocHtml(p, doc, urls) {
+    var img = doc.turnaround || doc.ref, u = img && urls[img.path];
+    var ref = '<div><h5>Reference view</h5>' + (u ? '<img class="ref" src="' + esc(u) + '" alt="' + (doc.turnaround ? '턴어라운드 참고 이미지' : '참고 이미지') + '">' : '<div class="ph">참고 이미지 준비 중</div>') +
+      (doc.turnaround ? '<span class="badge">AI 생성 참고 이미지</span>' + ((doc.tr_views || []).length ? '<div class="views">' + doc.tr_views.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' : '') : '') + '</div>';
+    var notes = String(doc.memo || '').split('\n').map(function (x) { return x.trim(); }).filter(Boolean);
+    var items = [].concat(doc.turnaround ? ['위 첨부드린 턴어라운드 시안 바탕으로 3D 모델링 작업 진행합니다.'] : [], (doc.reqs || []).filter(function (x) { return x && String(x).trim(); }), ['보시고 추가로 필요한 사항 있으시면 알려주세요.']);
+    var right = (doc.desc ? '<div><h5>Project</h5><p class="pre">' + esc(doc.desc) + '</p></div>' : '') + docSpec(doc) + dimTable(doc.objects, true) +
+      (doc.dims ? '<p class="pre">' + esc(doc.dims) + '</p>' : '') +
+      (notes.length ? '<div><h5>Note</h5><ul>' + notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul></div>' : '') +
+      (doc.caution ? '<div><h5>주의 · 제약</h5><p class="pre">' + esc(doc.caution) + '</p></div>' : '');
+    return '<div class="doc">' + docHead('작업 정의서', 'PRE-PRODUCTION CONFIRMATION', p, [['Request date', doc.start_date || '–'], ['Due date', p.due_date || '–']]) +
+      '<div class="dtwo">' + ref + '<div class="dright">' + right + '</div></div>' +
+      '<div><h5>Checklist</h5><ol>' + items.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ol></div>' +
+      '<div class="docft"><span>' + COMPANY + '</span><span>본 문서는 사전 확인을 위한 내용이며, 진행 과정에서 변동이 있을 수 있습니다.</span></div></div>';
+  }
+  function warDocHtml(p, w, doc) {
+    var inst = String(w.install || '').split(' · ').map(function (x) { return x.trim(); }).filter(Boolean);
+    var period = w.delivery_date && w.end_date ? w.delivery_date + ' ~ ' + w.end_date + ' (' + w.months + '개월)' : w.months + '개월 (납품일부터)';
+    return '<div class="doc">' + docHead('제작 완료 및 품질보증서', 'DELIVERY & WARRANTY CERTIFICATE', p, [['발행일', w.delivery_date || '–']]) +
+      '<div class="dtwo"><div><h5>Delivery</h5><dl><dt>납품일</dt><dd>' + esc(w.delivery_date || '–') + '</dd><dt>납품 내용</dt><dd>' + esc(inst.length ? inst.join('\n') : '–') + '</dd></dl></div>' +
+      '<div><h5>Warranty</h5><dl><dt>보증 기간</dt><dd>' + esc(period) + '</dd></dl>' + (doc ? docSpec(doc) : '') + '</div></div>' +
+      (doc ? dimTable(doc.objects, false) : '') +
+      '<p class="sure">위 제품이 상기 사양대로 제작·납품되었음을 확인하며, 아래 보증 조건에 따라 품질을 보증합니다.</p>' +
+      '<div><h5>Warranty Coverage</h5><dl>' + WARRANTY_TERMS.map(function (t) { return '<dt>' + esc(t[0]) + '</dt><dd>' + esc(t[1]) + '</dd>'; }).join('') + '</dl></div>' +
+      '<div><h5>인수 확인</h5><div class="sign"><div><span>공급자</span><b>주식회사 마롱컴퍼니</b></div><div><span>인수자</span><b>' + esc(p.client || '') + ' (서명)</b></div></div></div>' +
+      '<div class="docft"><span>' + COMPANY + '</span><span>출력해서 현장에서 서명을 받을 수 있어요.</span></div></div>';
+  }
+  /* 문서를 PDF로 저장: 종이 모양만 화면 끝에 복제해 인쇄하고(인쇄 창에서 "PDF로 저장"), 끝나면 지웁니다. */
+  function printDoc(el, fileName) {
+    var root = document.createElement('div'); root.className = 'trk-print-root'; root.appendChild(el.cloneNode(true)); document.body.appendChild(root);
+    var prev = document.title; document.title = fileName; document.documentElement.classList.add('trk-printing');
+    function done() { window.removeEventListener('afterprint', done); document.documentElement.classList.remove('trk-printing'); document.title = prev; root.remove(); }
+    window.addEventListener('afterprint', done); window.print();
+  }
+  var drawerOpen = null;
+  function closeDrawer() { if (drawerOpen) drawerOpen(); }
+  function openDoc(kind, dx, opener) {
+    closeDrawer();
+    var isWar = kind === 'war', p = dx.project;
+    var title = isWar ? '제작 완료 및 품질보증서' : '작업 정의서';
+    var html = isWar ? warDocHtml(p, dx.war, dx.doc) : workDocHtml(p, dx.doc, dx.urls || {});
+    var fileName = (p.no || 'project') + (isWar ? '_W001' : '_D001');
+    var root = document.createElement('div'); root.className = 'trk-drawer';
+    root.innerHTML = '<div class="trk-scrim" data-x></div><aside role="dialog" aria-modal="true" aria-label="' + esc(title) + '" tabindex="-1"><header><h2>' + esc(title) + '</h2>' +
+      '<div class="acts"><button type="button" class="btn ln sm" data-pdf>PDF로 저장</button><button type="button" class="btn sm" data-x>닫기</button></div></header>' +
+      '<div class="body"><p class="hint">인쇄 창에서 “PDF로 저장”을 고르면 파일로 보관할 수 있어요. 파일 이름은 ' + esc(fileName) + '로 제안돼요.</p><div class="paperwrap" data-paper>' + html + '</div></div></aside>';
+    document.body.appendChild(root);
+    var panel = root.querySelector('aside'), prevOverflow = document.body.style.overflow; document.body.style.overflow = 'hidden';
+    function close() { document.removeEventListener('keydown', key); document.body.style.overflow = prevOverflow; root.remove(); drawerOpen = null; if (opener && opener.focus) opener.focus(); }
+    function key(e) {
+      if (e.key === 'Escape') { close(); return; }
+      if (e.key !== 'Tab') return;
+      var f = panel.querySelectorAll('button, a[href]'); if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); } else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+    root.addEventListener('click', function (e) {
+      if (e.target.closest('[data-x]')) { close(); return; }
+      if (e.target.closest('[data-pdf]')) { var paper = root.querySelector('[data-paper] .doc'); if (paper) printDoc(paper, fileName); }
+    });
+    document.addEventListener('keydown', key); drawerOpen = close; panel.focus();
+  }
   function lightbox(u) {
     var d = document.createElement('div'); d.className = 'trk-lb'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true');
     d.innerHTML = '<img src="' + esc(u) + '" alt="" referrerpolicy="no-referrer"><button type="button">닫기</button>';
@@ -256,12 +345,12 @@
     var log = (v.events || []).map(function (e) { return { at: e.at, date: kstDate(e.at), title: e.title, memo: e.body || '', photos: by[e.id] || [] }; })
       .sort(function (a, b) { return a.at < b.at ? 1 : a.at > b.at ? -1 : 0; });   /* 최신 기록이 위로 */
     var next = p.status === 'hold' ? '지금은 일시 보류 중이에요. 담당자가 곧 안내드려요.' : p.status === 'cancel' ? '이 프로젝트는 취소됐어요. 궁금한 점은 담당자에게 문의해 주세요.' : '';
-    var tok = /^[0-9a-f]{40,128}$/i.test(v.token || '') ? v.token : '';
     return {
       ok: true,
       project: { code: code.replace(/(.{4})(?=.)/g, '$1-'), name: p.name || '', client: p.client || '', stage: HUB_STEPS[st], eta: (st === 5 && p.delivery_date) || p.due_date || '', manager: p.pm || '', progress: '', next: next, model: p.model_url || '' },
       log: log,
-      hub: tok ? { token: tok, doc: !!(v.doc && v.doc.published), war: !!(v.warranty && v.warranty.published) } : null
+      docs: { doc: v.doc && v.doc.published ? v.doc : null, war: v.warranty && v.warranty.published ? v.warranty : null, urls: urls,
+        project: { no: p.no || '', name: p.name || '', client: p.client || '', pm: p.pm || '', designer: p.designer || '', due_date: p.due_date || '' } }
     };
   }
   function hubLoad(code) {
@@ -270,6 +359,7 @@
     return hubFetch('/rest/v1/rpc/customer_view_by_code', { p_code: c }).then(function (v) {
       if (!v || !v.project) return { ok: false, error: 'notfound' };
       var paths = []; (v.files || []).forEach(function (f) { if (isPhoto(f) && f.path && paths.indexOf(f.path) < 0) paths.push(f.path); });
+      if (v.doc && v.doc.published) [v.doc.turnaround, v.doc.ref].forEach(function (im) { if (im && im.path && paths.indexOf(im.path) < 0) paths.push(im.path); });   /* 작업 정의서의 참고 이미지 */
       return hubSign(paths).then(function (urls) { return hubAdapt(v, c, urls); });
     });
   }
