@@ -46,6 +46,8 @@ const own = (description || '').replace(/\s+/g, ' ').trim();
 const desc = !own ? REP : (type === 'article' || own.includes(REP) ? own : own.replace(/[.\s]+$/, '') + '. ' + REP);
 const KEYWORDS = T.org.keywords;
 const canonical = abs(path);
+/* 임시 주소(github.io)로 보이는 동안에는 모든 페이지의 검색 수집을 막습니다. 진짜 도메인(SITE_URL)을 연결하면 저절로 풀려요. */
+const blockIndex = noindex || /\.github\.io/.test(ORIGIN);
 const ogImage = image || (S.ogImage ? abs(S.ogImage.replace(/^\/+/, '')) : abs('og-default.png'));
 
 const SOCIAL = [site.STANDS_URL];
@@ -81,7 +83,7 @@ const recruitExt = /^https?:/i.test(S.recruit);
 <meta name="description" content={desc}>
 <meta name="keywords" content={KEYWORDS}>
 <link rel="canonical" href={canonical}>
-{noindex ? <meta name="robots" content="noindex,nofollow"> : <meta name="robots" content="index,follow,max-image-preview:large">}
+{blockIndex ? <meta name="robots" content="noindex,nofollow"> : <meta name="robots" content="index,follow,max-image-preview:large">}
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href={U('favicon.svg')} type="image/svg+xml">
 {prevHref && <link rel="prev" href={abs(prevHref)}>}
