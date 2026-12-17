@@ -174,9 +174,8 @@ export function createEngine(ctx) {
   }
 
   function tileHTML(w, i, o) {
-    var lay = layDots(w);
-    return '<a class="wk" href="' + U('work/' + esc(w.pid) + '/') + '"><span class="im">' + pic(w, ctxColor(w), o) + '<span class="lay">' + lay + '</span></span>' +
-      '<span class="fc"><span class="nm">' + esc(w.name) + '</span><span class="pid">ID ' + esc(w.pid) + '</span><span class="mt">' + esc(typeLabel(w)) + '</span></span></a>';
+    return '<a class="wk" href="' + U('work/' + esc(w.pid) + '/') + '"><span class="im">' + pic(w, ctxColor(w), o) + '</span>' +
+      '<span class="fc"><span class="nm"><span class="dots" aria-hidden="true">' + layDots(w) + '</span>' + esc(w.name) + '</span><span class="mt">' + esc(typeLabel(w)) + ' · ID ' + esc(w.pid) + '</span></span></a>';
   }
   function ctaTile(m) {
     return '<div class="wk cta"><a href="' + GUIDE_URL + '" style="--c:' + (m ? col(m) : '#1B1A22') + ';--t:' + (m ? txt(col(m)) : '#FFFFFF') + '">' + (m ? esc(m.en) + '로<br>견적 내보기' : '내 프로젝트<br>견적 내보기') + '<span>→</span></a></div>';
