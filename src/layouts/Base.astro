@@ -6,6 +6,11 @@ import { LOGO_SVG } from '../lib/assets.js';
 import { getSite, BASE, ORIGIN, abs } from '../lib/data.js';
 import { createEngine } from '../lib/engine.js';
 import famnavRaw from '../components/_famnav.html?raw';
+import lead from '../../data/lead.json';
+
+/* 버튼 클릭 측정에 쓰는 마롱허브 주소(공개 값). lead-config.json 과 같은 조건(주소·공개 키가 모두 올바를 때만)에서만 켠다. */
+const hubOk = /^https:\/\/[^\s"'<>]+$/i.test(String(lead.hub_url || '').trim()) && /^sb_publishable_[A-Za-z0-9_-]{20,}$/.test(String(lead.hub_key || '').trim());
+const hubUrl = hubOk ? String(lead.hub_url).trim().replace(/\/+$/, '') : '';
 
 interface Props {
   title?: string;            // 이 페이지 이름 (뒤에 | 마롱컴퍼니 가 붙습니다)
@@ -111,7 +116,7 @@ const recruitExt = /^https?:/i.test(S.recruit);
 {ld.map((o) => <script type="application/ld+json" set:html={JSON.stringify(o).replace(/</g, '\\u003c')}></script>)}
 <slot name="head" />
 </head>
-<body class={bodyClass} data-base={BASE}>
+<body class={bodyClass} data-base={BASE} data-hub={hubUrl || undefined}>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <aside class="side" id="side" aria-label="사이트 메뉴">
   <a class="logo" href={U('')} aria-label="마롱컴퍼니 홈"><Fragment set:html={LOGO_SVG} /><b>Malong<br>Company</b></a>
