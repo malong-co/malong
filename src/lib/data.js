@@ -97,6 +97,13 @@ async function build() {
   }
 
   const HOME = normHome(homeJ, (pid) => works.some((w) => w.pid === pid), (p) => imgHero(p) && { src: imgHero(p).src });
+  /* 대표 이미지 칸이 비어 있으면 그 작품의 대표 사진을 큰 크기로 대신 씁니다(사진이 없는 작품만 그림으로). */
+  for (const h of HOME.hero) {
+    if (h.img) continue;
+    const w = works.find((x) => x.pid === h.pid);
+    const v = w && w._image ? await variants(w._image, [960, 1600, 2400]) : null;
+    if (v) h.img = v.src;
+  }
   const ABOUT = normAbout(aboutJ, imgGen);
   const BIZ = normBiz(bizJ);
 
