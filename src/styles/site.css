@@ -218,7 +218,7 @@ main { min-width: 0; }
 .wk .dots i { display: block; width: 7px; height: 7px; border-radius: 50%; }
 .wk .mt { color: var(--muted); }
 /* 사진 상태가 제각각이어도 한 세트로 보이도록 옅은 공통 보정. 마우스를 올리면 원래 색으로. */
-.wk .im img { filter: saturate(.7) contrast(.92); transition: transform .7s cubic-bezier(.2,.7,.2,1), filter .4s ease; }
+.wk .im img { filter: saturate(.7) contrast(.92) brightness(1.06); transition: transform .7s cubic-bezier(.2,.7,.2,1), filter .4s ease; }
 @media (hover: hover) { .wk:hover .im img { filter: none; } }
 .works { row-gap: 30px; column-gap: 20px; }
 @media (min-width: 900px) { .works { row-gap: 38px; column-gap: 24px; } }
