@@ -175,7 +175,8 @@ h1, h2, h3, p, ol, ul, dl, dd, figure { margin: 0; padding: 0; }
 .side-ct + .side-foot { margin-top: 18px; }
 .side-foot { margin-top: auto; font-size: 11px; line-height: 1.6; color: var(--muted); }
 main { min-width: 0; }
-@media (min-width: 900px) { .side { display: flex; } .top { display: none; } main { margin-left: var(--side); } }
+/* 제로톡 상담 버튼이 왼쪽 아래(사이드바 위)에 떠서 저작권 글자를 가리지 않도록 아래를 비워 둔다 */
+@media (min-width: 900px) { .side { display: flex; padding-bottom: 78px; } .top { display: none; } main { margin-left: var(--side); } }
 
 .top { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,.97); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--ink); }
 .top-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px var(--gutter) 4px; }
