@@ -165,11 +165,12 @@
     var secLog = '<section class="tsec"><div class="tsec-h"><h2>진행 기록</h2><span class="cap">' + log.length + ' updates</span></div><ol class="tl">' + tl + '</ol></section>';
 
     /* 작업 정의서 · 품질보증서: 담당자가 공개한 것만. "열람하기"를 누르면 오른쪽 서랍에서 열립니다. */
-    var docs = '', dx = d.docs;
-    if (dx && (dx.doc || dx.war)) {
+    var docs = '', dx = d.docs, props = d.proposals || [];
+    if ((dx && (dx.doc || dx.war)) || props.length) {
       var rows = [];
-      if (dx.doc) rows.push('<li><div><b>작업 정의서</b><small>제작 전에 사양과 참고 이미지를 확인하는 문서</small></div><button type="button" class="btn ln sm" data-doc="doc">열람하기</button></li>');
-      if (dx.war) rows.push('<li><div><b>제작 완료 및 품질보증서</b><small>납품 내용과 보증 기간을 확인하는 문서</small></div><button type="button" class="btn ln sm" data-doc="war">열람하기</button></li>');
+      props.forEach(function (pr, i) { rows.push('<li><div><b>디자인 제안서</b><small>' + esc(pr.name) + '</small></div><button type="button" class="btn ln sm" data-prop="' + i + '">열람하기</button></li>'); });
+      if (dx && dx.doc) rows.push('<li><div><b>작업 정의서</b><small>제작 전에 사양과 참고 이미지를 확인하는 문서</small></div><button type="button" class="btn ln sm" data-doc="doc">열람하기</button></li>');
+      if (dx && dx.war) rows.push('<li><div><b>제작 완료 및 품질보증서</b><small>납품 내용과 보증 기간을 확인하는 문서</small></div><button type="button" class="btn ln sm" data-doc="war">열람하기</button></li>');
       docs = '<section class="tsec"><div class="tsec-h"><h2>문서</h2><span class="cap">Documents</span></div><ul class="tdocs">' + rows.join('') + '</ul></section>';
     }
     var demoBar = d.demo ? '<div class="demo"><span class="cap">Sample</span><span>샘플 단계 보기</span>' + DEMO_KEYS.map(function (k) { return '<button type="button" data-demo="' + k[0] + '"' + (k[0] === d.demoKey ? ' aria-pressed="true"' : '') + '>' + k[1] + '</button>'; }).join('') + '</div>' : '';
@@ -184,6 +185,7 @@
       var a = e.target.closest('[data-ask]'); if (a) { askTeam(a.getAttribute('data-ask'), p); return; }
       var dm = e.target.closest('[data-demo]'); if (dm) { location.hash = '#' + dm.getAttribute('data-demo'); window.scrollTo(0, 0); return; }
       var dc = e.target.closest('[data-doc]'); if (dc && d.docs) { openDoc(dc.getAttribute('data-doc'), d.docs, dc); return; }
+      var pc = e.target.closest('[data-prop]'); if (pc && props[+pc.getAttribute('data-prop')]) { openProposal(props[+pc.getAttribute('data-prop')], pc); return; }
       var l = e.target.closest('[data-lb]'); if (l) { lightbox(l.getAttribute('data-lb')); }
     };
   }
@@ -317,6 +319,20 @@
     });
     document.addEventListener('keydown', key); drawerOpen = close; panel.focus();
   }
+  /* 디자인 제안서(PDF): 같은 서랍에서 화면 안에 바로 보여 줍니다. 휴대폰 브라우저는 첫 장만 보여 주는 일이 있어 '새 탭에서 열기'를 늘 함께 둡니다. */
+  function openProposal(pr, opener) {
+    closeDrawer();
+    var title = '디자인 제안서', root = document.createElement('div'); root.className = 'trk-drawer';
+    root.innerHTML = '<div class="trk-scrim" data-x></div><aside role="dialog" aria-modal="true" aria-label="' + esc(title) + '" tabindex="-1"><header><h2>' + esc(title) + '</h2>' +
+      '<div class="acts"><a class="btn ln sm" href="' + esc(pr.url) + '" target="_blank" rel="noopener noreferrer">새 탭에서 열기</a><button type="button" class="btn sm" data-x>닫기</button></div></header>' +
+      '<div class="pdfframe"><iframe src="' + esc(pr.url) + '" title="' + esc(pr.name) + '" referrerpolicy="no-referrer"></iframe></div></aside>';
+    document.body.appendChild(root);
+    var panel = root.querySelector('aside'), prevOverflow = document.body.style.overflow; document.body.style.overflow = 'hidden';
+    function close() { document.removeEventListener('keydown', key); document.body.style.overflow = prevOverflow; root.remove(); drawerOpen = null; if (opener && opener.focus) opener.focus(); }
+    function key(e) { if (e.key === 'Escape') close(); }
+    root.addEventListener('click', function (e) { if (e.target.closest('[data-x]')) close(); });
+    document.addEventListener('keydown', key); drawerOpen = close; panel.focus();
+  }
   function lightbox(u) {
     var d = document.createElement('div'); d.className = 'trk-lb'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true');
     d.innerHTML = '<img src="' + esc(u) + '" alt="" referrerpolicy="no-referrer"><button type="button">닫기</button>';
@@ -351,8 +367,10 @@
     var log = (v.events || []).map(function (e) { return { at: e.at, date: kstDate(e.at), title: e.title, memo: e.body || '', photos: by[e.id] || [] }; })
       .sort(function (a, b) { return a.at < b.at ? 1 : a.at > b.at ? -1 : 0; });   /* 최신 기록이 위로 */
     var next = p.status === 'hold' ? '지금은 일시 보류 중이에요. 담당자가 곧 안내드려요.' : p.status === 'cancel' ? '이 프로젝트는 취소됐어요. 궁금한 점은 담당자에게 문의해 주세요.' : '';
+    var proposals = (v.proposals || []).map(function (pr) { return { name: pr.name || '디자인 제안서.pdf', url: urls[pr.path] || '' }; }).filter(function (pr) { return pr.url; });
     return {
       ok: true,
+      proposals: proposals,
       project: { code: code.replace(/(.{4})(?=.)/g, '$1-'), name: p.name || '', client: p.client || '', stage: HUB_STEPS[st], eta: (st === 5 && p.delivery_date) || p.due_date || '', manager: p.pm || '', progress: '', next: next, model: p.model_url || '', hideDesign: p.show_design === false },
       log: log,
       docs: { doc: v.doc && v.doc.published ? v.doc : null, war: v.warranty && v.warranty.published ? v.warranty : null, urls: urls,
@@ -365,6 +383,7 @@
     return hubFetch('/rest/v1/rpc/customer_view_by_code', { p_code: c }).then(function (v) {
       if (!v || !v.project) return { ok: false, error: 'notfound' };
       var paths = []; (v.files || []).forEach(function (f) { if (isPhoto(f) && f.path && paths.indexOf(f.path) < 0) paths.push(f.path); });
+      (v.proposals || []).forEach(function (pr) { if (pr && pr.path && paths.indexOf(pr.path) < 0) paths.push(pr.path); });   /* 디자인 제안서(PDF) */
       if (v.doc && v.doc.published) [v.doc.turnaround, v.doc.ref].forEach(function (im) { if (im && im.path && paths.indexOf(im.path) < 0) paths.push(im.path); });   /* 작업 정의서의 참고 이미지 */
       return hubSign(paths).then(function (urls) { return hubAdapt(v, c, urls); });
     });
