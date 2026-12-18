@@ -170,13 +170,6 @@ body.lock .fab { display: none; }
 .side-quote:hover i { transform: translateX(5px); }
 .side-quote[aria-current] { outline: 2px solid var(--deep); outline-offset: 2px; }
 .side-quote:focus-visible { outline: 3px solid var(--soft); outline-offset: 2px; }
-.side > a.famnav { display: grid; gap: 6px; margin-top: auto; padding: 14px 0 0; border-top: 1px solid var(--hair); text-decoration: none; }
-.side > a.famnav + .side-ct, .side > a.famnav + .side-foot { margin-top: 0; }
-.side > a.famnav + .side-ct { margin-top: 4px; }
-.side-ct a.kk { display: inline-flex; align-items: center; gap: 7px; width: fit-content; margin-top: 6px; padding: 7px 12px 7px 10px; background: #FEE500; color: #191600; font-size: 12.5px; font-weight: 800; letter-spacing: -.01em; border-radius: 4px; }
-.side-ct a.kk:hover { color: #191600; filter: brightness(.95); }
-.side-ct a.kk svg { width: 15px; height: 15px; fill: currentColor; flex: none; }
-.side-ct small.hrs { display: grid; gap: 1px; }
 
 /* 홈 하단: 견적 문의를 가장 크게 */
 .hm-end .acts a.qt { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; font-size: 15px; background: var(--ink); color: #fff; border: 0; border-radius: 999px; }

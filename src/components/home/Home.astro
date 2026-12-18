@@ -3,7 +3,6 @@
    내용은 data/home.json · data/about.json(실적) · 작품 데이터에서 옵니다. */
 import { getSite } from '../../lib/data.js';
 import { createEngine } from '../../lib/engine.js';
-import { STANDS_IMG } from '../../lib/assets.js';
 import { T } from '../../lib/texts.js';
 import CertCards from '../ui/CertCards.astro';
 import Stats from '../ui/Stats.astro';
@@ -50,4 +49,4 @@ const bizColors = ['metal', 'frp', 'print'].map((id) => { const m = byId(id); re
 <div class="hm-cl"><span class="cap">Clients</span><ul>{(HOME.clients || []).map((c) => (<li>{c}</li>))}</ul></div>
 {(HOME.certItems || []).length > 0 || HOME.certs ? <div class="hm-cl hm-ct"><span class="cap">Certified</span><CertCards /></div> : null}
 
-<div class="hm-end" data-place="cta"><p>{HOME.end || ''}</p><div class="acts"><a href={U('find/')}>{T.home.cta_find}</a><a class="qt" href={U('quote/')}>{T.home.cta_quote}</a><a href={U('track/')}>{T.home.cta_track}</a><i class="vb" aria-hidden="true"></i><a class="st" href={site.STANDS_URL} target="_blank" rel="noopener noreferrer" aria-label="STANDS 아트 프로젝트 문의"><span>{T.menu.stands_btn}</span><img src={STANDS_IMG} alt="STANDS" /></a></div></div>
+<div class="hm-end" data-place="cta"><p>{HOME.end || ''}</p><div class="acts"><a href={U('find/')}>{T.home.cta_find}</a><a class="qt" href={U('quote/')}>{T.home.cta_quote}</a></div></div>
