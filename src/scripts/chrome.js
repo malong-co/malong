@@ -37,7 +37,7 @@
       if (/^mailto:/i.test(h)) return 'mail';
       var host = a.hostname || '';
       if (/kakao/i.test(host)) return 'kakao';
-      if (host && host !== location.hostname) return a.closest('.famf, .bzst') ? 'stands' : '';
+      if (host && host !== location.hostname) return a.closest('.famf, .bzst, .famnav, .hm-end .st') ? 'stands' : '';
       var path = (a.pathname.indexOf(root) === 0 ? a.pathname.slice(root.length) : a.pathname).replace(/^\/+/, '');
       var m = /^(quote|find|track)(\/|\.html)?$/.exec(path);
       return m ? m[1] : '';
@@ -70,4 +70,13 @@
     try { navigator.clipboard.writeText(val).then(done, done); } catch (x) { done(); }
   });
 
+  var box = document.querySelector('.famnav .fns');
+  if (box && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var it = box.querySelectorAll('span'), n = 0, t = null, a = document.querySelector('.famnav');
+    var tick = function () { it[n].classList.remove('on'); n = (n + 1) % it.length; it[n].classList.add('on'); };
+    var start = function () { if (!t) t = setInterval(tick, 3600); };
+    var stop = function () { clearInterval(t); t = null; };
+    a.addEventListener('mouseenter', stop); a.addEventListener('mouseleave', start); a.addEventListener('focus', stop); a.addEventListener('blur', start);
+    start();
+  }
 })();

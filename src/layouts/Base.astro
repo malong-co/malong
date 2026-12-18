@@ -5,6 +5,7 @@ import { getCollection } from 'astro:content';
 import { LOGO_SVG } from '../lib/assets.js';
 import { getSite, BASE, ORIGIN, abs } from '../lib/data.js';
 import { createEngine } from '../lib/engine.js';
+import famnavRaw from '../components/_famnav.html?raw';
 import lead from '../../data/lead.json';
 
 /* 버튼 클릭 측정에 쓰는 마롱허브 주소(공개 값). lead-config.json 과 같은 조건(주소·공개 키가 모두 올바를 때만)에서만 켠다. */
@@ -70,6 +71,7 @@ let stackM = E.stackHTML();
 if (act) stackM = stackM.replace('class="slab" data-slab="' + act + '"', 'class="slab on" data-slab="' + act + '"');
 let stackA = E.stackAboutHTML();
 stackA = stackA.replace('class="slab" data-a="s1"', 'class="slab on" data-a="s1"');
+const famnav = famnavRaw.replace('{STANDS}', U('stands-logo.svg')).replace('{STANDS_URL}', site.STANDS_URL);
 const foot = [...(S.footer.length ? S.footer : [
   '(주)마롱컴퍼니 · 대표 이어진 · 사업자등록번호 472-81-00053',
   '(06015) 서울특별시 강남구 압구정로80길 14 · Tel 1644-4762 · admin@malong.co.kr',
@@ -125,7 +127,7 @@ const recruitExt = /^https?:/i.test(S.recruit);
     <a href={U('about/')} aria-current={cur('about')}>About</a>
     {hasEditorial && <a href={U('blog/')} aria-current={cur('blog')}>Blog</a>}
     <a href={U('find/')} aria-current={cur('find')}>{T.menu.find}</a>
-    <a class="sub" href={U('track/')}>{T.menu.track}</a>
+    <a href={U('track/')}>{T.menu.track}</a>
   </nav>
   <a class="side-quote" href={U('quote/')} aria-current={cur('quote')}><span class="cap">Contact us</span><b>{T.menu.quote}</b><i aria-hidden="true">→</i></a>
   {side === 'work' && (
@@ -134,8 +136,9 @@ const recruitExt = /^https?:/i.test(S.recruit);
   {side === 'about' && (
     <div class="pane" id="sp-a"><div><div class="lh"><span class="cap">Layers</span><span class="cap n">03</span></div><div class="stk has-f" id="stkA" set:html={stackA}></div></div><div class="flt" id="fltA" role="navigation" aria-label="소개 목차" set:html={E.aboutFilterHTML()}></div></div>
   )}
+  <Fragment set:html={famnav} />
   {side === 'home' && (
-    <div class="side-ct" id="sideCt"><span class="cap">Contact</span><a href={'tel:' + T.org.phone_tel}>{T.org.phone}</a></div>
+    <div class="side-ct" id="sideCt"><span class="cap">Contact</span><a href={'tel:' + T.org.phone_tel}>{T.org.phone}</a><a href={'mailto:' + T.org.email}>{T.org.email}</a>{S.kakaoChannel && <a class="kk" href={S.kakaoChannel} target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.8 5.3 4.6 6.7l-1 3.6c-.1.3.2.5.5.4l4.2-2.8c.6.1 1.1.1 1.7.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>{T.menu.kakao}</a>}{S.hours.length > 0 && <small class="hrs">{S.hours.map((t) => <span>{t}</span>)}</small>}<small>{T.org.address}</small></div>
   )}
   <div class="side-foot">© Malong Company</div>
 </aside>
@@ -163,6 +166,7 @@ const recruitExt = /^https?:/i.test(S.recruit);
   </footer>
 </main>
 <div class="fab" id="fab" role="navigation" aria-label="빠른 메뉴">
+  <a class="fab-b" href={U('find/')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>{T.menu.find}</span></a>
   <a class="fab-b pri" href={U('quote/')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v11H9l-4 3.5v-3.5H4z"/><path d="M8 10h8M8 13h5"/></svg><span>{T.menu.quote}</span></a>
 </div>
 <script>import '../scripts/chrome.js';</script>
