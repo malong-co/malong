@@ -171,5 +171,15 @@ const recruitExt = /^https?:/i.test(S.recruit);
 </div>
 <script>import '../scripts/chrome.js';</script>
 <slot name="scripts" />
+<!-- ZeroTalk widget -->
+<script is:inline src="https://cdn.talk.zeroworks.ai/latest/chat-widget.iife.js"></script>
+<script is:inline>
+  ZeroTalk.init({
+    pluginKey: "pk_live_3e3078bd5e63640bc86b7d9791196638379a41429b35b96edf25ad44a9c9845c",
+    apiBaseUrl: "https://api.talk.zeroworks.ai/api/v1",
+    wsUrl: "wss://api.talk.zeroworks.ai/ws/sdk",
+  });
+</script>
+<!-- /ZeroTalk widget -->
 </body>
 </html>
