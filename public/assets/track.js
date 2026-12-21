@@ -118,16 +118,19 @@
   function showLoad() { $('#app').innerHTML = '<div class="load" role="status">불러오는 중이에요…</div>'; }
 
   /* ---------- 화면: 프로젝트 ---------- */
-  function stepIndex(name) { var n = String(name || '').trim(); for (var i = 0; i < STEPS.length; i++) if (STEPS[i][0] === n) return i; return -1; }
+  function stepIndex(name, list) { var n = String(name || '').trim(); list = list || STEPS; for (var i = 0; i < list.length; i++) if (list[i][0] === n) return i; return -1; }
   function show(d) {
     demoMode = !!d.demo;
-    var p = d.project, fi = stepIndex(p.stage), log = d.log || [];
+    var p = d.project, log = d.log || [];
+    /* 기획형·간단형·PM 단독형은 그 유형의 단계(p.steps)로 그린다. 디자인 요청형은 예전 그대로 일곱 단계. */
+    var own = Array.isArray(p.steps) && p.steps.length > 1, BASE = own ? p.steps : STEPS;
+    var fi = stepIndex(p.stage, BASE);
     if (fi < 0) fi = 0;
     /* 담당자가 디자인·시안 단계를 숨긴 프로젝트(디자이너 없이 진행): 단계 표시에서만 빼고, 단계 판단(fi)은 그대로 둔다 */
-    var hideD = p.hideDesign === true;
-    var ST = hideD ? STEPS.filter(function (s) { return s[0] !== '디자인' && s[0] !== '3D 시안 확인'; }) : STEPS;
+    var hideD = !own && p.hideDesign === true;
+    var ST = hideD ? STEPS.filter(function (s) { return s[0] !== '디자인' && s[0] !== '3D 시안 확인'; }) : BASE;
     var si = fi; if (hideD) { si = 0; ST.forEach(function (s, i) { if (s[0] === STEPS[fi][0]) si = i; }); }
-    var done = fi === STEPS.length - 1, approved = fi > 2;
+    var done = fi === BASE.length - 1, approved = own || fi > 2, late = own || fi >= 3;   /* late: 제작 이후 화면 배치(최근 사진·완료 안내를 위로) */
     document.title = (p.name || '프로젝트') + ' | 마롱컴퍼니';
     var steps = ST.map(function (s, i) { return '<li class="' + (i < si ? 'done' : i === si ? 'cur' : '') + '"' + (i === si ? ' aria-current="step"' : '') + '><span><em>' + ('0' + (i + 1)).slice(-2) + '</em>' + esc(s[0]) + '</span></li>'; }).join('');
     var meta = '';
@@ -143,7 +146,7 @@
 
     /* 가장 최근 사진 */
     var lastPh = '', lr = null; log.some(function (r) { var u = (r.photos || []).map(imgURL).filter(Boolean)[0]; if (u) { lr = { u: u, r: r }; return true; } });
-    if (lr && fi >= 3) lastPh = '<section class="tsec"><div class="tsec-h"><h2>' + (done ? '완성된 모습' : '가장 최근 사진') + '</h2><span class="cap">' + fmtDate(lr.r.date) + '</span></div><button type="button" class="latest" data-lb="' + esc(lr.u) + '" aria-label="사진 크게 보기"><img src="' + esc(lr.u) + '" alt="" referrerpolicy="no-referrer"><span><b>' + esc(lr.r.title || lr.r.stage) + '</b>' + (lr.r.memo ? esc(lr.r.memo) : '') + '</span></button></section>';
+    if (lr && late) lastPh = '<section class="tsec"><div class="tsec-h"><h2>' + (done ? '완성된 모습' : '가장 최근 사진') + '</h2><span class="cap">' + fmtDate(lr.r.date) + '</span></div><button type="button" class="latest" data-lb="' + esc(lr.u) + '" aria-label="사진 크게 보기"><img src="' + esc(lr.u) + '" alt="" referrerpolicy="no-referrer"><span><b>' + esc(lr.r.title || lr.r.stage) + '</b>' + (lr.r.memo ? esc(lr.r.memo) : '') + '</span></button></section>';
 
     /* 완료 안내 */
     var fin = done ? '<section class="tsec"><div class="fin"><p class="cap">Completed</p><h2>프로젝트가 완료됐어요</h2><p>함께해 주셔서 감사합니다. 설치 후 사용하시면서 궁금한 점이나 보수가 필요한 부분이 생기면 언제든 알려 주세요. 담당자가 확인 후 안내드려요.</p><div class="row"><a class="btn sm" href="' + esc(TRACK.KAKAO || TRACK.INQUIRY) + '"' + (TRACK.KAKAO ? ' target="_blank" rel="noopener noreferrer"' : '') + '>A/S · 문의하기 ' + (TRACK.KAKAO ? '↗' : '→') + '</a><a class="btn sm ln" href="work/">비슷한 작품 보기</a><a class="btn sm ln" href="' + esc(TRACK.GUIDE) + '">새 프로젝트 견적 내보기</a></div></div></section>' : '';
@@ -152,10 +155,10 @@
     var model = modelURL(p.model), v3 = '';
     if (model) v3 = '<div class="v3d" id="v3d"><div class="hint">드래그해서 돌려 보고, 두 손가락(또는 휠)으로 확대할 수 있어요</div></div>';
     else v3 = '<div class="v3d tempty"><p>3D 시안이 준비되면 이곳에 표시돼요.</p></div>';
-    var ask = fi === 2 ? '<div class="ask"><div><h3>시안을 확인해 주세요</h3><p>3D 화면을 충분히 돌려 보신 뒤 알려 주세요. 버튼을 누르면 내용이 복사되고 담당자와 채팅할 수 있는 창이 열려요.</p></div><div class="row"><button class="btn sm" type="button" data-ask="ok">시안 승인할게요</button><button class="btn sm ln" type="button" data-ask="rev">수정 요청할게요</button></div></div>' : '';
-    var sec3d = '<section class="tsec"><div class="tsec-h"><h2>' + (approved ? '확정 3D 시안' : '3D 시안') + '</h2>' + (approved ? '<span class="tag">승인 완료</span>' : '<span class="cap">3D Model</span>') + '</div>' + v3 + ask + '</section>';
+    var ask = !own && fi === 2 ? '<div class="ask"><div><h3>시안을 확인해 주세요</h3><p>3D 화면을 충분히 돌려 보신 뒤 알려 주세요. 버튼을 누르면 내용이 복사되고 담당자와 채팅할 수 있는 창이 열려요.</p></div><div class="row"><button class="btn sm" type="button" data-ask="ok">시안 승인할게요</button><button class="btn sm ln" type="button" data-ask="rev">수정 요청할게요</button></div></div>' : '';
+    var sec3d = '<section class="tsec"><div class="tsec-h"><h2>' + (own ? '3D 모델' : approved ? '확정 3D 시안' : '3D 시안') + '</h2>' + (approved && !own ? '<span class="tag">승인 완료</span>' : '<span class="cap">3D Model</span>') + '</div>' + v3 + ask + '</section>';
 
-    if (hideD && !model) sec3d = '';   /* 디자인·시안 단계를 숨기면 3D 시안 칸도 (모델이 없는 한) 숨긴다 */
+    if ((hideD || own) && !model) sec3d = '';   /* 디자인·시안 단계를 숨기면 3D 시안 칸도 (모델이 없는 한) 숨긴다 */
 
     /* 기록 */
     var tl = log.length ? log.map(function (r) {
@@ -178,7 +181,7 @@
     $('#app').innerHTML = demoBar + '<div class="wrap"><section class="head"><div><p class="cap">Project · ' + (d.demo ? 'SAMPLE' : esc(p.code)) + '</p><h1>' + esc(p.name || '프로젝트') + '</h1><div class="meta">' + meta + '</div></div>' +
       '<div><p class="now' + (done ? ' done' : '') + '"><i></i>' + (done ? '완료' : '현재 단계 · ' + esc(ST[si][0])) + '</p></div>' +
       '<div><ol class="tsteps" aria-label="진행 단계">' + steps + '</ol><p class="steps-m">' + (si + 1) + ' / ' + ST.length + ' · ' + esc(ST[si][0]) + '</p><p class="stepdesc"><b>' + esc(ST[si][0]) + '</b> · ' + esc(ST[si][1]) + '</p>' + info + '</div></section>' +
-      (fi >= 3 ? fin + lastPh + secLog + sec3d : sec3d + secLog) + docs +
+      (late ? fin + lastPh + secLog + sec3d : sec3d + secLog) + docs +
       '<footer class="tfoot"><span><b>궁금한 점이 있으세요?</b><br>담당자 또는 대표전화 ' + esc(TRACK.TEL) + '로 편하게 문의해 주세요.</span><a class="btn ln sm" href="' + esc(TRACK.KAKAO || TRACK.INQUIRY) + '"' + (TRACK.KAKAO ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + (TRACK.KAKAO ? '카카오톡으로 문의 ↗' : '문의하기 →') + '</a></footer></div>';
     if (model) loadViewer(model, p.name);
     $('#app').onclick = function (e) {
@@ -361,8 +364,23 @@
   var HUB_STEPS = ['상담', '디자인', '3D 시안 확인', '제작', '설치', '완료'];   /* 허브 단계 0~5 → 이 화면의 단계 이름 */
   function kstDate(iso) { var t = Date.parse(iso); if (isNaN(t)) return ''; return new Date(t + 9 * 3600 * 1000).toISOString().slice(0, 10); }
   function isPhoto(f) { return f && (f.mime ? /^image\//i.test(f.mime) : /\.(jpe?g|png|webp|gif)$/i.test(f.name || '')); }
+  /* 유형이 정한 단계 이름(허브의 project.flow)을 고객 화면 단계로 바꾼다. 디자인 요청형이거나 값이 이상하면 null(예전 방식). */
+  var FLOW_DESC = { '기획': '요청하신 내용을 바탕으로 진행 방향과 내용을 기획하는 단계예요.', '진행 중': '담당자가 요청하신 내용을 진행하고 있어요.', '제작': '제작을 진행하는 단계예요. 진행 사진이 생기면 아래 기록에 올려 드려요.' };
+  function flowSteps(p, st) {
+    if (!p || !p.ptype || p.ptype === 'design' || !Array.isArray(p.flow)) return null;
+    var f = p.flow.map(function (x) { return { n: parseInt(x && x.n, 10), label: String((x && x.label) || '').trim() }; })
+      .filter(function (x) { return x.n >= 0 && x.n <= 5 && x.label; }).sort(function (a, b) { return a.n - b.n; });
+    if (f.length < 2) return null;
+    var cur = f[0]; f.forEach(function (x) { if (x.n <= st) cur = x; });
+    var steps = f.map(function (x) {
+      var base = STEPS.filter(function (b) { return b[0] === x.label; })[0];
+      return [x.label, FLOW_DESC[x.label] || (base && base[1]) || '담당자가 이 단계를 진행하고 있어요.'];
+    });
+    return { steps: steps, stage: cur.label };
+  }
   function hubAdapt(v, code, urls) {
     var p = v.project || {}, st = Math.max(0, Math.min(HUB_STEPS.length - 1, parseInt(p.stage, 10) || 0));
+    var own = flowSteps(p, st);
     var by = {}; (v.files || []).forEach(function (f) { if (isPhoto(f) && f.event_id && urls[f.path]) (by[f.event_id] = by[f.event_id] || []).push(urls[f.path]); });
     var log = (v.events || []).map(function (e) { return { at: e.at, date: kstDate(e.at), title: e.title, memo: e.body || '', photos: by[e.id] || [] }; })
       .sort(function (a, b) { return a.at < b.at ? 1 : a.at > b.at ? -1 : 0; });   /* 최신 기록이 위로 */
@@ -371,7 +389,7 @@
     return {
       ok: true,
       proposals: proposals,
-      project: { code: code.replace(/(.{4})(?=.)/g, '$1-'), name: p.name || '', client: p.client || '', stage: HUB_STEPS[st], eta: (st === 5 && p.delivery_date) || p.due_date || '', manager: p.pm || '', progress: '', next: next, model: p.model_url || '', hideDesign: p.show_design === false },
+      project: { code: code.replace(/(.{4})(?=.)/g, '$1-'), name: p.name || '', client: p.client || '', stage: own ? own.stage : HUB_STEPS[st], steps: own ? own.steps : null, eta: (st === 5 && p.delivery_date) || p.due_date || '', manager: p.pm || '', progress: '', next: next, model: p.model_url || '', hideDesign: p.show_design === false },
       log: log,
       docs: { doc: v.doc && v.doc.published ? v.doc : null, war: v.warranty && v.warranty.published ? v.warranty : null, urls: urls,
         project: { no: p.no || '', name: p.name || '', client: p.client || '', pm: p.pm || '', designer: p.designer || '', due_date: p.due_date || '' } }
