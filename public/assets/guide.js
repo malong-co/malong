@@ -709,8 +709,17 @@
     try { var a = new Uint8Array(8); crypto.getRandomValues(a); return Array.prototype.map.call(a, function (b) { return ('0' + b.toString(16)).slice(-2); }).join(''); }
     catch (e) { return (Date.now().toString(36) + Math.random().toString(36).slice(2, 8)).replace(/[^a-z0-9]/g, ''); }
   }
-  function loadLead() { try { var j = JSON.parse(localStorage.getItem(LKEY) || 'null'); if (j && /^[a-z0-9]{8,32}$/i.test(j.id) && okMail(j.email)) LEAD = j; } catch (e) {} }
-  function saveLead() { try { localStorage.setItem(LKEY, JSON.stringify(LEAD)); } catch (e) {} }
+  /* 가견적은 볼 때마다 이메일을 받습니다. 소재 찾기로 새로 들어오면 앞서 남긴 이메일을 지웁니다.
+     '견적 문의 → 이전'(?s=3)으로 돌아올 때와 견적 문의 화면에서는 방금 남긴 이메일을 이어서 씁니다. 창을 닫으면 사라집니다. */
+  function loadLead() {
+    try { localStorage.removeItem(LKEY); } catch (e) {}   // 예전에는 브라우저에 계속 남겨 두었습니다
+    var back = false; try { back = new URLSearchParams(location.search).get('s') === '3'; } catch (e) {}
+    try {
+      if (MODE === 'find' && !back) { sessionStorage.removeItem(LKEY); return; }
+      var j = JSON.parse(sessionStorage.getItem(LKEY) || 'null'); if (j && /^[a-z0-9]{8,32}$/i.test(j.id) && okMail(j.email)) LEAD = j;
+    } catch (e) {}
+  }
+  function saveLead() { try { sessionStorage.setItem(LKEY, JSON.stringify(LEAD)); } catch (e) {} }
   function ext(a, b) { for (var k in b) if (Object.prototype.hasOwnProperty.call(b, k)) a[k] = b[k]; return a; }
   function base(type) {
     var b = { type: type, v: 1, leadId: LEAD ? LEAD.id : '', page: (MODE === 'quote' ? 'quote' : 'find'), ref: String(document.referrer || '').slice(0, 200), at: new Date().toISOString() };
