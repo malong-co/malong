@@ -122,7 +122,7 @@ const recruitExt = /^https?:/i.test(S.recruit);
   <a class="logo" href={U('')} aria-label="마롱컴퍼니 홈"><Fragment set:html={LOGO_SVG} /><b>Malong<br>Company</b></a>
   <nav class="nav" aria-label="주 메뉴">
     <a href={U('')} aria-current={cur('home')}>Home</a>
-    <a href={U('business/arch/')} aria-current={cur('biz')}>Business</a>
+    <a href={U('business/public/')} aria-current={cur('biz')}>Business</a>
     <a href={U('work/')} aria-current={cur('work')}>Work</a>
     <a href={U('about/')} aria-current={cur('about')}>About</a>
     {hasEditorial && <a href={U('blog/')} aria-current={cur('blog')}>Blog</a>}
@@ -145,7 +145,7 @@ const recruitExt = /^https?:/i.test(S.recruit);
 <header class="top" id="top">
   <div class="top-in"><a class="logo" href={U('')} aria-label="마롱컴퍼니 홈"><Fragment set:html={LOGO_SVG} /></a>
     <div style="display:flex;gap:14px;align-items:baseline">
-      <a class="g" href={U('business/arch/')} aria-current={cur('biz')}>Business</a>
+      <a class="g" href={U('business/public/')} aria-current={cur('biz')}>Business</a>
       <a class="g" href={U('work/')} aria-current={cur('work')}>Work</a>
       <a class="g" href={U('about/')} aria-current={cur('about')}>About</a>
       {hasEditorial && <a class="g" href={U('blog/')} aria-current={cur('blog')}>Blog</a>}
@@ -160,7 +160,7 @@ const recruitExt = /^https?:/i.test(S.recruit);
 <main id="main">
   <slot />
   <footer class="foot">
-    <nav class="fnav" aria-label="하단 메뉴"><a href={U('business/arch/')}>{T.menu.business}</a>{hasEditorial && <a href={U('blog/')}>Blog</a>}<a href={S.recruit} target={recruitExt ? '_blank' : undefined} rel={recruitExt ? 'noopener' : undefined}>{T.menu.recruit}</a><a href={U('find/')}>{T.menu.find}</a><a href={U('quote/')}>{T.menu.quote}</a>{S.kakaoChannel && <a href={S.kakaoChannel} target="_blank" rel="noopener noreferrer">{T.menu.kakao}</a>}<a href={U('track/')}>{T.menu.track_short}</a><a href={U('privacy/')}>{T.menu.privacy}</a></nav>
+    <nav class="fnav" aria-label="하단 메뉴"><a href={U('business/public/')}>{T.menu.business}</a>{hasEditorial && <a href={U('blog/')}>Blog</a>}<a href={S.recruit} target={recruitExt ? '_blank' : undefined} rel={recruitExt ? 'noopener' : undefined}>{T.menu.recruit}</a><a href={U('find/')}>{T.menu.find}</a><a href={U('quote/')}>{T.menu.quote}</a>{S.kakaoChannel && <a href={S.kakaoChannel} target="_blank" rel="noopener noreferrer">{T.menu.kakao}</a>}<a href={U('track/')}>{T.menu.track_short}</a><a href={U('privacy/')}>{T.menu.privacy}</a></nav>
     <span set:html={foot.map((t) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))).join('<br>')}></span>
     <span class="famf"><a href={site.STANDS_URL} target="_blank" rel="noopener"><img src={U('stands-logo.svg')} alt="STANDS" width="140" height="35"><i>↗</i></a><small class="fcap">{T.menu.art_cap}</small><span class="cap">© Malongcompany Co.Ltd.</span></span>
   </footer>
