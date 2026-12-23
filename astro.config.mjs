@@ -91,7 +91,7 @@ export default defineConfig({
         else if (/\/work\/[^/]+\/$/.test(item.url)) item.priority = 0.7;
         return item;
       },
-      filter: (page) => ![origin + '/404/', origin + '/redirect/'].includes(page) && !/\/(track|confirm)\/$/.test(page),
+      filter: (page) => ![origin + '/404/', origin + '/redirect/'].includes(page) && !/\/(track|confirm|materials\/(brass|acrylic))\/$/.test(page),
     }),
   ],
 });

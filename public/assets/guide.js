@@ -112,7 +112,7 @@
         ['아크릴(PMMA)', '투명도가 매우 높고 가공·접합이 깔끔하며 비교적 저렴해요. 충격에 깨질 수 있어요.'],
         ['폴리카보네이트(PC)', '충격에 매우 강하고 투명도는 유리 수준이에요. 스크래치에 약해 표면 코팅을 확인해야 하고 아크릴보다 비싸요.'],
         ['광확산시트·판', 'LED의 점 광원을 부드럽고 균일한 면광으로 바꿔 줘요. 두께와 확산도에 따라 밝기가 달라 시안 테스트가 필요해요.']],
-      good: ['LED 포토존, 투광 사인처럼 빛으로 연출하는 조형에 가장 알맞아요.', '투명한 표현과 면발광을 정밀하게 만들 수 있어요.', '점등 방식(상시·타이머·센서)과 색, 밝기를 연출에 맞게 정할 수 있어요.'],
+      good: ['LED 포토존, 투광 사인처럼 조명으로 연출하는 조형에 가장 알맞아요.', '투명한 표현과 면발광을 정밀하게 만들 수 있어요.', '점등 방식(상시·타이머·센서)과 색, 밝기를 연출에 맞게 정할 수 있어요.'],
       know: ['전원 인입 위치와 공사 범위를 확인해야 해요. 1차 전기 인입은 별도인 경우가 많아요.', '실외라면 방수·방진 등급과 우천·결로 대응이 필요해요.', '사람 손이 닿는 높이는 소재 선택과 안전 사양에 영향을 줘요.'],
       steps: '형태·조명 연출 확정 → 판재 재단·성형·접합 → 프레임·LED 조립 → 점등 테스트·설치',
       ask: ['낮에도 보이는 형태인가요, 야간 점등이 핵심인가요?', '전원을 끌어올 위치가 가까이 있나요?', '실외라면 비와 습기에 대한 대응을 어디까지 원하세요?'],
@@ -156,7 +156,7 @@
   var OPT = {
     env: [['in', '실내', '건물 안 · 전시장 · 매장'], ['out', '실외', '광장 · 공원 · 건물 외부']],
     dur: [['s', '단기', '행사·전시용'], ['m', '1~3년', '시즌·중기 운영'], ['l', '장기·영구', '오래 두고 쓰는 설치']],
-    form: [['c', '곡면·캐릭터', '동물·캐릭터 등 유기적인 형태'], ['g', '각진 형태·글자·사인', '로고·입체 글자·기하학적 조형'], ['l', '빛으로 연출', '야간 점등·포토존'], ['f', '정밀 소형·상징물', '디테일이 중요한 작은 조각·기념물']],
+    form: [['c', '곡면·캐릭터', '동물·캐릭터 등 유기적인 형태'], ['g', '각진 형태·글자·사인', '로고·입체 글자·기하학적 조형'], ['l', '조명 연출', '야간 점등·포토존'], ['f', '정밀 소형·상징물', '디테일이 중요한 작은 조각·기념물']],
     comp: [['simple', '단순 형태', '로고·기하학적 형태'], ['character', '캐릭터·입체', '동물·캐릭터'], ['realistic', '극사실·인체', '정밀한 묘사']]
   };
   var FIN = [['primer', '기본 프라이머', '직접 도색/무도색 출고'], ['urethane', '우레탄 도색', '고광택/지정 컬러 도장'], ['uv', '야외용 UV 코팅', '장기 야외 변색 방지'], ['chrome', '특수 크롬/도금', '미러 피니시/광택 가공']];
@@ -484,13 +484,13 @@
   }
   function grp(g, label, body) { return '<div class="grp" data-g="' + g + '"><div class="grp-l">' + esc(label) + '<span class="tagauto" hidden>' + esc(T('tag.carry', '1단계 선택 반영')) + '</span></div>' + body + '</div>'; }
   function page2() {
-    var s = ph('s3', 'Step 3', '한눈에 비교하고 가견적 내보기', '비교표에서 추천 소재가 강조돼요. 아래에서 조건을 바꿔 가며 가견적도 확인해 보세요.');
+    var s = ph('s3', 'Step 3', '한눈에 비교하고 가견적 내보기', '비교표에서 추천 소재가 강조돼요. 아래에서 조건을 고르고 견적 문의를 등록하면 가견적을 확인할 수 있어요.');
     s += '<section class="sec"><h2>' + x('s3a.h', '소재 한눈에 비교', 'span') + '</h2><p class="sp" id="cmpnote"></p><div class="tw"><div class="scroll" tabindex="0" aria-label="소재 비교표"><table class="cmp" id="cmp"></table></div>' +
       '<button type="button" class="tnav prev off" data-tscroll="-1" aria-label="' + esc(T('tbl.left', '표 왼쪽으로')) + '">‹</button><button type="button" class="tnav next" data-tscroll="1" aria-label="' + esc(T('tbl.right', '표 오른쪽으로')) + '">›</button></div>' +
       x('legend', '5점 만점의 상대 비교이며 절대 수치가 아닙니다. ₩가 많을수록 비용 부담이 큰 경향입니다. 비용과 기간은 크기, 형태 복잡도, 수량, 마감 사양에 따라 크게 달라집니다.', 'p', 'legend') +
       '<div class="card"><h3>' + x('combo.h', '소재를 조합하기도 합니다', 'span') + '</h3>' + ulist('combo', COMBO) + '</div></section>';
     if (calcOn()) {
-      s += '<section class="sec"><h2>' + x('s3b.h', '가견적 내보기', 'span') + '</h2>' + x('s3b.p', '조건을 고르면 예상 금액과 제작 기간이 바로 계산돼요.', 'p', 'sp') + '<div id="autonote"></div><div id="calcwarn"></div>';
+      s += '<section class="sec"><h2>' + x('s3b.h', '가견적 내보기', 'span') + '</h2>' + x('s3b.p', '조건을 고르고 견적 문의를 등록하면 예상 금액과 제작 기간을 확인할 수 있어요.', 'p', 'sp') + '<div id="autonote"></div><div id="calcwarn"></div>';
       s += grp('mat', T('g.mat', '소재'), '<div class="opts">' + MATS.map(function (m) {
         var calcable = CALCMATS.indexOf(m.id) > -1;
         return '<button type="button" class="copt" data-c="mat" data-v="' + m.id + '" aria-pressed="false"><span class="n">' + esc(mname(m)) + '<span class="rk"></span></span><span class="s">' + esc(T('calc.m.' + m.id + '.s', CALCSUB[m.id])) + '</span></button>';
@@ -525,6 +525,20 @@
   function endDrag() { if (drag) { drag.sc.classList.remove('grabbing'); drag = null; } }
   document.addEventListener('pointerup', endDrag); document.addEventListener('pointercancel', endDrag);
 
+  /* 가견적 금액은 견적 문의가 정상 접수된 뒤에만 보여 줍니다. 새로 소재 찾기를 시작하면 다시 잠깁니다. */
+  function estLocked() { return inqOn() && !(LEAD && LEAD.inq); }
+  function lockHTML() {
+    return '<div class="lock"><div class="lock-t">' + esc(T('est.lock.t', '견적 문의를 등록하면 가견적이 열려요')) + '</div><p>' + escBr(T('est.lock.p', '고른 조건이 문의 내용에 그대로 담겨요. 접수가 끝나면 예상 금액과 제작 기간을 바로 보여드려요.')) + '</p>' +
+      '<button type="button" class="btn pri blk" data-step="3">' + esc(T('est.lock.b', '문의 등록하고 가견적 보기')) + '</button></div>';
+  }
+  function priceHTML(r) {
+    var nt = [T('calc.note', '가견적은 참고용 범위이며, 실제 견적은 형태·수량·설치 조건에 따라 달라져요.')];
+    if (S.form === 'l') nt.push(T('calc.led', '조명(LED)과 전원 공사는 가견적에 포함되지 않아요. 별도로 안내드려요.'));
+    return '<div class="res3"><div class="t">' + esc(T('calc.t', '예상 가견적 범위 (VAT 별도)')) + '</div><div class="price">' + esc(range(r)) + '</div><div class="bk">' +
+      '<div><span>' + esc(T('calc.b0', '원형/성형 가공비')) + '</span><b>' + won(r.base) + '</b></div><div><span>' + esc(T('calc.b1', '표면 마감비')) + '</span><b>' + won(r.fin) + '</b></div>' +
+      '<div><span>' + esc(T('calc.b2', '운송 및 설치비')) + '</span><b>' + won(r.ins) + '</b></div><div><span>' + esc(T('calc.b3', '예상 제작 소요일')) + '</span><b>약 ' + Math.round(r.days) + '일</b></div></div>' +
+      '<div class="nt">' + nt.map(escBr).join('<br>') + '</div></div>';
+  }
   function refresh2() {
     var cm = $('#cmp'); if (!cm) return;
     cm.innerHTML = cmpHTML(); tblSync($('.scroll', cm.closest('.tw')));
@@ -545,18 +559,14 @@
     var r = calc(e), res = $('#calcres'); if (!res) return;
     if (!r) res.innerHTML = '<div class="na">' + escBr(fmt(T('calc.na', '‘{m}’는 형태와 사양에 따라 견적 차이가 커서 계산기로 가견적을 내기 어려워요. 문의하시면 상담 후 정확하게 안내해 드려요.'), { m: mname(matById(e.mat)) })) + '</div>';
     else {
-      var nt = [T('calc.note', '가견적은 참고용 범위이며, 실제 견적은 형태·수량·설치 조건에 따라 달라져요.')];
-      if (S.form === 'l') nt.push(T('calc.led', '조명(LED)과 전원 공사는 가견적에 포함되지 않아요. 별도로 안내드려요.'));
-      res.innerHTML = '<div class="res3"><div class="t">' + esc(T('calc.t', '예상 가견적 범위 (VAT 별도)')) + '</div><div class="price">' + esc(range(r)) + '</div><div class="bk">' +
-        '<div><span>' + esc(T('calc.b0', '원형/성형 가공비')) + '</span><b>' + won(r.base) + '</b></div><div><span>' + esc(T('calc.b1', '표면 마감비')) + '</span><b>' + won(r.fin) + '</b></div>' +
-        '<div><span>' + esc(T('calc.b2', '운송 및 설치비')) + '</span><b>' + won(r.ins) + '</b></div><div><span>' + esc(T('calc.b3', '예상 제작 소요일')) + '</span><b>약 ' + Math.round(r.days) + '일</b></div></div>' +
-        '<div class="nt">' + nt.map(escBr).join('<br>') + '</div></div>';
+      res.innerHTML = estLocked() ? lockHTML() : priceHTML(r);
     }
   }
 
   /* ---------- 4단계 ---------- */
   var FL = [['qty', 'fl.qty', '수량', '같은 형태를 몇 개 만드나요', 'number'], ['budget', 'fl.budget', '예산 범위', '예: 3천만 원 안팎', 'text'], ['date', 'fl.date', '희망 설치 완료일', '', 'date'], ['ref', 'fl.ref', '참고 자료와 기타 요청', '캐릭터 턴어라운드(정면·측면·후면), 설치 장소 사진, 유사 사례 링크 등', 'area']];
-  function summaryItems() {
+  /* full: 접수되는 문의 내용에는 가견적을 항상 넣고, 화면과 복사 문구에는 접수 전까지 넣지 않습니다 */
+  function summaryItems(full) {
     var e = eff(), r = calc(e), rk = rank(), u = T('sm.none', '(미정)'), it = [];
     it.push([T('sm.env', '설치 장소'), S.env ? optName('env', S.env) : u]);
     it.push([T('sm.dur', '설치 기간'), S.dur ? optName('dur', S.dur) : u]);
@@ -568,7 +578,8 @@
     it.push([T('sm.fin', '표면 마감'), finName(e.finish)]);
     it.push([T('sm.ins', '배송 및 설치'), insName(e.install)]);
     if (calcOn()) {
-      if (r) {
+      if (r && !full && estLocked()) it.push([T('sm.price', '가견적 (VAT 별도)'), T('est.after', '문의 등록 후 확인'), 'pr']);
+      else if (r) {
         it.push([T('sm.price', '가견적 (VAT 별도)'), range(r), 'pr']);
         it.push([T('sm.days', '예상 제작 기간'), '약 ' + Math.round(r.days) + '일']);
       } else it.push([T('sm.price', '가견적 (VAT 별도)'), T('sm.consult', '상담 후 안내'), 'pr']);
@@ -578,9 +589,9 @@
   function fieldItems() {
     return FL.map(function (f) { return [T(f[1], f[2]), (S.f[f[0]] || '').trim()]; }).filter(function (a) { return a[1]; });
   }
-  function summaryText() {
+  function summaryText(full) {
     var t = T('sm.title', '[조형물 제작 문의 · 마롱컴퍼니]') + '\n';
-    if (picked()) summaryItems().forEach(function (a) { t += '· ' + a[0] + ': ' + a[1] + '\n'; });
+    if (picked()) summaryItems(full).forEach(function (a) { t += '· ' + a[0] + ': ' + a[1] + '\n'; });
     fieldItems().forEach(function (a) { t += '· ' + a[0] + ': ' + a[1] + '\n'; });
     return t + T('sm.foot', '※ 가견적은 참고용 범위이며 정확한 견적은 상담 후 확정돼요.');
   }
@@ -591,6 +602,9 @@
   function page3() {
     var on = inqOn();
     var s = ph('q', 'Quote', '견적 문의하기', on ? '남겨 주신 내용을 확인한 뒤 담당자가 이메일로 연락드려요.' : '지금까지 고른 내용을 정리했어요. 카카오톡으로 문의하면서 그대로 붙여 넣어 주세요.');
+    if (on) s += '<div class="qdone" id="q-done" tabindex="-1" hidden><div class="done-k">' + esc(T('qf.done.k', '접수 완료')) + '</div><h2>' + esc(T('qf.done.h', '문의가 접수됐어요')) + '</h2>' +
+      '<p>' + esc(T('qf.done.p', '담당자가 내용을 확인한 뒤 남겨 주신 이메일로 연락드려요. 급하시면 아래 연락처로 문의해 주세요.')) + '</p><div id="q-est"></div>' +
+      '<div class="cta-row"><a class="btn ln" href="' + esc(siteURL('#/work')) + '">' + esc(T('qf.done.w', '작품 둘러보기')) + '</a><a class="btn gh" href="' + esc(siteURL('#/')) + '">' + esc(T('qf.done.h2', '홈으로')) + '</a></div></div>';
     s += '<div id="q-pre"></div><div class="sum" id="sum"></div>';
     if (on) s += '<div id="q-wrap"><form id="qf" novalidate>' +
       '<section class="sec"><h2>' + x('qf.h1', '연락 받으실 분', 'span') + '</h2>' +
@@ -609,15 +623,13 @@
       '<label class="chk"><input type="checkbox" id="q-c2"><span>' + esc(T('gate.c2', '[선택] 마롱컴퍼니의 소식과 프로모션 이메일 수신에 동의합니다.')) + '</span></label>' +
       '<div class="ts-box" id="q-ts"></div>' +
       '<div class="gate-err" id="q-err" role="alert"></div>' +
-      '<button type="submit" class="btn pri blk" id="q-go">' + esc(T('qf.go', '견적 문의 보내기')) + '</button></form></div>' +
-      '<div class="qdone" id="q-done" tabindex="-1" hidden><div class="done-k">' + esc(T('qf.done.k', '접수 완료')) + '</div><h2>' + esc(T('qf.done.h', '문의가 접수됐어요')) + '</h2>' +
-      '<p>' + esc(T('qf.done.p', '담당자가 내용을 확인한 뒤 남겨 주신 이메일로 연락드려요. 급하시면 아래 연락처로 문의해 주세요.')) + '</p>' +
-      '<div class="cta-row"><a class="btn ln" href="' + esc(siteURL('#/work')) + '">' + esc(T('qf.done.w', '작품 둘러보기')) + '</a><a class="btn gh" href="' + esc(siteURL('#/')) + '">' + esc(T('qf.done.h2', '홈으로')) + '</a></div></div>';
+      '<button type="submit" class="btn pri blk" id="q-go">' + esc(goLabel()) + '</button></form></div>';
     s += '<div class="cta-row" id="s4cta"></div>';
     s += '<div id="s4ct"></div>' + x('disc', '이 페이지는 일반적인 소재 특성을 정리한 참고 자료입니다. 실제 사양, 내구성, 비용은 설치 환경과 프로젝트에 따라 달라지며 견적 단계에서 확정됩니다. ㈜마롱컴퍼니', 'p', 'disc');
     s += '<button type="button" class="restart" data-act="restart">' + esc(T('s4.restart', '처음부터 다시 하기')) + '</button>';
     return s;
   }
+  function goLabel() { return picked() && estLocked() && calcOn() && calc(eff()) ? T('est.lock.b', '문의 등록하고 가견적 보기') : T('qf.go', '견적 문의 보내기'); }
   function refresh3() {
     tsMount('q-ts');
     var sm = $('#sum'); if (!sm) return;
@@ -644,7 +656,9 @@
   function mtext(id) { var c = mcol(id), n = parseInt(c.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255; return (0.299 * r + 0.587 * g + 0.114 * b) > 165 ? '#111111' : '#FFFFFF'; }
   function mvars(id) { return '--mc:' + mcol(id) + ';--mt:' + mtext(id); }
   function siteURL(h) { h = h || ''; if (!h || h === '#/') return BASE; if (h === '#/about') return BASE + 'about/'; if (h === '#/work') return BASE + 'work/'; var m = /^#\/work\/(.+)$/.exec(h); if (m) return BASE + 'materials/' + m[1] + '/'; return h; }
-  function workURL(id) { return siteURL('#/work' + (id ? '/' + id : '')); }
+  /* 가견적 소재 → 작품 분류 주소(작품 분류에 없는 소재는 전체 작품으로) */
+  var WORKMAT = { eps: 'poly', brass: 'bronze', acrylic: '' };
+  function workURL(id) { if (Object.prototype.hasOwnProperty.call(WORKMAT, id)) id = WORKMAT[id]; return siteURL('#/work' + (id ? '/' + id : '')); }
 
   /* ---------- 틀, 헤더, 하단 독 ---------- */
   var STEPS = [['st.0', '소재 알아보기'], ['st.1', '소재별 더 알아보기'], ['st.2', '비교하고 가견적'], ['st.3', '견적 문의']];
@@ -669,10 +683,10 @@
     var el = $('#dock'); if (!el) return;
     var st = S.step, sum = '', b = '', k = kakaoURL();
     if (st === 0) sum = ready() ? (locked() ? '<span>' + esc(T('gate.dock', '추천 결과가 준비됐어요')) + '</span>' : '<span>' + esc(T('dock.rec', '추천 1순위')) + '</span><b>' + esc(mname(rank()[0].m)) + '</b>') : '<span>' + esc(T('dock.pick', '설치 장소·기간·조형 종류를 골라 주세요')) + '</span>';
-    if (st === 2 && calcOn()) { var r = calc(eff()); sum = '<span>' + esc(T('dock.est', '가견적')) + '</span><b>' + esc(r ? range(r) : T('sm.consult', '상담 후 안내')) + '</b>'; }
+    if (st === 2 && calcOn()) { var r = calc(eff()); sum = '<span>' + esc(T('dock.est', '가견적')) + '</span><b>' + esc(r ? (estLocked() ? T('est.after', '문의 등록 후 확인') : range(r)) : T('sm.consult', '상담 후 안내')) + '</b>'; }
     if (MODE === 'quote') {
       b += '<a class="btn gh" href="' + FIND_URL + (qs() ? qs() + '&s=3' : '?s=3') + '">' + esc(T('dock.tofind', '1분 가견적')) + '</a>';
-      if (inqOn()) b += '<button type="button" class="btn pri" data-act="submit"' + ($('#q-wrap') && $('#q-wrap').hidden ? ' hidden' : '') + '>' + esc(T('qf.go', '견적 문의 보내기')) + '</button>';
+      if (inqOn()) b += '<button type="button" class="btn pri" data-act="submit"' + ($('#q-wrap') && $('#q-wrap').hidden ? ' hidden' : '') + '>' + esc(goLabel()) + '</button>';
       else b += k ? '<a class="btn pri" data-act="kakao" href="' + esc(k) + '" target="_blank" rel="noopener noreferrer">' + esc(T('s4.kakao', '카카오톡 문의하기')) + '</a>' : '<button type="button" class="btn pri" data-act="copy">' + esc(T('s4.copy', '내용 복사하기')) + '</button>';
     } else {
       if (st > 0) b += '<button type="button" class="btn gh" data-act="prev">' + esc(T('dock.prev', '이전')) + '</button>';
@@ -831,8 +845,8 @@
   /* 이메일 입력 창 */
   function gateHTML() {
     return '<div class="gate-box"><button type="button" class="gate-x" data-act="gate-close" aria-label="' + esc(T('gate.close', '닫기')) + '">×</button>' +
-      x('gate.eb', 'Free result', 'div', 'eyebrow') + x('gate.h', '이메일만 남기면 결과가 바로 열려요', 'h2', '', ' id="gate-h"') +
-      x('gate.p', '잘 맞는 소재 추천, 소재별 비교, 가견적 범위를 확인하실 수 있어요. 남겨 주신 이메일은 견적 상담 안내에만 사용해요.', 'p', 'gate-p') +
+      x('gate.eb', 'Free result', 'div', 'eyebrow') + x('gate.h', '이메일을 남기면 소재 추천이 바로 열려요', 'h2', '', ' id="gate-h"') +
+      x('gate.p', '잘 맞는 소재 추천과 소재별 비교를 확인하실 수 있어요. 가견적은 이어서 견적 문의를 등록하시면 바로 열려요. 남겨 주신 이메일은 견적 상담 안내에만 사용해요.', 'p', 'gate-p') +
       '<form id="gf" novalidate><div class="fld"><label for="g-email">' + esc(T('gate.email', '이메일')) + '</label><input id="g-email" type="email" inputmode="email" autocomplete="email" placeholder="name@company.com"></div>' +
       '<div class="hp" aria-hidden="true"><label>Website<input id="g-hp" type="text" tabindex="-1" autocomplete="off"></label></div>' +
       '<label class="chk"><input type="checkbox" id="g-c1"><span><b>' + esc(T('gate.req', '[필수]')) + '</b> ' + esc(T('gate.c1', '개인정보 수집·이용에 동의합니다.')) + '</span></label>' +
@@ -890,19 +904,23 @@
     saveState();
     var p = ext(base('inquiry'), {
       id: S.sid, name: S.c.name, company: S.c.company, email: S.c.email, phone: S.c.phone, fields: S.f,
-      items: picked() ? summaryItems().map(function (a) { return [a[0], a[1]]; }) : [], text: summaryText(), picked: picked(),
+      items: picked() ? summaryItems(true).map(function (a) { return [a[0], a[1]]; }) : [], text: summaryText(true), picked: picked(),
       consentPrivacy: true, consentMarketing: !!$('#q-c2').checked, consentVer: 'v1', hp: ($('#q-hp') || {}).value || ''
     });
-    function back(m) { btn.disabled = false; btn.textContent = T('qf.go', '견적 문의 보내기'); bad(m); }
+    function back(m) { btn.disabled = false; btn.textContent = goLabel(); bad(m); }
     tsToken('q-ts', function (tok) {
       if (tok === null) { back(tsMiss()); return; }
       post(p, function (ok, why) {
         if (tok) tsReset('q-ts');
         if (!ok) { back(tsWhy(why, T('qf.e4', '전송이 안 됐어요. 잠시 후 다시 눌러 주시거나 아래 전화·이메일로 문의해 주세요.'))); return; }
-        if (!LEAD) { LEAD = { id: uid(), email: S.c.email, mk: !!$('#q-c2').checked, at: Date.now() }; saveLead(); }
+        if (!LEAD) LEAD = { id: uid(), email: S.c.email, mk: !!$('#q-c2').checked, at: Date.now() };
+        LEAD.inq = true; saveLead();   // 이제부터 가견적을 보여 줍니다
         S.sid = ''; S.f = { qty: '', budget: '', date: '', ref: '' }; saveState();
         var w = $('#q-wrap'), d = $('#q-done'); if (w) w.hidden = true; if (d) { d.hidden = false; try { d.focus(); } catch (e) {} }
+        refresh3();
         var pre = $('#q-pre'); if (pre) pre.innerHTML = '';
+        var est = $('#q-est'), er = calcOn() ? calc(eff()) : null;
+        if (est) est.innerHTML = picked() && er ? priceHTML(er) : '';
         dock(); window.scrollTo(0, 0);
       }, tok);
     });

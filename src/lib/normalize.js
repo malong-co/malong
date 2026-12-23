@@ -22,7 +22,7 @@ export function normMats(j, img) {
     out.push({
       id: id, no: pad2(r.no), en: S(r.en), kr: S(r.kr), tag: S(r.tag),
       img: im ? im.src : '',
-      specs: [['설치', S(r.install)], ['비용', S(r.cost)], ['기간', S(r.period)]],
+      specs: [['설치', S(r.install)], ['비용', S(r.cost)], ['기간', S(r.period)]].filter(function (x) { return x[1]; }),
       pts: L(r.points).map(S).filter(Boolean).slice(0, 3),
       steps: L(r.steps).map(S).filter(Boolean).slice(0, 4),
       layers: ly.length ? ly : [['', '', '#8E97A5']]
@@ -120,8 +120,8 @@ export var TYPES = names(taxonomy.types);
 export var REGIONS = names(taxonomy.regions);
 export var PURPOSES = names(taxonomy.purposes);
 export var KEYWORDS = names(taxonomy.keywords);
-/* 유형 → 사이트의 6가지 소재(소재 페이지·소재 찾기) 연결. 연결이 없는 유형은 소재 페이지에 나오지 않습니다. */
-var TYPE_MAT = { 'FRP': 'frp', '금속': 'metal', '스티로폼': 'eps', 'EPS 우레아': 'eps', '3D프린팅': 'print' };
+/* 유형 → 사이트의 7가지 소재(소재 페이지·소재 찾기) 연결. 연결이 없는 유형은 소재 페이지에 나오지 않습니다. */
+var TYPE_MAT = { 'FRP': 'frp', '금속': 'metal', '스티로폼': 'eps', 'EPS 우레아': 'poly', '3D프린팅': 'print', '브론즈': 'bronze', '그림': 'etc', '벽화': 'etc', '석재': 'etc' };
 
 function uniq(a) { return a.filter(function (x, i) { return x && a.indexOf(x) === i; }); }
 function pick(v, allowed) { return uniq(L(v).map(S)).filter(function (x) { return allowed.indexOf(x) > -1; }); }
