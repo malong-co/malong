@@ -114,7 +114,7 @@ export function createEngine(ctx) {
     return out + '</svg>';
   }
   function miniSlabA(c, e) { return '<svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 6 L11 11 L11 14 L1 9Z" fill="' + e + '"/><path d="M11 11 L21 6 L21 9 L11 14Z" fill="' + shade(e, -0.16) + '"/><path d="M11 1 L21 6 L11 11 L1 6Z" fill="' + c + '" stroke="rgba(27,26,34,.15)" stroke-width=".6"/></svg>'; }
-  var BIZ_IDS = ['arch', 'public', 'exhibit'];
+  var BIZ_IDS = ['public', 'arch', 'exhibit'];
   function areaText(n) { var a = ABOUT.areas.filter(function (x) { return x[0] === n; })[0]; return a ? a[1] : ''; }
   function S(v) { return v == null ? '' : String(v).replace(/\r/g, '').trim(); }
   /* 사업분야 이름·영문·대표 소재·한 줄 소개. 본문 화면은 src/components/business/BizPage.astro 에 있습니다 */
