@@ -25,6 +25,8 @@ export function createEngine(ctx) {
     brass: '<ellipse cx="100" cy="172" rx="44" ry="8" fill="#000" opacity=".1"/><defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#DFCA96"/><stop offset=".5" stop-color="#B89550"/><stop offset="1" stop-color="#866836"/></linearGradient></defs><rect x="66" y="152" width="68" height="18" rx="3" fill="url(#bg)"/><path d="M78 152 C72 124 80 104 100 100 C120 104 128 124 122 152Z" fill="url(#bg)"/><circle cx="100" cy="78" r="20" fill="url(#bg)"/><path d="M86 118 C86 110 90 106 94 104" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-linecap="round" fill="none"/>',
     print: '<ellipse cx="100" cy="172" rx="44" ry="7" fill="#000" opacity=".08"/><g fill="none" stroke="#4B4766" stroke-width="2.2"><circle cx="100" cy="104" r="58"/><ellipse cx="100" cy="104" rx="58" ry="22"/><ellipse cx="100" cy="104" rx="22" ry="58"/><ellipse cx="100" cy="104" rx="42" ry="58" transform="rotate(35 100 104)"/><ellipse cx="100" cy="104" rx="42" ry="58" transform="rotate(-35 100 104)"/><path d="M42 104 H158 M100 46 V162" opacity=".6"/></g><circle cx="100" cy="104" r="8" fill="#4E3F7A"/>'
   };
+  OBJ.poly = OBJ.eps; OBJ.bronze = OBJ.brass;
+  OBJ.etc = '<ellipse cx="100" cy="172" rx="58" ry="8" fill="#000" opacity=".08"/><rect x="46" y="50" width="108" height="112" fill="#8E97A5"/><rect x="54" y="58" width="92" height="96" fill="#F6F4EF"/><circle cx="122" cy="84" r="11" fill="#C79A35"/><path d="M54 154 L86 104 L108 134 L122 118 L146 154Z" fill="#5E6573"/>';
   function art(mat, seed, big, plain) {
     var bg = plain ? 'none' : BG[seed % BG.length];
     var x = big ? 0 : [-10, 8, 0, 12, -6][seed % 5], sc = big ? 1 : [0.86, 0.94, 0.8, 0.9][seed % 4], flip = (!big && seed % 2) ? -1 : 1;
@@ -52,7 +54,7 @@ export function createEngine(ctx) {
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function txt(c) { var n = parseInt(c.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255; return (0.299 * r + 0.587 * g + 0.114 * b) > 165 ? '#111111' : '#FFFFFF'; }
   function two(n) { return (n < 10 ? '0' : '') + n; }
-  var TONES = {frp:['#D9C3A5','#F1E7D6'],eps:['#E3CC8F','#F6EEDA'],metal:['#B7C4D2','#E4EAF0'],acrylic:['#A9BA9E','#E6E8DA'],brass:['#C8A97E','#F1E8DA'],print:['#B9AEDB','#ECE8F6']};
+  var TONES = {frp:['#D9C3A5','#F1E7D6'],eps:['#E3CC8F','#F6EEDA'],metal:['#B7C4D2','#E4EAF0'],acrylic:['#A9BA9E','#E6E8DA'],brass:['#C8A97E','#F1E8DA'],print:['#B9AEDB','#ECE8F6'],poly:['#A9BA9E','#E6E8DA'],bronze:['#C8A97E','#F1E8DA'],etc:['#C9CED6','#EEF0F3']};
   function hsl(hex,dl,ds){var n=parseInt(hex.slice(1),16),r=(n>>16)/255,g=((n>>8)&255)/255,b=(n&255)/255,mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,s=0,h=0,d=mx-mn;if(d){s=d/(1-Math.abs(2*l-1));h=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;h*=60;if(h<0)h+=360;}s=Math.min(1,Math.max(0,s*ds));l=Math.min(1,Math.max(0,l+dl));var c=(1-Math.abs(2*l-1))*s,x=c*(1-Math.abs((h/60)%2-1)),m=l-c/2,q=h<60?[c,x,0]:h<120?[x,c,0]:h<180?[0,c,x]:h<240?[0,x,c]:h<300?[x,0,c]:[c,0,x];return '#'+q.map(function(v){v=Math.round((v+m)*255);return (v<16?'0':'')+v.toString(16);}).join('');}
   function mix(a,b,t){var A=parseInt(a.slice(1),16),B=parseInt(b.slice(1),16);function f(s){var x=(A>>s)&255,y=(B>>s)&255,v=Math.round(x+(y-x)*t);return (v<16?'0':'')+v.toString(16);}return '#'+f(16)+f(8)+f(0);}
   function tone(m,k){ var t=TONES[m.id]; return t?t[k]:shade(col(m),k?0.8:0.5); }
@@ -76,13 +78,14 @@ export function createEngine(ctx) {
     return '<svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 6 L11 11 L11 14 L1 9Z" fill="' + shade(c, -0.2) + '"/><path d="M11 11 L21 6 L21 9 L11 14Z" fill="' + shade(c, -0.34) + '"/><path d="M11 1 L21 6 L11 11 L1 6Z" fill="' + c + '"/></svg>';
   }
   function bandHTML(m) {
+    var more = m.steps.length > 0 && !!m.layers[0][0];   // 단면·제작 과정이 없는 소재(ETC)는 펼치기 단추를 두지 않습니다
     var c = col(m), legend = m.layers.map(function (l, k) { return '<li><em>0' + (k + 1) + '</em><strong>' + esc(l[0]) + '</strong><span>' + esc(l[1]) + '</span></li>'; }).join('');
     return '<div class="band" style="--c:' + c + ';--t:' + txt(c) + '"><div class="in">' +
       '<div class="b-id"><div class="b-num" aria-hidden="true">' + m.no + '</div><div class="b-name"><h2>' + esc(m.en) + '</h2><p>' + esc(m.kr) + '</p></div></div>' +
-      '<div class="b-tx"><p class="tg">' + esc(m.tag) + '</p><dl class="b-sp">' + m.specs.map(function (s) { return '<div><dt>' + esc(s[0]) + '</dt><dd>' + esc(s[1]) + '</dd></div>'; }).join('') + '</dl></div>' +
-      '<div class="b-act"><button type="button" data-tog aria-expanded="false" aria-controls="det">단면 · 제작 과정</button><a href="' + GUIDE_URL + '">이 소재로 견적 →</a></div></div></div>' +
+      '<div class="b-tx"><p class="tg">' + esc(m.tag) + '</p>' + (m.specs.length ? '<dl class="b-sp">' + m.specs.map(function (s) { return '<div><dt>' + esc(s[0]) + '</dt><dd>' + esc(s[1]) + '</dd></div>'; }).join('') + '</dl>' : '') + '</div>' +
+      '<div class="b-act">' + (more ? '<button type="button" data-tog aria-expanded="false" aria-controls="det">단면 · 제작 과정</button>' : '') + '<a href="' + GUIDE_URL + '">이 소재로 견적 →</a></div></div></div>' + (!more ? '' :
       '<div class="det" id="det" hidden><div class="in"><div class="fig">' + layerSVG(m) + '<div class="figcap cap"><span>Fig. ' + m.no + '</span><span>' + esc(m.en) + ' — Layer structure</span></div><ol class="legend">' + legend + '</ol></div>' +
-      '<div class="col"><div class="blk"><h3>Process</h3><ol class="steps">' + m.steps.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ol></div><div class="blk"><h3>Point</h3><ul class="pts">' + m.pts.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div></div></div></div>';
+      '<div class="col"><div class="blk"><h3>Process</h3><ol class="steps">' + m.steps.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ol></div><div class="blk"><h3>Point</h3><ul class="pts">' + m.pts.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div></div></div></div>');
   }
   /* 회사 소개는 3개 층: 사업 내용(What we do · How we work · Materials)은 Business 페이지로 합쳤습니다 */
   var LAYERS = [

@@ -613,3 +613,4 @@
   .gd .ph { position: static; overflow: visible; background: none; display: grid; }
   .gd .prog { grid-template-columns: repeat(3, 1fr); }
   .gd.gd-over { position: static; background: none; }
+  .gd #q-est:not(:empty) { margin-top: 18px; text-align: left; } .gd .qdone { margin-bottom: 20px; }
