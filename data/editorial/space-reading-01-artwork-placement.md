@@ -14,6 +14,7 @@ tags:
   - 작품배치
   - 아트컨설팅
   - STANDS
+cover: /src/assets/images/legacy/1000-1.webp
 cover_alt: 배치도 위 동선, 시야, 빛 레이어 겹친 분석 도면
 author: 마롱컴퍼니
 related:
@@ -129,3 +130,6 @@ draft: false
 
 배치도나 조경 도면을 보내 주시면, 작품이 설 수 있는 자리와 적정 규모, 예산 범위를 1페이지로 정리해 회신해 드립니다. 
 [설계 초기 무료 검토 신청하기]
+
+![사진 설명](/uploads/2205_07_.jpg)
+▲ 사진 설명을 적어 주세요
