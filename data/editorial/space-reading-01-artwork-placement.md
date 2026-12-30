@@ -20,7 +20,7 @@ related:
   - "2313"
 seo_title: 건축물 미술작품 위치 선정, 아파트 단지 공간 분석 사례 | STANDS
 noindex: false
-draft: true
+draft: false
 ---
 "작품 하나 놓을 자리, 조경 도면에 비워 뒀어요. 거기 맞는 걸로 추천해 주세요."
 
