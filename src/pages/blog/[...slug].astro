@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Brochure from '../../components/Brochure.astro';
 import { getCollection, render } from 'astro:content';
 import { getSite, coverOf, abs } from '../../lib/data.js';
 import { createEngine } from '../../lib/engine.js';
@@ -113,6 +114,7 @@ const pageHref = (n) => U(n <= 1 ? 'blog/' : 'blog/page/' + n + '/');
         {prev ? <a href={U('blog/' + prev.slug + '/')} rel="prev"><span class="cap">← Previous</span><b>{prev.d.title}</b></a> : <span></span>}
         {next ? <a href={U('blog/' + next.slug + '/')} rel="next"><span class="cap">Next →</span><b>{next.d.title}</b></a> : <span></span>}
       </nav>
+      {/\/download\/post-[0-9a-f]{12}\s+"다운로드"/.test(post.e.body || '') && <Brochure U={U} page={'blog/' + post.slug} doc />}
     </article>
   ) : (
     <div class="ed-list">
