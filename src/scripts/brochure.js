@@ -30,7 +30,8 @@
   function resetCaptcha() { token = ''; if (state === 'block') { state = ''; captcha(); return; } state = 'load'; try { window.turnstile.reset(widget); } catch (e) { state = ''; } }
   function bad(t, name) { msg.textContent = t; var el = name && form.elements[name]; if (el) { el.setAttribute('aria-invalid', 'true'); el.focus(); } }
   function busy(on) { go.disabled = on; go.textContent = on ? '확인하고 있어요…' : label; }
-  function save(url) { var a = document.createElement('a'); a.href = url; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove(); }
+  /* 화면에 붙이지 않은 링크로 받는다: 방문 분석이 누른 링크를 기록할 때 임시 파일 주소가 남지 않게 */
+  function save(url) { var a = document.createElement('a'); a.href = url; a.download = ''; a.rel = 'noopener'; a.click(); }
   var WHY = {
     name: ['성함을 확인해 주세요.', 'name'], company: ['회사명을 확인해 주세요.', 'company'], phone: ['전화번호를 확인해 주세요.', 'phone'], consent: ['개인정보 수집·이용에 동의해 주세요.', 'c1'],
     busy: ['짧은 시간에 너무 많이 요청하셨어요. 잠시 뒤에 다시 시도해 주세요.'], nofile: ['지금은 소개서를 준비하고 있어요. 1644-4762 로 연락 주시면 보내 드릴게요.'],
@@ -46,7 +47,7 @@
       .then(function (r) { return r.json(); }).catch(function () { return null; })
       .then(function (j) {
         clearTimeout(to); busy(false); resetCaptcha();   // 확인 값은 한 번만 쓸 수 있다
-        if (j && j.ok && j.url) { document.dispatchEvent(new CustomEvent('ml:track', { detail: { lead: 'brochure' } })); again.href = j.url; form.hidden = true; done.hidden = false; done.focus(); if (dlg.open) save(j.url); id = newId(); return; }
+        if (j && j.ok && j.url) { document.dispatchEvent(new CustomEvent('ml:track', { detail: { lead: 'brochure' } })); again.onclick = function () { save(j.url); return false; }; form.hidden = true; done.hidden = false; done.focus(); if (dlg.open) save(j.url); id = newId(); return; }
         var w = (j && WHY[j.error]) || ['보내지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요. ' + TEL]; bad(w[0], w[1]);
       });
   }

@@ -10,6 +10,7 @@
   if (ga) {
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });   // 방문 통계만 허용하고 광고용 저장·전달은 모두 막는다
     window.gtag('js', new Date());
     window.gtag('config', ga, { allow_google_signals: false, allow_ad_personalization_signals: false });   // 광고용 추적은 쓰지 않는다
     load('https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(ga));
