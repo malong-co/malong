@@ -230,3 +230,15 @@ a.kkb svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
 .prose .ed-toc ol { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; }
 .prose .ed-toc a { color: var(--ink); font-weight: 600; text-decoration: none; } .prose .ed-toc a:hover { text-decoration: underline; }
 .prose .ed-toc .l3 { padding-left: 16px; } .prose .ed-toc .l4 { padding-left: 32px; }
+
+/* 팝업(마롱허브에서 관리). 페이지를 가리는 어두운 막은 두지 않습니다 */
+.pop { position: fixed; z-index: 95; width: min(var(--w), calc(100vw - 32px)); background: var(--paper); border: 1px solid var(--ink); box-shadow: 0 10px 34px rgba(0,0,0,.2); --o: 0px; }
+.pop[hidden] { display: none; }
+.pop img { display: block; width: 100%; max-height: calc(100vh - 130px); object-fit: contain; }
+.pop-b { display: flex; justify-content: space-between; border-top: 1px solid var(--ink); }
+.pop-b button { min-height: 44px; padding: 0 16px; border: 0; background: none; font: inherit; font-size: 14px; color: var(--ink); cursor: pointer; } .pop-b button:last-child { font-weight: 700; } .pop-b button:hover { text-decoration: underline; }
+.pop-c { left: 50%; top: 50%; transform: translate(calc(-50% + var(--o)), calc(-50% + var(--o))); }
+.pop-lt { left: calc(24px + var(--o)); top: calc(24px + var(--o)); } .pop-rt { right: calc(24px + var(--o)); top: calc(24px + var(--o)); }
+.pop-lb { left: calc(24px + var(--o)); bottom: calc(96px + var(--o)); } .pop-rb { right: calc(24px + var(--o)); bottom: calc(150px + var(--o)); }
+.pop-rb img, .pop-lb img { max-height: calc(100vh - 230px); }
+@media (max-width: 639px) { .pop { left: 50%; top: 50%; right: auto; bottom: auto; transform: translate(-50%, -50%); } .pop img { max-height: calc(100vh - 200px); } }

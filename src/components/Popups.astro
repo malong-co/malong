@@ -1,0 +1,17 @@
+---
+import { existsSync } from 'fs';
+import { activePopups } from '../lib/popups.mjs';
+import data from '../../data/popups.json';
+const { home = false, U } = Astro.props;
+const webp = (src) => { const n = src.slice('/uploads/'.length); return /\.(jpe?g|png)$/i.test(n) && existsSync('public/uploads/_webp/' + n + '.webp') ? '/uploads/_webp/' + n + '.webp' : src; };
+const list = activePopups(data.items, home);
+const rel = (h) => (h.startsWith('/') ? U(h.slice(1)) : h);
+---
+{list.length > 0 && <div class="pops" id="pops">
+  {list.map((x) => (
+    <section class={'pop pop-' + x.pos} data-id={x.id} data-start={x.start} data-end={x.end} style={'--w:' + x.width + 'px'} role="dialog" aria-label={x.title} hidden>
+      {x.link ? <a href={rel(x.link)} target={x.link.startsWith('/') ? undefined : '_blank'} rel={x.link.startsWith('/') ? undefined : 'noopener'}><img data-src={U(webp(x.image).slice(1))} alt={x.title}></a> : <img data-src={U(webp(x.image).slice(1))} alt={x.title}>}
+      <div class="pop-b"><button type="button" data-today>오늘 하루 보지 않기</button><button type="button" data-x>닫기</button></div>
+    </section>))}
+</div>}
+{list.length > 0 && <script>import '../scripts/popups.js';</script>}
