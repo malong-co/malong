@@ -1,5 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import Brochure from '../components/Brochure.astro';
+import { createEngine } from '../lib/engine.js';
 import Home from '../components/home/Home.astro';
 import { getSite } from '../lib/data.js';
 const site = await getSite();
@@ -7,5 +9,6 @@ const H = site.HOME;
 ---
 <Base path="" nav="home" side="home">
   <div class="hm" id="v-home" data-ms={H.heroMs}><Home /></div>
+  <Brochure U={createEngine(site.ctx).U} page="home" />
   <script>import '../scripts/home.js';</script>
 </Base>
