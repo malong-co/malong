@@ -4,7 +4,7 @@ import { TYPES, PURPOSES, REGIONS, KEYWORDS } from './normalize.js';
 var ORDER = { u: TYPES, c: PURPOSES, r: REGIONS, k: KEYWORDS };   // 유형 · 목적 · 지역 · 키워드는 템플릿에 적힌 순서대로 보여 줍니다
 
 export var GROUPS = ['u', 'c', 'r', 'k', 'y', 't'];   // 유형 · 목적 · 지역 · 키워드 · 연도 · 태그
-export var PAGE = 24;
+export var PAGE = 20;   // 한 쪽에 20개(넓은 화면 5칸 x 4줄). 마롱허브의 작품 목록도 같은 수로 나눕니다
 
 export function emptyState() { return { u: [], c: [], r: [], k: [], y: [], t: [], q: '', sort: 'rec' }; }
 

@@ -26,7 +26,38 @@ function rehypeSite() {
     const before = n.children.slice(0, n.children.indexOf(els[0])).map(text).join('').trim();
     return !before && (!after || after.startsWith('▲'));
   };
-  return async (tree) => {
+  /* 버튼: 제목이 "버튼"인 링크 한 줄. 목차: [목차] 한 줄을 소제목 목록으로 바꿉니다. 줄바꿈: 본문에서 Enter 한 번도 줄을 바꿉니다. */
+  const el = (tagName, properties, children) => ({ type: 'element', tagName, properties, children });
+  const blocks = (tree) => {
+    const heads = [];
+    const collect = (n) => { if (n.type === 'element' && /^h[2-4]$/.test(n.tagName)) heads.push(n); (n.children || []).forEach(collect); };
+    collect(tree);
+    const go = (n) => {
+      if (n.type === 'element' && n.tagName === 'p') {
+        const kids = n.children.filter((c) => !(c.type === 'text' && !c.value.trim()));
+        if (kids.length === 1 && kids[0].type === 'element' && kids[0].tagName === 'a' && kids[0].properties.title === '버튼') {
+          const a = kids[0]; delete a.properties.title; a.properties.className = ['ed-btn']; n.properties = { ...n.properties, className: ['ed-btnp'] };
+          if (/^https?:/.test(String(a.properties.href))) { a.properties.target = '_blank'; a.properties.rel = ['noopener']; }
+        } else if (kids.length === 1 && text(n).trim() === '[목차]') {
+          n.tagName = 'nav'; n.properties = { className: ['ed-toc'], ariaLabel: '목차' };
+          heads.forEach((h, i) => { h.properties = h.properties || {}; if (!h.properties.id) h.properties.id = 's-' + (i + 1); });
+          n.children = heads.length ? [el('b', {}, [{ type: 'text', value: '목차' }]), el('ol', {}, heads.map((h) => el('li', { className: ['l' + h.tagName[1]] }, [el('a', { href: '#' + h.properties.id }, [{ type: 'text', value: text(h) }])])))] : [];
+        } else {
+          const br = (p) => { p.children = p.children.flatMap((c) => {
+            if (c.type !== 'text') { if (c.type === 'element' && c.tagName !== 'code') br(c); return [c]; }
+            const parts = c.value.split('\n'); if (parts.length < 2) return [c];
+            return parts.flatMap((v, i) => [...(i && !(p.children[p.children.indexOf(c) - 1]?.tagName === 'br' && i === 1 && !parts[0]) ? [el('br', {}, [])] : []), ...(v ? [{ type: 'text', value: v }] : [])]);
+          }); };
+          br(n);
+        }
+        return;
+      }
+      (n.children || []).forEach(go);
+    };
+    go(tree);
+  };
+  return async (tree, file) => {
+    const tags = (file?.data?.astro?.frontmatter?.tags || []).map(String).join(', ');
     const jobs = [];
     const walk = (n) => {
       if (n.type === 'element') {
@@ -66,12 +97,14 @@ function rehypeSite() {
             cap = text(nx).replace(/^\s*▲\s*/, '').trim(); kids.splice(i + 1, j - i); 
           }
           const fig = { type: 'element', tagName: 'figure', properties: { className: ['ed-fig'] }, children: [img] };
+          if (!String(img.properties.alt || '').trim() || img.properties.alt === '사진 설명') img.properties.alt = cap || tags;   // 설명이 빈 사진: 캡션, 없으면 글의 태그
           if (cap) fig.children.push({ type: 'element', tagName: 'figcaption', properties: {}, children: [{ type: 'text', value: cap }] });
           kids[i] = fig;
         } else wrap(k);
       }
     };
     wrap(tree);
+    blocks(tree);
   };
 }
 

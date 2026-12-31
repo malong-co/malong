@@ -1,5 +1,5 @@
-/* 작품 목록: 필터 · 검색 · 정렬 · 더 보기
-   서버가 미리 그려 둔 첫 화면(검색엔진이 읽는 부분) 위에, 브라우저에서 전체 목록(works-index.json)을 읽어 이어 붙입니다. */
+/* 작품 목록: 필터 · 검색 · 정렬 · 쪽 번호
+   서버가 미리 그려 둔 첫 화면(검색엔진이 읽는 부분) 위에, 브라우저에서 전체 목록(works-index.json)을 읽어 조건에 맞는 작품을 다시 그립니다. */
 import { createEngine } from '../lib/engine.js';
 import { PAGE, GROUPS, emptyState, parseQuery, toQuery, isFiltered, applyFilters, facetsOf, haystack } from '../lib/filter.js';
 
@@ -9,7 +9,7 @@ import { PAGE, GROUPS, emptyState, parseQuery, toQuery, isFiltered, applyFilters
   var mat = root.getAttribute('data-mat') || 'all', pageNo = parseInt(root.getAttribute('data-page'), 10) || 1, home = root.getAttribute('data-home') || '';
   var grid = document.getElementById('works'), moreBox = document.getElementById('more'), pager = root.querySelector('.pager');
   var form = root.querySelector('form.tb');
-  var cur = [], st = parseQuery(location.search), E = null, W = [], baseList = [], X = {}, shown = PAGE, io = null, tagsOpen = false, loading = false, t0 = 0;
+  var cur = [], st = parseQuery(location.search), E = null, W = [], baseList = [], X = {}, at = 1, tagsOpen = false, loading = false, t0 = 0;
 
   /* ---- 소재 상세(단면 · 제작 과정) 펼치기 ---- */
   document.addEventListener('click', function (e) {
@@ -47,8 +47,8 @@ import { PAGE, GROUPS, emptyState, parseQuery, toQuery, isFiltered, applyFilters
     E.setState('work', mat);
     baseList = W.filter(function (w) { return mat === 'all' || w.m.indexOf(mat) > -1; });
     var fresh = !isFiltered(st) && st.sort === 'rec' && pageNo === 1;
-    if (fresh) { cur = baseList; shown = PAGE; syncToolbar(baseList); moreUI(baseList.length); if (pager) pager.hidden = true; watch(); }
-    else if (pageNo === 1) { render(true); if (pager) pager.hidden = true; }
+    if (fresh) { cur = baseList; syncToolbar(baseList); }
+    else if (pageNo === 1) render(true);
     else { syncToolbar(baseList); }
     root.classList.remove('is-loading');
   }
@@ -74,29 +74,29 @@ import { PAGE, GROUPS, emptyState, parseQuery, toQuery, isFiltered, applyFilters
     var cnt = root.querySelector('.page-h .cap'); if (cnt && pageNo === 1) { var m = mat !== 'all' ? E.byId(mat) : null; cnt.textContent = (m ? m.en + ' · ' : '') + E.two(list.length); }
     var lc = document.getElementById('lcount'); if (lc) lc.textContent = E.two(list.length);
   }
-  function moreUI(total) {
-    moreBox.innerHTML = shown < total ? '<button type="button" class="more" data-more>더 보기<span>' + shown + ' / ' + total + '</span></button>' : '';
+  /* 쪽 번호. 조건이 없는 첫 화면은 서버가 그려 둔 링크(/work/page/2/)를 그대로 쓰고, 조건을 걸거나 정렬을 바꾸면 같은 모양의 버튼으로 바꿉니다 */
+  function pagerUI() {
+    if (pager) pager.hidden = true;
+    var n = Math.ceil(cur.length / PAGE); if (n < 2) { moreBox.innerHTML = ''; return; }
+    var li = '', last = 0;
+    for (var i = 1; i <= n; i++) if (i === 1 || i === n || Math.abs(i - at) <= 2) {
+      li += '<li>' + (last && i - last > 1 ? '<span class="gap">…</span>' : '') + '<button type="button" data-p="' + i + '"' + (i === at ? ' aria-current="page"' : '') + '>' + i + '</button></li>'; last = i;
+    }
+    moreBox.innerHTML = '<nav class="pager" aria-label="쪽 이동"><button type="button" data-p="' + (at - 1) + '"' + (at < 2 ? ' disabled' : '') + '>← 이전</button><ol>' + li + '</ol><button type="button" data-p="' + (at + 1) + '"' + (at >= n ? ' disabled' : '') + '>다음 →</button></nav>';
   }
-  function watch() {
-    if (io) { io.disconnect(); io = null; }
-    var b = moreBox.querySelector('[data-more]'); if (!b || !('IntersectionObserver' in window)) return;
-    io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) more(); }, { rootMargin: '0px 0px 700px 0px' });
-    io.observe(b);
+  function draw() {
+    var from = (at - 1) * PAGE, end = from + PAGE >= cur.length;
+    grid.innerHTML = cur.length ? tiles(cur, from, from + PAGE) + (end ? ctaHTML() : '') : '<p class="empty">조건에 맞는 작품이 없어요. 조건을 줄이거나 <button type="button" class="linkbtn" data-reset>필터를 초기화</button>해 보세요.</p>';
+    pagerUI(); fitCTA();
   }
   function render(initial) {
-    cur = applyFilters(baseList, st); shown = PAGE;
-    var old = grid.querySelector('.cta'); if (old) old.remove();
-    grid.innerHTML = (cur.length ? tiles(cur, 0, shown) : '<p class="empty">조건에 맞는 작품이 없어요. 조건을 줄이거나 <button type="button" class="linkbtn" data-reset>필터를 초기화</button>해 보세요.</p>') + (cur.length && shown >= cur.length ? ctaHTML() : '');
-    moreUI(cur.length); syncToolbar(cur); watch(); fitCTA();
+    cur = applyFilters(baseList, st); at = 1; draw(); syncToolbar(cur);
     if (!initial) { try { history.replaceState(null, '', location.pathname + toQuery(st)); } catch (e) {} }
   }
-  function more() {
-    var list = cur;
-    var from = shown; if (from >= list.length) return;
-    shown = from + PAGE;
-    var old = grid.querySelector('.cta'); if (old) old.remove();
-    grid.insertAdjacentHTML('beforeend', tiles(list, from, shown) + (shown >= list.length ? ctaHTML() : ''));
-    moreUI(list.length); watch(); fitCTA();
+  function goPage(n) {
+    at = n; draw();
+    var y = (form || grid).getBoundingClientRect().top + window.pageYOffset - 90; window.scrollTo(0, Math.max(0, y));
+    var b = moreBox.querySelector('[aria-current]'); if (b) b.focus({ preventScroll: true });
   }
 
   /* ---- 조작 ---- */
@@ -107,7 +107,7 @@ import { PAGE, GROUPS, emptyState, parseQuery, toQuery, isFiltered, applyFilters
   function change() { if (leave()) return; render(false); }
   root.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
-    if (b.hasAttribute('data-more')) { more(); return; }
+    if (b.hasAttribute('data-p')) { goPage(parseInt(b.getAttribute('data-p'), 10)); return; }
     if (b.hasAttribute('data-reset')) { var s = st.sort; st = emptyState(); st.sort = s; var qi = form.querySelector('[name=q]'); if (qi) qi.value = ''; change(); return; }
     if (b.hasAttribute('data-fmore')) {
       tagsOpen = b.getAttribute('aria-expanded') !== 'true';

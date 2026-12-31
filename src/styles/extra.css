@@ -213,3 +213,20 @@ a.kkb svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
 
 /* 모바일 상단 메뉴: 항목이 길어져도 화면 밖으로 넘치지 않게 줄바꿈 */
 @media (max-width: 560px) { .top-in > div { flex-wrap: wrap; justify-content: flex-end; gap: 4px 12px !important; min-width: 0; } }
+
+/* 쪽 번호 버튼(조건을 걸었을 때) — 링크와 같은 모양 */
+.pager button { background: none; border: 0; border-bottom: 2px solid transparent; padding: 4px 8px; font: inherit; color: inherit; cursor: pointer; }
+.pager button:hover:enabled { color: var(--deep); }
+.pager button[aria-current] { border-bottom-color: var(--ink); }
+.pager button:disabled { color: var(--hair); cursor: default; }
+/* 블로그 본문 블록: 글자 크기는 고정(본문 15pt, 소제목 17pt). 휴대폰은 한 줄에 글자가 너무 적어져서 한 단계 줄입니다 */
+.prose { font-size: 15pt; line-height: 1.8; }
+.prose h2, .prose h3, .prose h4 { font-size: 17pt; line-height: 1.45; font-weight: 800; letter-spacing: -0.02em; scroll-margin-top: 90px; }
+.prose h4 { margin-top: 1.6em; }
+@media (max-width: 639px) { .prose { font-size: 17px; } .prose h2, .prose h3, .prose h4 { font-size: 20px; } }
+.prose .ed-btn { display: inline-block; background: #000; color: #fff; text-decoration: none; font-size: 16px; line-height: 1.5; padding: 12px 26px; }
+.prose .ed-btn:hover { background: #333; }
+.prose .ed-toc { border: 1px solid var(--hair); padding: 16px 20px; font-size: 16px; line-height: 1.6; }
+.prose .ed-toc ol { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; }
+.prose .ed-toc a { color: var(--ink); font-weight: 600; text-decoration: none; } .prose .ed-toc a:hover { text-decoration: underline; }
+.prose .ed-toc .l3 { padding-left: 16px; } .prose .ed-toc .l4 { padding-left: 32px; }
