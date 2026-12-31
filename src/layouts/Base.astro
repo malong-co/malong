@@ -5,6 +5,7 @@ import { getCollection } from 'astro:content';
 import { LOGO_SVG } from '../lib/assets.js';
 import { getSite, BASE, ORIGIN, abs } from '../lib/data.js';
 import { createEngine } from '../lib/engine.js';
+import Popups from '../components/Popups.astro';
 import famnavRaw from '../components/_famnav.html?raw';
 import lead from '../../data/lead.json';
 
@@ -169,6 +170,7 @@ const recruitExt = /^https?:/i.test(S.recruit);
   <a class="fab-b" href={U('find/')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>{T.menu.find}</span></a>
   <a class="fab-b pri" href={U('quote/')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v11H9l-4 3.5v-3.5H4z"/><path d="M8 10h8M8 13h5"/></svg><span>{T.menu.quote}</span></a>
 </div>
+<Popups home={path === ''} U={U} />
 <script>import '../scripts/chrome.js';</script>
 <slot name="scripts" />
 <!-- ZeroTalk widget -->
