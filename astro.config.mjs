@@ -26,7 +26,7 @@ function rehypeSite() {
     const before = n.children.slice(0, n.children.indexOf(els[0])).map(text).join('').trim();
     return !before && (!after || after.startsWith('▲'));
   };
-  /* 버튼: 제목이 "버튼"인 링크 한 줄. 목차: [목차] 한 줄을 소제목 목록으로 바꿉니다. 줄바꿈: 본문에서 Enter 한 번도 줄을 바꿉니다. */
+  /* 버튼: 제목이 "버튼"인 링크 한 줄. 다운로드 버튼: 제목이 "다운로드"인 /download/자료번호 링크 한 줄(누르면 연락처를 받는 창이 열립니다: components/Brochure.astro). 목차: [목차] 한 줄을 소제목 목록으로 바꿉니다. 줄바꿈: 본문에서 Enter 한 번도 줄을 바꿉니다. */
   const el = (tagName, properties, children) => ({ type: 'element', tagName, properties, children });
   const blocks = (tree) => {
     const heads = [];
@@ -38,6 +38,9 @@ function rehypeSite() {
         if (kids.length === 1 && kids[0].type === 'element' && kids[0].tagName === 'a' && kids[0].properties.title === '버튼') {
           const a = kids[0]; delete a.properties.title; a.properties.className = ['ed-btn']; n.properties = { ...n.properties, className: ['ed-btnp'] };
           if (/^https?:/.test(String(a.properties.href))) { a.properties.target = '_blank'; a.properties.rel = ['noopener']; }
+        } else if (kids.length === 1 && kids[0].type === 'element' && kids[0].tagName === 'a' && kids[0].properties.title === '다운로드' && /\/download\/post-[0-9a-f]{12}$/.test(String(kids[0].properties.href))) {
+          n.properties = { ...n.properties, className: ['ed-btnp'] };
+          n.children = [el('button', { type: 'button', className: ['ed-btn'], dataBrochure: String(kids[0].properties.href).split('/').pop() }, [{ type: 'text', value: text(kids[0]) }])];
         } else if (kids.length === 1 && text(n).trim() === '[목차]') {
           n.tagName = 'nav'; n.properties = { className: ['ed-toc'], ariaLabel: '목차' };
           heads.forEach((h, i) => { h.properties = h.properties || {}; if (!h.properties.id) h.properties.id = 's-' + (i + 1); });
