@@ -1,4 +1,5 @@
 ---
+import BOT from '../../data/chatbot.json';
 import '../styles/site.css';
 import '../styles/extra.css';
 import { getCollection } from 'astro:content';
@@ -176,15 +177,7 @@ const recruitExt = /^https?:/i.test(S.recruit);
 {analyticsOn(path) && <script>import '../scripts/analytics.js';</script>}
 <script>import '../scripts/chrome.js';</script>
 <slot name="scripts" />
-<!-- ZeroTalk widget -->
-<script is:inline src="https://cdn.talk.zeroworks.ai/latest/chat-widget.iife.js"></script>
-<script is:inline>
-  ZeroTalk.init({
-    pluginKey: "pk_live_3e3078bd5e63640bc86b7d9791196638379a41429b35b96edf25ad44a9c9845c",
-    apiBaseUrl: "https://api.talk.zeroworks.ai/api/v1",
-    wsUrl: "wss://api.talk.zeroworks.ai/ws/sdk",
-  });
-</script>
-<!-- /ZeroTalk widget -->
+<template id="ml-bot" data-on={BOT.on ? "1" : "0"} data-always={BOT.when === "항상" ? "1" : undefined} data-off={BOT.holidays.join(",")} data-hub={hubUrl} data-ts={lead.turnstile_site_key}></template>
+<script>import '../scripts/chatbot-load.js';</script>
 </body>
 </html>
