@@ -58,7 +58,7 @@ if (kind === 'post') {
   const dl = [...(post.d.seo_description || post.d.description || '')].length;
   if (dl < 120 || dl > 150) console.warn(`[blog] '${post.slug}' 메타 디스크립션이 ${dl}자예요. 검색 결과에는 120~150자가 좋아요.`);
   if (post.d.summary && [...post.d.summary].length > 170) console.warn(`[blog] '${post.slug}' 핵심 요약이 ${[...post.d.summary].length}자예요. 150자 안팎이 좋아요.`);
-  rel = post.d.related.map((pid) => site.PORT.find((w) => w.pid === pid)).filter(Boolean);
+  rel = [...new Set(post.d.related)].slice(0, 5).map((pid) => site.PORT.find((w) => w.pid === pid)).filter(Boolean);
   prev = all[idx + 1] || null; next = all[idx - 1] || null;
   const path = 'blog/' + post.slug + '/';
   meta = {
