@@ -55,7 +55,7 @@
       var a = e.target && e.target.closest && e.target.closest('a[href]');
       if (!a || (e.type === 'auxclick' && e.button !== 1)) return;
       var t = target(a);
-      if (t) send(t, place(a));
+      if (t) { send(t, place(a)); document.dispatchEvent(new CustomEvent('ml:track', { detail: { button: t, place: place(a) } })); }
     }
     document.addEventListener('click', onTap, true);
     document.addEventListener('auxclick', onTap, true);

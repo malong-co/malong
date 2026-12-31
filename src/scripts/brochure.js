@@ -46,7 +46,7 @@
       .then(function (r) { return r.json(); }).catch(function () { return null; })
       .then(function (j) {
         clearTimeout(to); busy(false); resetCaptcha();   // 확인 값은 한 번만 쓸 수 있다
-        if (j && j.ok && j.url) { again.href = j.url; form.hidden = true; done.hidden = false; done.focus(); if (dlg.open) save(j.url); id = newId(); return; }
+        if (j && j.ok && j.url) { document.dispatchEvent(new CustomEvent('ml:track', { detail: { lead: 'brochure' } })); again.href = j.url; form.hidden = true; done.hidden = false; done.focus(); if (dlg.open) save(j.url); id = newId(); return; }
         var w = (j && WHY[j.error]) || ['보내지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요. ' + TEL]; bad(w[0], w[1]);
       });
   }

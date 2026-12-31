@@ -816,7 +816,10 @@
     return TS.api === -1 ? T('ts.blocked', '자동 입력 방지 확인을 불러오지 못했어요. 광고 차단 기능을 잠시 끄고 새로고침하시거나, 아래 전화·이메일로 문의해 주세요.')
       : T('ts.wait', '확인이 아직 끝나지 않았어요. 잠시 뒤에 다시 눌러 주세요.');
   }
+  /* 접수가 끝났다는 사실만 방문 분석에 알린다(적은 내용은 넘기지 않는다) */
+  function told(type, cb) { return function (ok, why) { if (ok) { try { document.dispatchEvent(new CustomEvent('ml:track', { detail: { lead: type === 'inquiry' ? 'inquiry' : 'estimate' } })); } catch (e) {} } if (cb) cb(ok, why); }; }
   function post(p, cb, tok) {
+    if (p.type === 'inquiry' || p.type === 'lead') cb = told(p.type, cb);
     var viaHub = (p.type === 'inquiry' || p.type === 'lead') && hubOn();
     if (!leadOn()) { if (viaHub) hubPost(p, cb, tok); else if (cb) cb(false); return; }   // 구글 시트 주소가 없으면 허브로만 받습니다
     if (viaHub) hubPost(p, null, tok);                                                         // 구글 시트로 받는 동안은 허브에도 한 부 더 보냅니다(허브가 실패해도 고객 화면은 그대로)

@@ -5,7 +5,7 @@ import lead from '../../data/lead.json';
 const { U, page } = Astro.props;
 const hub = String(lead.hub_url || '').trim().replace(/\/+$/, ''), key = String(lead.turnstile_site_key || '').trim();
 ---
-<dialog class="bro" id="bro" aria-labelledby="bro-t" data-hub={hub} data-ts={key} data-page={page}>
+<dialog class="bro" id="bro" data-clarity-mask="true" aria-labelledby="bro-t" data-hub={hub} data-ts={key} data-page={page}>
   <form method="dialog"><button class="bro-x" aria-label="닫기">×</button></form>
   <form id="bro-f" novalidate>
     <h2 id="bro-t">회사소개서 받기</h2>

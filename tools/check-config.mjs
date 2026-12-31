@@ -28,6 +28,13 @@ for (const file of readdirSync('data/works').filter((f) => f.endsWith('.json')))
   }
 }
 
+/* 2-1) 방문 분석 아이디: 비워 두면 꺼지고, 적었으면 모양이 맞아야 한다 */
+try {
+  const an = JSON.parse(readFileSync('data/analytics.json', 'utf8'));
+  if (an.ga4_id && !/^G-[A-Z0-9]{6,14}$/.test(an.ga4_id)) errors.push('analytics.json 의 ga4_id: G- 로 시작하는 측정 ID여야 합니다. (예: G-AB12CD34EF)');
+  if (an.clarity_id && !/^[a-z0-9]{8,14}$/.test(an.clarity_id)) errors.push('analytics.json 의 clarity_id: 클래리티 프로젝트 ID(영문 소문자와 숫자)여야 합니다.');
+} catch (e) { errors.push('data/analytics.json 을 읽지 못했습니다: ' + e.message); }
+
 /* 3) 사이트 문구(data/texts.json)와 개인정보처리방침(data/privacy.json) */
 try {
   const { TEXT_KEYS, LIST_KEYS } = await import('../src/lib/textKeys.mjs');
