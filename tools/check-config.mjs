@@ -35,6 +35,18 @@ try {
   if (an.clarity_id && !/^[a-z0-9]{8,14}$/.test(an.clarity_id)) errors.push('analytics.json 의 clarity_id: 클래리티 프로젝트 ID(영문 소문자와 숫자)여야 합니다.');
 } catch (e) { errors.push('data/analytics.json 을 읽지 못했습니다: ' + e.message); }
 
+/* 2-2) 상담 챗봇: 빠진 문구가 있으면 대화가 끊긴다 */
+try {
+  const b = JSON.parse(readFileSync('data/chatbot.json', 'utf8')), str = (v) => typeof v === 'string' && !!v.trim();
+  if (typeof b.on !== 'boolean') errors.push('chatbot.json 의 on: 켜짐(true) 또는 꺼짐(false)이어야 합니다.');
+  if (!['업무 시간 외에만', '항상'].includes(b.when)) errors.push('chatbot.json 의 when: 업무 시간 외에만, 항상 중 하나여야 합니다.');
+  for (const k of ['hello', 'menu', 'q_type', 'q_material', 'q_when', 'q_file', 'done', 'faq_intro']) if (!str(b[k])) errors.push(`chatbot.json 의 ${k}: 비어 있습니다.`);
+  for (const k of ['types', 'materials', 'periods']) if (!Array.isArray(b[k]) || !b[k].length || !b[k].every(str)) errors.push(`chatbot.json 의 ${k}: 선택지가 하나 이상 있어야 하고 빈 항목이 없어야 합니다.`);
+  if (!Array.isArray(b.holidays) || !b.holidays.every((x) => /^\d{4}-\d{2}-\d{2}$/.test(x))) errors.push('chatbot.json 의 holidays: 2027-01-01 모양의 날짜여야 합니다.');
+  if (b.type_skip && !(b.types || []).includes(b.type_skip)) errors.push('chatbot.json 의 type_skip: 유형 선택지에 있는 글자와 똑같아야 합니다.');
+  if (!Array.isArray(b.faq) || !b.faq.length || !b.faq.every((x) => x && str(x.q) && str(x.a))) errors.push('chatbot.json 의 faq: 질문과 답변을 모두 적어야 합니다.');
+} catch (e) { errors.push('data/chatbot.json 을 읽지 못했습니다: ' + e.message); }
+
 /* 3) 사이트 문구(data/texts.json)와 개인정보처리방침(data/privacy.json) */
 try {
   const { TEXT_KEYS, LIST_KEYS } = await import('../src/lib/textKeys.mjs');

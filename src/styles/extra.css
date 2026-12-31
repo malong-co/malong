@@ -267,3 +267,43 @@ a.kkb svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
 .bro-btn { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; border: 1.5px solid var(--ink); border-radius: 999px; font-size: 15px; font-weight: 700; width: fit-content; transition: background .2s, color .2s; }
 .bro-btn:hover { background: var(--ink); color: #fff; }
 @media (max-width: 520px) { .hm-end .acts .bro-btn { width: 100%; justify-content: center; } .bro { padding: 24px 20px 22px; } }
+/* 상담 챗봇 (scripts/chatbot.js). 색은 마케팅팀 기획서 값: 흰색, #F1F1F1, #C2C2C2, #252525, #00134D */
+.bot { font-size: 15px; line-height: 1.6; color: #252525; }
+.bot-b { position: fixed; left: 20px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 60; display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 18px 0 14px; border-radius: 999px; background: #00134D; color: #fff; font-size: 14px; font-weight: 700; box-shadow: 0 6px 18px rgba(0,19,77,.22); }
+.bot-b svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.bot-b svg path + path { stroke-width: 2.6; }
+.bot :focus-visible { outline: 3px solid #7F92D6; outline-offset: 2px; } .bot .bot-log:focus-visible { outline: 0; }
+.bot-p { position: fixed; left: 20px; bottom: calc(76px + env(safe-area-inset-bottom, 0px)); z-index: 95; width: 390px; height: min(680px, calc(100dvh - 96px)); display: flex; flex-direction: column; background: #fff; border: 1px solid #E2E2E2; border-radius: 22px; overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,.18); }
+.bot-p[hidden] { display: none; }
+.bot-p header { display: flex; align-items: center; gap: 10px; margin: 0 16px; padding: 8px 0; border-bottom: 2px solid #C2C2C2; font-size: 17px; }
+.bot-k, .bot-x { width: 44px; height: 44px; display: grid; place-items: center; }
+.bot-k { margin-left: -14px; } .bot-k:disabled { opacity: .25; cursor: default; } .bot-k svg { width: 12px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.bot-x { margin: 0 -12px 0 auto; font-size: 28px; line-height: 1; }
+.bot-l svg { display: block; height: 19px; width: auto; }
+.bot-log { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 18px 16px 22px; outline: 0; }
+.bot-who { display: flex; align-items: center; gap: 6px; margin: 20px 0 4px; font-size: 13px; font-weight: 700; } .bot-who:first-child { margin-top: 0; }
+.bot-who span { width: 24px; height: 24px; display: grid; place-items: center; border: 1px solid #E2E2E2; border-radius: 50%; } .bot-who svg { height: 9px; width: auto; }
+.bot-m { white-space: pre-line; margin-bottom: 8px; } .bot-m strong { font-weight: 700; }
+.bot-me { width: fit-content; max-width: 85%; margin: 14px 0 0 auto; padding: 9px 16px; border-radius: 14px; background: #F1F1F1; font-size: 14px; font-weight: 600; }
+.bot-ch { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 94%; margin: 12px 0 4px auto; } .bot-ch.one { grid-template-columns: 1fr; width: 64%; }
+.bot-ch button, .bot-ch a { display: grid; place-items: center; min-height: 44px; padding: 7px 8px; border: 1px solid #C2C2C2; border-radius: 13px; background: #fff; color: #252525; font-size: 13.5px; font-weight: 600; line-height: 1.35; text-align: center; text-decoration: none; }
+.bot-ch button:hover:enabled, .bot-ch a:hover { background: #F1F1F1; } .bot-ch .nv { color: #5A5A5A; font-weight: 500; }
+.bot-ch button:disabled { cursor: default; color: #767676; border-color: #E2E2E2; } .bot-ch button.hit { background: #C2C2C2; border-color: #C2C2C2; color: #252525; }
+.bot form { display: grid; gap: 10px; width: 86%; margin-top: 8px; padding: 16px; border-radius: 16px; background: #F1F1F1; }
+.bot form h3 { font-size: 14px; font-weight: 700; } .bot form label { display: grid; gap: 4px; font-size: 13px; } .bot form em { color: #B3261E; font-style: normal; }
+.bot form label > input:not([type=checkbox]), .bot .fl { display: flex; align-items: center; width: 100%; height: 44px; padding: 0 13px; border: 1px solid #fff; border-radius: 11px; background: #fff; color: #252525; font: inherit; font-size: 16px; }
+.bot form input::placeholder { color: #767676; font-size: 14px; } .bot form input[aria-invalid] { border-color: #B3261E !important; }
+.bot .fl { position: relative; cursor: pointer; overflow: hidden; font-size: 14px; } .bot .fl i { font-style: normal; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; } .bot .fl input { position: absolute; inset: 0; opacity: 0; cursor: pointer; } .bot .fl:focus-within { outline: 3px solid #7F92D6; }
+.bot form .ck { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; font-weight: 600; cursor: pointer; } .bot .ck input { width: 20px; height: 20px; flex: none; margin: 0; accent-color: #00134D; }
+.bot .nt { font-size: 12px; line-height: 1.6; color: #5A5A5A; } .bot .er { font-size: 13px; font-weight: 600; color: #B3261E; } .bot .er:empty, .bot-ts:empty { display: none; }
+.bot .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.bot-go { justify-self: center; width: 72%; min-height: 44px; border-radius: 11px; background: #00134D; color: #fff; font-size: 14px; font-weight: 700; text-align: center; } .bot-go:disabled { opacity: .7; cursor: default; }
+.bot form.sent .bot-go { background: #C2C2C2; color: #252525; opacity: 1; } .bot form.sent input { color: #767676; } .bot form.sent .nt { display: none; }
+@media (max-width: 679px) {
+  .bot-b { left: auto; right: 12px; bottom: calc(116px + env(safe-area-inset-bottom, 0px)); height: 44px; padding: 0 15px 0 12px; font-size: 13px; }
+  body.gd-page .bot-b { display: none; }
+  .bot-p { inset: 0; width: auto; height: auto; border: 0; border-radius: 0; padding-bottom: env(safe-area-inset-bottom, 0px); }
+  html.bot-on, html.bot-on body { overflow: hidden; }
+}
+body.lock .bot-b { display: none; }
+@media print { .bot { display: none; } }
