@@ -2,6 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import { getSite, abs } from '../../lib/data.js';
 import { T } from '../../lib/texts.js';
+import Brochure from '../../components/Brochure.astro';
+import { createEngine } from '../../lib/engine.js';
 import AboutBody from '../../components/about/AboutBody.astro';
 const site = await getSite();
 const A = site.ABOUT;
@@ -13,5 +15,6 @@ const ld = [
 ---
 <Base title={T.pages.about_title} description={desc} path="about/" nav="about" side="about" jsonLd={ld}>
   <div id="v-about"><AboutBody /></div>
+  <Brochure U={createEngine(site.ctx).U} page="about" />
   <script>import '../../scripts/about.js';</script>
 </Base>

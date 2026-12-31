@@ -16,7 +16,7 @@ const A = site.ABOUT, HOME = site.HOME, hours = site.settings.hours || [];
 const hasCerts = (HOME.certItems || []).length > 0 || !!HOME.certs;
 const leadHTML = E.esc(A.who.lead).replace('\n', '<br>');
 ---
-<section id="s1" data-i="0"><AboutBand i={0} /><div class="abbody"><div class="two"><div class="stack"><p class="lead" set:html={leadHTML}></p>{A.who.text.map((t) => (<p class="txt">{t}</p>))}</div><div><Fragment set:html={E.ph(0, 'frp', A.who.img, 'PHOTO · 대표 작품')} /></div></div>
+<section id="s1" data-i="0"><AboutBand i={0} /><div class="abbody"><div class="two"><div class="stack"><p class="lead" set:html={leadHTML}></p>{A.who.text.map((t) => (<p class="txt">{t}</p>))}<button type="button" class="bro-btn" data-brochure>회사소개서 받기</button></div><div><Fragment set:html={E.ph(0, 'frp', A.who.img, 'PHOTO · 대표 작품')} /></div></div>
 <div class="sub-h">Values</div><Svc list={A.who.values} cls="k3" />
 <div class="sub-h">Business</div><div class="abgo">{E.BIZ_IDS.map((k) => (<a href={E.U('business/' + k + '/')}>{E.BIZ[k].title}<span>→</span></a>))}</div></div></section>
 

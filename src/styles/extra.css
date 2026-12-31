@@ -242,3 +242,28 @@ a.kkb svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
 .pop-lb { left: calc(24px + var(--o)); bottom: calc(96px + var(--o)); } .pop-rb { right: calc(24px + var(--o)); bottom: calc(150px + var(--o)); }
 .pop-rb img, .pop-lb img { max-height: calc(100vh - 230px); }
 @media (max-width: 639px) { .pop { left: 50%; top: 50%; right: auto; bottom: auto; transform: translate(-50%, -50%); } .pop img { max-height: calc(100vh - 200px); } }
+
+/* 회사소개서 받기 */
+.bro { width: min(460px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 28px 26px 26px; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); overflow-y: auto; }
+.bro::backdrop { background: rgba(21,21,21,.5); }
+.bro h2 { font-size: 22px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.35; padding-right: 36px; }
+.bro #bro-f, .bro #bro-d { display: grid; gap: 14px; }
+.bro #bro-f[hidden], .bro #bro-d[hidden] { display: none; }
+.bro #bro-d:focus { outline: 0; }
+.bro-p { font-size: 14px; color: var(--sub); }
+.bro label { display: grid; gap: 6px; font-size: 13.5px; font-weight: 700; }
+.bro label input:not([type=checkbox]) { width: 100%; height: 46px; padding: 0 12px; border: 1px solid var(--muted); background: var(--paper); color: var(--ink); font: inherit; font-size: 16px; font-weight: 500; border-radius: 0; }
+.bro input[aria-invalid] { border-color: #C0392B !important; outline-color: #C0392B; }
+.bro label.bro-c { display: flex; gap: 10px; align-items: flex-start; font-weight: 500; cursor: pointer; }
+.bro-c input { width: 20px; height: 20px; flex: none; margin: 1px 0 0; accent-color: var(--ink); }
+.bro-n { margin: -8px 0 0 30px; font-size: 12px; line-height: 1.65; color: var(--muted); }
+.bro-n a { text-underline-offset: 2px; }
+.bro-e { min-height: 1.5em; font-size: 13px; font-weight: 700; color: #C0392B; }
+.bro-e:empty { display: none; }
+.bro-hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.bro-go { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 50px; padding: 0 20px; background: var(--ink); color: #fff; font-size: 15px; font-weight: 700; text-decoration: none; border-radius: 999px; }
+.bro-go:disabled { opacity: .55; cursor: default; }
+.bro-x { position: absolute; right: 12px; top: 12px; width: 44px; height: 44px; font-size: 28px; line-height: 1; text-align: center; color: var(--sub); }
+.bro-btn { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; border: 1.5px solid var(--ink); border-radius: 999px; font-size: 15px; font-weight: 700; width: fit-content; transition: background .2s, color .2s; }
+.bro-btn:hover { background: var(--ink); color: #fff; }
+@media (max-width: 520px) { .hm-end .acts .bro-btn { width: 100%; justify-content: center; } .bro { padding: 24px 20px 22px; } }

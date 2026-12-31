@@ -1,0 +1,30 @@
+---
+/* 회사소개서 받기: 버튼([data-brochure])을 누르면 성함·회사명·전화번호를 받고, 접수되면 바로 내려받게 합니다.
+   파일은 마롱허브(홈페이지 → 사이트 콘텐츠 → 회사소개서)에서 바꿉니다. 이 저장소에는 파일을 두지 않습니다. */
+import lead from '../../data/lead.json';
+const { U, page } = Astro.props;
+const hub = String(lead.hub_url || '').trim().replace(/\/+$/, ''), key = String(lead.turnstile_site_key || '').trim();
+---
+<dialog class="bro" id="bro" aria-labelledby="bro-t" data-hub={hub} data-ts={key} data-page={page}>
+  <form method="dialog"><button class="bro-x" aria-label="닫기">×</button></form>
+  <form id="bro-f" novalidate>
+    <h2 id="bro-t">회사소개서 받기</h2>
+    <p class="bro-p">아래 내용을 남겨 주시면 바로 내려받으실 수 있어요.</p>
+    <label>성함<input name="name" autocomplete="name" maxlength="40" required /></label>
+    <label>회사명<input name="company" autocomplete="organization" maxlength="80" placeholder="개인이시면 ‘개인’" required /></label>
+    <label>전화번호<input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" required /></label>
+    <input class="bro-hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <label class="bro-c"><input type="checkbox" name="c1" /><span><b>[필수]</b> 개인정보 수집·이용에 동의합니다.</span></label>
+    <p class="bro-n">수집 항목: 성함, 회사명, 전화번호 · 이용 목적: 회사소개서 제공, 상담 안내 · 보유 기간: 수집일로부터 1년(동의 철회 시 지체 없이 파기) · 동의를 거부할 수 있으나, 거부하시면 소개서를 받으실 수 없어요. <a href={U('privacy/')} target="_blank" rel="noopener">개인정보처리방침</a></p>
+    <label class="bro-c"><input type="checkbox" name="c2" /><span>[선택] 마롱컴퍼니의 소식과 프로모션 연락 수신에 동의합니다.</span></label>
+    <div id="bro-ts"></div>
+    <p class="bro-e" role="alert"></p>
+    <button class="bro-go" type="submit">회사소개서 내려받기</button>
+  </form>
+  <div id="bro-d" hidden tabindex="-1">
+    <h2>내려받기를 시작했어요</h2>
+    <p class="bro-p">파일이 보이지 않으면 아래 버튼을 눌러 주세요. 버튼은 10분 동안 쓸 수 있어요.</p>
+    <a class="bro-go" id="bro-a" href="#">다시 내려받기</a>
+  </div>
+</dialog>
+<script>import '../scripts/brochure.js';</script>
